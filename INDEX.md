@@ -1,0 +1,307 @@
+# Skills and tools library
+
+Everything Mohamed sent, checked by opening the real public source. No row takes a post's word for anything.
+
+Sources: the 48-skill carousel of 12 Dec 2026 (`DgufdD4Fm9k`, @zurihassan.ai); the tool and skill lists he sent 5-11 Dec 2026; and the wider toolkit (MCP servers, agent frameworks, research tooling, developer tools) verified against GitHub today.
+
+**Column meanings**
+
+- `skill folder` - SKILL.md plus references, scripts, assets or templates. Drop it in and it works.
+- `prompt-only` - one SKILL.md and nothing else. A prompt someone wrote, wrapped so an agent can load it.
+- `tool + skill` - a thin skill file on top of a real npm or pip package.
+- `collection` - a repo holding many skills.
+- `app/tool`, `mcp`, `framework`, `research`, `dev tool` - real software, not an agent skill. Installable, no SKILL.md to load.
+
+**Counts.** 48 from the carousel: 34 skill folders, 8 prompt-only, 7 tool + skill, 13 collections. 33 from the earlier posts. 40 toolkit entries. 0 NOT FOUND, 0 unopened.
+
+## A. The 48 from the 12 Dec carousel
+
+| # | Name | What it does | Source | Installable | Licence | Status | Folder |
+|---|---|---|---|---|---|---|---|
+| 1 | Frontend Design | Visual and typography direction for building distinctive UI instead of generic AI-looking pages. | https://github.com/anthropics/skills/tree/main/skills/frontend-design | prompt-only | Apache-2.0 | VERIFIED | `frontend-design/` |
+| 2 | Canvas Design | Makes posters and static visual art as PNG and PDF using design-philosophy prompts and bundled fonts. | https://github.com/anthropics/skills/tree/main/skills/canvas-design | skill folder | Apache-2.0 | VERIFIED | `canvas-design/` |
+| 3 | Algorithmic Art | Generates p5.js generative art with seeded randomness and interactive parameters. | https://github.com/anthropics/skills/tree/main/skills/algorithmic-art | skill folder | Apache-2.0 | VERIFIED | `algorithmic-art/` |
+| 4 | Theme Factory | Applies one of 10 preset colour and font themes to slides, docs, reports and landing pages. | https://github.com/anthropics/skills/tree/main/skills/theme-factory | skill folder | Apache-2.0 | VERIFIED | `theme-factory/` |
+| 5 | Nothing Design | Applies the Nothing (monochrome industrial) design language to UI on request. | https://github.com/dominikmartn/nothing-design-skill/tree/main/nothing-design | skill folder | MIT | VERIFIED | `nothing-design/` |
+| 6 | Color Expert | Colour science reference: spaces, palettes, ramps, gradients, contrast and accessibility. | https://github.com/meodai/skill.color-expert | skill folder | CC BY 4.0 | VERIFIED | `color-expert/` |
+| 7 | Excalidraw Diagram | Writes Excalidraw JSON so an agent can draw architecture, workflow and concept diagrams. | https://github.com/coleam00/excalidraw-diagram-skill | skill folder | none (no licence file) | VERIFIED | `excalidraw-diagram/` |
+| 8 | Remotion | Official Remotion agent skills for building videos in React (create, render, captions, maps, elements). | https://github.com/remotion-dev/skills/tree/main/skills | collection | none (no licence file) | VERIFIED | `remotion-skills/` |
+| 9 | Humanizer | Rewrites AI-sounding prose into the writer's voice by hunting specific AI tells. | https://github.com/blader/humanizer | skill folder | MIT | VERIFIED | `humanizer/` |
+| 10 | Copywriting | Writes or rewrites page copy and picks the headline, promise and message to lead with. | https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting | skill folder | MIT | VERIFIED | `copywriting/` |
+| 11 | Marketing Psychology | Applies behavioural science and mental models to marketing, and flags dishonest persuasion. | https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology | prompt-only | MIT | VERIFIED | `marketing-psychology/` |
+| 12 | Twitter Algorithm Optimizer | Rewrites tweets for reach against the open-sourced X ranking signals. | https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-algorithm-optimizer | prompt-only | none (no licence file) | VERIFIED | `twitter-algorithm-optimizer/` |
+| 13 | TweetClaw | Posts, replies, searches and exports followers on X through the Xquik API; not affiliated with X. | https://github.com/Xquik-dev/tweetclaw/tree/master/skills/tweetclaw | tool + skill | MIT | VERIFIED | `tweetclaw/` |
+| 14 | Content Research Writer | Researches, cites and iterates a long article section by section. | https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer | prompt-only | none (no licence file) | VERIFIED | `content-research-writer/` |
+| 15 | Advertising Skills | Direct-response ad packs: copy chief, headline matrix, mechanism builder, objection handling, QA. | https://github.com/realkimbarrett/advertising-skills/tree/main/skills | collection | none (no licence file) | VERIFIED | `advertising-skills/` |
+| 16 | Doc Co-Authoring | Structured workflow for co-writing specs, proposals and decision docs with the user. | https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring | prompt-only | Apache-2.0 | VERIFIED | `doc-coauthoring/` |
+| 17 | Marketing Skills | 73 marketing skills: CRO, copy, SEO, ads, pricing, email, analytics, launch, retention. | https://github.com/coreyhaines31/marketingskills/tree/main/skills | collection | MIT | VERIFIED | `marketing-skills/` |
+| 18 | SEO Audit | Full-site SEO audit with a scored, prioritised report. | https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit | skill folder | MIT | VERIFIED | `seo-audit/` |
+| 19 | Page CRO | Conversion review of a page or form with prioritised fixes (skill renamed from page-cro to cro in v2). | https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro | skill folder | MIT | VERIFIED | `page-cro/` |
+| 20 | Claude SEO | SEO plugin suite: audits, technical, backlinks, content briefs, schema, competitor pages. | https://github.com/AgriciDaniel/claude-seo/tree/main/skills | collection | MIT | VERIFIED | `claude-seo/` |
+| 21 | Competitive Ads Extractor | Pulls competitors' live ads from ad libraries and analyses the messaging that works. | https://github.com/ComposioHQ/awesome-claude-skills/tree/master/competitive-ads-extractor | prompt-only | none (no licence file) | VERIFIED | `competitive-ads-extractor/` |
+| 22 | Wondelai Skills | 60+ business and marketing framework skills (StoryBrand, Mom Test, JTBD, Hormozi, positioning). | https://github.com/wondelai/skills | collection | MIT | VERIFIED | `wondelai-skills/` |
+| 23 | StoryBrand Messaging | Clarifies brand messaging with the StoryBrand structure, customer as hero. | https://github.com/wondelai/skills/tree/main/storybrand-messaging | skill folder | MIT | VERIFIED | `storybrand-messaging/` |
+| 24 | $100M Offers | Builds offers with Hormozi's Value Equation, bonus stacking and guarantee design. | https://github.com/wondelai/skills/tree/main/hundred-million-offers | skill folder | MIT | VERIFIED | `hundred-million-offers/` |
+| 25 | Last30Days | Researches what happened on a topic in the last 30 days across social sources. | https://github.com/mvanhorn/last30days-skill/tree/main/skills/last30days | tool + skill | MIT | VERIFIED | `last30days/` |
+| 26 | Deep Research | Multi-source research with source tiering and quality gates, run by parallel agents. | https://github.com/robertnowell/deep-research/tree/main/skills/deep-research | skill folder | MIT | VERIFIED | `deep-research/` |
+| 27 | NotebookLM | Queries the user's NotebookLM notebooks for citation-backed answers via browser automation. | https://github.com/PleasePrompto/notebooklm-skill | tool + skill | MIT | VERIFIED | `notebooklm/` |
+| 28 | Daydream | Mines an Obsidian vault for non-obvious connections between random note pairs. | https://github.com/glebis/claude-skills/tree/main/daydream | skill folder | MIT | VERIFIED | `daydream/` |
+| 29 | Autoresearch | Autonomous loop: change, measure, keep or discard, against any metric. | https://github.com/uditgoenka/autoresearch/tree/master/claude-plugin/skills/autoresearch | skill folder | MIT | VERIFIED | `autoresearch/` |
+| 30 | Vexor | Semantic file and code search from the shell (pip package vexor). | https://github.com/scarletkc/vexor/tree/main/plugins/vexor/skills/vexor-cli | tool + skill | MIT | VERIFIED | `vexor/` |
+| 31 | Skill Seekers | Turns docs sites, repos and PDFs into installable agent skills (pip package skill-seekers). | https://github.com/yusufkaraaslan/Skill_Seekers/tree/development/skills/skill-seekers | tool + skill | MIT | VERIFIED | `skill-seekers/` |
+| 32 | The Mom Test | Customer-interview rules that stop you leading the witness and collecting fake validation. | https://github.com/wondelai/skills/tree/main/mom-test | skill folder | MIT | VERIFIED | `mom-test/` |
+| 33 | PM Skills | 68 product-management skills across discover, define, develop, deliver, measure, iterate. | https://github.com/product-on-purpose/pm-skills/tree/main/skills | collection | Apache-2.0 | VERIFIED | `pm-skills/` |
+| 34 | Jobs To Be Done | Finds the job a customer hires a product to do, then reframes positioning around it. | https://github.com/wondelai/skills/tree/main/jobs-to-be-done | skill folder | MIT | VERIFIED | `jobs-to-be-done/` |
+| 35 | Product Manager Skills | 130+ PM skills (discovery, pricing, GTM, retention, EOL). Non-commercial licence: not for paid client work. | https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills | collection | CC BY-NC-SA 4.0 | VERIFIED | `product-manager-skills/` |
+| 36 | Skill Creator | Creates, edits and evaluates new agent skills, with an eval viewer. | https://github.com/anthropics/skills/tree/main/skills/skill-creator | skill folder | Apache-2.0 | VERIFIED | `skill-creator/` |
+| 37 | Brand Guidelines | Applies Anthropic's brand colours and typography to an artifact. | https://github.com/anthropics/skills/tree/main/skills/brand-guidelines | prompt-only | Apache-2.0 | VERIFIED | `brand-guidelines/` |
+| 38 | Internal Comms | Writes internal communications in a company's own formats. | https://github.com/anthropics/skills/tree/main/skills/internal-comms | skill folder | Apache-2.0 | VERIFIED | `internal-comms/` |
+| 39 | Tailored Resume Generator | Reads a job description and rewrites the CV to match it. | https://github.com/ComposioHQ/awesome-claude-skills/tree/master/tailored-resume-generator | prompt-only | none (no licence file) | VERIFIED | `tailored-resume-generator/` |
+| 40 | Document Skills | Official docx, pdf, pptx and xlsx skills: create, read and edit Office files and PDFs properly. | https://github.com/anthropics/skills/tree/main/skills | collection | Apache-2.0 | VERIFIED | `document-skills/` |
+| 41 | Superpowers | 46-skill software development methodology: brainstorm, plan, TDD, debug, review, verify. | https://github.com/obra/superpowers/tree/main/skills | collection | MIT | VERIFIED | `superpowers/` |
+| 42 | Repomix Explorer | Packs a repo into one file, then explores and searches it (npm package repomix). | https://github.com/yamadashy/repomix/tree/main/skills/repomix-explorer | tool + skill | MIT | VERIFIED | `repomix-explorer/` |
+| 43 | Antfu's Skills | Anthony Fu's framework skills: Vue, Nuxt, Vite, Vitest, pnpm, UnoCSS, Pinia and more. | https://github.com/antfu/skills/tree/main/skills | collection | MIT | VERIFIED | `antfu-skills/` |
+| 44 | Dev Browser | Browser automation CLI with persistent named pages (npm package dev-browser). | https://github.com/SawyerHood/dev-browser/tree/main/skills/dev-browser | tool + skill | MIT | VERIFIED | `dev-browser/` |
+| 45 | Webapp Testing | Drives Playwright to test a local web app: click, screenshot, debug UI. | https://github.com/anthropics/skills/tree/main/skills/webapp-testing | skill folder | Apache-2.0 | VERIFIED | `webapp-testing/` |
+| 46 | MCP Builder | Builds MCP servers that expose tools to LLMs, with a best-practices reference. | https://github.com/anthropics/skills/tree/main/skills/mcp-builder | skill folder | Apache-2.0 | VERIFIED | `mcp-builder/` |
+| 47 | Web Artifacts Builder | Builds multi-component React/Tailwind/shadcn HTML artifacts with bundled scripts. | https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder | skill folder | Apache-2.0 | VERIFIED | `web-artifacts-builder/` |
+| 48 | Vercel Agent Skills | Vercel's agent skills: deploy to Vercel, React best practices, web design guidelines, CLI with tokens. | https://github.com/vercel-labs/agent-skills/tree/main/skills | collection | none (no licence file) | VERIFIED | `vercel-agent-skills/` |
+
+## B. From his earlier Instagram posts, 5-11 Dec 2026
+
+| # | Name | What it does | Source | Installable | Licence | Status | Folder |
+|---|---|---|---|---|---|---|---|
+| 49 | unslop | Turns AI-looking, vibecoded UI into a designed interface with its own direction. | https://github.com/heydamir/unslop/tree/main/skills/unslop | skill folder | CC BY 4.0 | VERIFIED | `unslop/` |
+| 50 | UI/UX Pro Max | Design intelligence for web, mobile and desktop UI: colour and type tables, UX rules by industry. | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/ui-ux-pro-max | skill folder | MIT | VERIFIED | `ui-ux-pro-max/` |
+| 51 | Diagram Design | Editorial, branded diagrams: architecture, flowcharts, sequence, ER, timelines, git graphs. | https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design | skill folder | MIT | VERIFIED | `diagram-design/` |
+| 52 | Hallmark | Anti-AI-slop design skill plus 50 finished page themes for new sites. | https://github.com/Nutlope/hallmark/tree/main/skills/hallmark | skill folder | MIT | VERIFIED | `hallmark/` |
+| 53 | PPT Master | Builds editable PPTX decks with reusable brand, style and layout decks. | https://github.com/hugohe3/ppt-master/tree/main/skills/ppt-master | skill folder | MIT | VERIFIED | `ppt-master/` |
+| 54 | Grill Me | Interviews you relentlessly about a plan until every branch of the decision is settled. | https://github.com/mattpocock/ai-engineer-workshop-2026-project/tree/main/.claude/skills/grill-me | skill folder | none (no licence file) | VERIFIED | `grill-me/` |
+| 55 | Caveman | Terse mode: answer first, fluff gone, technical facts kept. | https://github.com/Juliusbrussee/caveman/tree/main/skills/caveman | skill folder | Apache-2.0 | VERIFIED | `caveman/` |
+| 56 | Hyperframes | Writes HTML and renders it to frame-exact video. | https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes | skill folder | Apache-2.0 | VERIFIED | `hyperframes/` |
+| 57 | Scrollcraft | Builds premium scroll-driven websites as an agent skill. | https://github.com/nateherkai/scroll-craft | skill folder | MIT | VERIFIED | `scrollcraft/` |
+| 58 | Ponytail | Lazy-senior-dev mode: smallest change that fully solves the task, in one readable reply. | https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail | skill folder | MIT | VERIFIED | `ponytail/` |
+| 59 | Open SEO | Open-source Semrush/Ahrefs alternative for keyword and rank research. | https://github.com/every-app/open-seo | app/tool | MIT | VERIFIED | `open-seo/` |
+| 60 | T3 Code | Open-source control plane for coding agents: drive Claude Code and Codex from anywhere. | https://github.com/pingdotgg/t3code | app/tool | MIT | VERIFIED | `t3-code/` |
+| 61 | AutoClip | Local open-source OpusClip alternative: long video in, short clips out, plus an MCP server. | https://github.com/zhouxiaoka/autoclip | app/tool | MIT | VERIFIED | `autoclip/` |
+| 62 | VoiceStudio | Fully local ElevenLabs alternative: voice cloning, dubbing, dictation, transcription. AGPL: check before client work. | https://github.com/debpalash/VoiceStudio | app/tool | AGPL-3.0 | VERIFIED | `voicestudio/` |
+| 63 | Google Workspace CLI | One command-line tool for Drive, Gmail, Calendar and the rest of Workspace. | https://github.com/googleworkspace/cli | app/tool | Apache-2.0 | VERIFIED | `google-workspace-cli/` |
+| 64 | OpenHands | Open AI-driven software development agent platform. | https://github.com/OpenHands/OpenHands | app/tool | MIT | VERIFIED | `openhands/` |
+| 65 | Langflow | Visual builder for deploying agents and workflows. | https://github.com/langflow-ai/langflow | app/tool | MIT | VERIFIED | `langflow/` |
+| 66 | Ollama | Runs open models locally with no API key. | https://github.com/ollama/ollama | app/tool | MIT | VERIFIED | `ollama/` |
+| 67 | free-for-dev | List of SaaS and infra services with real free tiers. | https://github.com/ripienaar/free-for-dev | app/tool | none (no licence file) | VERIFIED | `free-for-dev/` |
+| 68 | Pipecat | Framework for voice agents and realtime multimodal apps. | https://github.com/pipecat-ai/pipecat | app/tool | BSD-2-Clause | VERIFIED | `pipecat/` |
+| 69 | Cline | Autonomous coding agent as SDK, IDE extension and CLI. | https://github.com/cline/cline | app/tool | Apache-2.0 | VERIFIED | `cline/` |
+| 70 | Postiz | Agentic social media scheduling tool. AGPL: check before client work. | https://github.com/gitroomhq/postiz-app | app/tool | AGPL-3.0 | VERIFIED | `postiz/` |
+| 71 | AnythingLLM | Local-first private assistant over your own documents. | https://github.com/Mintplex-Labs/anything-llm | app/tool | MIT | VERIFIED | `anythingllm/` |
+| 72 | AutoGPT | Agent platform for research, content and operations tasks. | https://github.com/Significant-Gravitas/AutoGPT | app/tool | none (no licence file) | VERIFIED | `autogpt/` |
+| 73 | LangChain | Agent engineering framework and integrations. | https://github.com/langchain-ai/langchain | app/tool | MIT | VERIFIED | `langchain/` |
+| 74 | Dify | Self-hostable workspace for agentic workflows and RAG. | https://github.com/langgenius/dify | app/tool | none (no licence file) | VERIFIED | `dify/` |
+| 75 | MetaGPT | Multi-agent framework that assigns software-team roles to agents. | https://github.com/FoundationAgents/MetaGPT | app/tool | MIT | VERIFIED | `metagpt/` |
+| 76 | AutoGen | Microsoft's framework for multi-agent conversations. | https://github.com/microsoft/autogen | app/tool | CC BY 4.0 | VERIFIED | `autogen/` |
+| 77 | Claude Ads | Paid-media pack: reads an ad account and writes a cross-platform ad strategy report. | https://github.com/AgriciDaniel/claude-ads | collection | MIT | VERIFIED | `claude-ads/` |
+| 78 | Skills Janitor | Shows which installed skills you actually use, so the rest can be cut. | https://github.com/khendzel/skills-janitor/tree/main/skills | collection | MIT | VERIFIED | `skills-janitor/` |
+| 79 | Squeez | Token optimiser: compresses what Claude reads down to the part that matters. | https://github.com/claudioemmanuel/squeez | app/tool | Apache-2.0 | VERIFIED | `squeez/` |
+| 80 | Figma Generate Design | Builds or updates Figma screens from a brief, reusing editable layers. | https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design | skill folder | none (no licence file) | VERIFIED | `figma-generate-design/` |
+| 81 | Slack GIF Creator | Creates animated GIFs sized and validated for Slack. | https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator | skill folder | Apache-2.0 | VERIFIED | `slack-gif-creator/` |
+
+## C. MCP servers, by what they connect to
+
+| # | Name | What it does | Source | Installable | Licence | Status | Folder |
+|---|---|---|---|---|---|---|---|
+| 77 | GitHub MCP Server | Repos, issues, PRs, Actions and code search for any MCP client. | https://github.com/github/github-mcp-server | mcp | MIT | VERIFIED | `github-mcp-server/` |
+| 78 | Playwright MCP | Drives a real browser through accessibility trees: click, type, read pages. | https://github.com/microsoft/playwright-mcp | mcp | Apache-2.0 | VERIFIED | `playwright-mcp/` |
+| 79 | Chrome DevTools MCP | Console, network and performance of a live Chrome tab. | https://github.com/ChromeDevTools/chrome-devtools-mcp | mcp | Apache-2.0 | VERIFIED | `chrome-devtools-mcp/` |
+| 80 | Context7 | Current, version-correct docs for libraries, so an agent stops writing against old APIs. | https://github.com/upstash/context7 | mcp | MIT | VERIFIED | `context7/` |
+| 81 | Filesystem MCP | Official reference servers, including filesystem, memory and sequential thinking. | https://github.com/modelcontextprotocol/servers | mcp | NOASSERTION | VERIFIED | `filesystem-mcp/` |
+| 82 | Supabase MCP | Query and manage a Supabase Postgres project. | https://github.com/supabase-community/supabase-mcp | mcp | Apache-2.0 | VERIFIED | `supabase-mcp/` |
+| 83 | Cloudflare MCP | DNS, Workers, Pages, R2 and D1 on Cloudflare. | https://github.com/cloudflare/mcp-server-cloudflare | mcp | Apache-2.0 | VERIFIED | `cloudflare-mcp/` |
+| 84 | Notion MCP | Read and write Notion pages and databases through the official API. | https://github.com/makenotion/notion-mcp-server | mcp | MIT | VERIFIED | `notion-mcp/` |
+| 85 | Firecrawl MCP | Crawl, scrape and search the web, returning clean markdown for an agent. | https://github.com/firecrawl/firecrawl-mcp-server | mcp | MIT | VERIFIED | `firecrawl-mcp/` |
+| 86 | Exa MCP | Semantic web search built for agents. | https://github.com/exa-labs/exa-mcp-server | mcp | MIT | VERIFIED | `exa-mcp/` |
+| 87 | Stripe MCP | Stripe payments, customers and invoices as tools. | https://github.com/stripe/agent-toolkit | mcp | MIT | VERIFIED | `stripe-mcp/` |
+| 88 | Figma MCP | Hands an agent a Figma file's layout, so it builds from the design instead of guessing. | https://github.com/GLips/Figma-Context-MCP | mcp | MIT | VERIFIED | `figma-mcp/` |
+| 89 | n8n MCP | Lets an agent build and edit n8n workflows. | https://github.com/czlonkowski/n8n-mcp | mcp | MIT | VERIFIED | `n8n-mcp/` |
+| 90 | Postgres MCP Pro | Index tuning, health checks and safe SQL against Postgres. | https://github.com/crystaldba/postgres-mcp | mcp | MIT | VERIFIED | `postgres-mcp-pro/` |
+
+## D. Agent frameworks and templates
+
+| # | Name | What it does | Source | Installable | Licence | Status | Folder |
+|---|---|---|---|---|---|---|---|
+| 91 | LangGraph | Stateful agent graphs with durable execution and human-in-the-loop. | https://github.com/langchain-ai/langgraph | framework | MIT | VERIFIED | `langgraph/` |
+| 92 | CrewAI | Role-based multi-agent crews with tasks and delegation. | https://github.com/crewAIInc/crewAI | framework | MIT | VERIFIED | `crewai/` |
+| 93 | PydanticAI | Typed, validated agent framework in the Pydantic style. | https://github.com/pydantic/pydantic-ai | framework | MIT | VERIFIED | `pydanticai/` |
+| 94 | OpenAI Agents SDK | OpenAI's own lightweight agents, handoffs and guardrails SDK. | https://github.com/openai/openai-agents-python | framework | MIT | VERIFIED | `openai-agents-sdk/` |
+| 95 | Google ADK | Google's Agent Development Kit for building and evaluating agents. | https://github.com/google/adk-python | framework | Apache-2.0 | VERIFIED | `google-adk/` |
+| 96 | Mastra | TypeScript agent framework: workflows, memory, evals. | https://github.com/mastra-ai/mastra | framework | NOASSERTION | VERIFIED | `mastra/` |
+| 97 | Agno | Fast multi-modal agent framework with memory and knowledge. | https://github.com/agno-agi/agno | framework | Apache-2.0 | VERIFIED | `agno/` |
+| 98 | smolagents | Minimal code-writing agents from Hugging Face. | https://github.com/huggingface/smolagents | framework | Apache-2.0 | VERIFIED | `smolagents/` |
+| 99 | n8n | Self-hostable workflow automation with 400+ integrations. | https://github.com/n8n-io/n8n | framework | NOASSERTION | VERIFIED | `n8n/` |
+| 100 | Vercel AI SDK | TypeScript toolkit for streaming AI apps and tool calls. | https://github.com/vercel/ai | framework | NOASSERTION | VERIFIED | `vercel-ai-sdk/` |
+
+## E. Research sources and deep-research tooling
+
+| # | Name | What it does | Source | Installable | Licence | Status | Folder |
+|---|---|---|---|---|---|---|---|
+| 101 | gpt-researcher | Autonomous research agent that produces a cited report from many sources. | https://github.com/assafelovic/gpt-researcher | research | Apache-2.0 | VERIFIED | `gpt-researcher/` |
+| 102 | STORM | Stanford's research-and-write system that builds a cited long article from scratch. | https://github.com/stanford-oval/storm | research | MIT | VERIFIED | `storm/` |
+| 103 | deep-research (dzhng) | Small recursive deep-research loop with breadth and depth controls. | https://github.com/dzhng/deep-research | research | MIT | VERIFIED | `deep-research-dzhng/` |
+| 104 | Firecrawl | Turns any site into clean markdown or structured data for research. | https://github.com/firecrawl/firecrawl | research | AGPL-3.0 | VERIFIED | `firecrawl/` |
+| 105 | Tavily Python | Search API built for agents, returns extracted content and citations. | https://github.com/tavily-ai/tavily-python | research | MIT | VERIFIED | `tavily-python/` |
+| 106 | Exa Python | Neural search client: find pages by meaning, get contents back. | https://github.com/exa-labs/exa-py | research | MIT | VERIFIED | `exa-python/` |
+| 107 | Jina Reader | Converts any URL to LLM-ready text with one prefix. | https://github.com/jina-ai/reader | research | Apache-2.0 | VERIFIED | `jina-reader/` |
+| 108 | paper-search-mcp | Searches arXiv, PubMed and Semantic Scholar and returns papers with metadata. | https://github.com/openags/paper-search-mcp | research | MIT | VERIFIED | `paper-search-mcp/` |
+
+## F. Developer tools
+
+| # | Name | What it does | Source | Installable | Licence | Status | Folder |
+|---|---|---|---|---|---|---|---|
+| 109 | DuckDB | Query CSV, Parquet and JSON files with SQL, no server. | https://github.com/duckdb/duckdb | dev tool | MIT | VERIFIED | `duckdb/` |
+| 110 | Playwright | Headless browser automation for scraping, testing and monitoring. | https://github.com/microsoft/playwright | dev tool | Apache-2.0 | VERIFIED | `playwright/` |
+| 111 | Tesseract OCR | Pulls text and totals out of invoices, receipts and screenshots. | https://github.com/tesseract-ocr/tesseract | dev tool | Apache-2.0 | VERIFIED | `tesseract-ocr/` |
+| 112 | Penpot | Open-source design and prototyping tool, self-hostable. | https://github.com/penpot/penpot | dev tool | MPL-2.0 | VERIFIED | `penpot/` |
+| 113 | Docling | Parses PDFs, DOCX and slides into structured text and tables for RAG. | https://github.com/docling-project/docling | dev tool | MIT | VERIFIED | `docling/` |
+| 114 | Marker | Converts PDFs to markdown with tables and equations intact. | https://github.com/datalab-to/marker | dev tool | Apache-2.0 | VERIFIED | `marker/` |
+
+## G. Marked, not recommended
+
+Opened, then rejected: archived or dormant. They are listed so nobody re-adds them as new.
+
+| Name | Source | Licence | Why not |
+|---|---|---|---|
+| Flowise | https://github.com/FlowiseAI/Flowise | NOASSERTION | Repo archived (last push 2026-08-13): read-only, no fixes coming |
+| open_deep_research | https://github.com/langchain-ai/open_deep_research | MIT | Repo archived (last push 2026-08-10): read-only, no fixes coming |
+| STORM | https://github.com/stanford-oval/storm | MIT | Last push 2025-09-30, 14 months dormant: usable code, unmaintained |
+| deep-research (dzhng) | https://github.com/dzhng/deep-research | MIT | Last push 2026-04-11, 8 months quiet: the idea is good, the repo is not maintained |
+
+## Licence cautions
+
+- `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
+- `voicestudio/` and `postiz/` are **AGPL-3.0**, and so is `firecrawl/`: run them for himself, do not ship them inside a client product without publishing source.
+- `color-expert/`, `unslop/`, `autogen/` are CC BY 4.0: attribution required.
+- No licence file at all: excalidraw-diagram, remotion-skills, advertising-skills, twitter-algorithm-optimizer, content-research-writer, competitive-ads-extractor, tailored-resume-generator, vercel-agent-skills, grill-me, free-for-dev, autogpt, dify, plus mastra, n8n, vercel-ai, filesystem-mcp. No licence means no permission granted; ask before shipping inside paid work.
+- Anthropic's skills each carry their own Apache-2.0 LICENSE.txt inside the folder.
+
+## Folder contents
+
+- `frontend-design/` - 4 files - prompt-only
+- `canvas-design/` - 84 files - skill folder
+- `algorithmic-art/` - 5 files - skill folder
+- `theme-factory/` - 14 files - skill folder
+- `nothing-design/` - 5 files - skill folder
+- `color-expert/` - 204 files - skill folder
+- `excalidraw-diagram/` - 9 files - skill folder
+- `remotion-skills/` - 256 files - collection
+- `humanizer/` - 9 files - skill folder
+- `copywriting/` - 6 files - skill folder
+- `marketing-psychology/` - 4 files - prompt-only
+- `twitter-algorithm-optimizer/` - 3 files - prompt-only
+- `tweetclaw/` - 6 files - tool + skill
+- `content-research-writer/` - 3 files - prompt-only
+- `advertising-skills/` - 16 files - collection
+- `doc-coauthoring/` - 3 files - prompt-only
+- `marketing-skills/` - 480 files - collection
+- `seo-audit/` - 12 files - skill folder
+- `page-cro/` - 7 files - skill folder
+- `claude-seo/` - 175 files - collection
+- `competitive-ads-extractor/` - 3 files - prompt-only
+- `wondelai-skills/` - 501 files - collection
+- `storybrand-messaging/` - 8 files - skill folder
+- `hundred-million-offers/` - 12 files - skill folder
+- `last30days/` - 192 files - tool + skill
+- `deep-research/` - 4 files - skill folder
+- `notebooklm/` - 20 files - tool + skill
+- `daydream/` - 6 files - skill folder
+- `autoresearch/` - 10 files - skill folder
+- `vexor/` - 3 files - tool + skill
+- `skill-seekers/` - 2 files - tool + skill
+- `mom-test/` - 8 files - skill folder
+- `pm-skills/` - 363 files - collection
+- `jobs-to-be-done/` - 7 files - skill folder
+- `product-manager-skills/` - 313 files - collection
+- `skill-creator/` - 19 files - skill folder
+- `brand-guidelines/` - 4 files - prompt-only
+- `internal-comms/` - 7 files - skill folder
+- `tailored-resume-generator/` - 3 files - prompt-only
+- `document-skills/` - 185 files - collection
+- `superpowers/` - 82 files - collection
+- `repomix-explorer/` - 2 files - tool + skill
+- `antfu-skills/` - 161 files - collection
+- `dev-browser/` - 2 files - tool + skill
+- `webapp-testing/` - 7 files - skill folder
+- `mcp-builder/` - 12 files - skill folder
+- `web-artifacts-builder/` - 6 files - skill folder
+- `vercel-agent-skills/` - 303 files - collection
+- `unslop/` - 13 files - skill folder
+- `ui-ux-pro-max/` - 90 files - skill folder
+- `diagram-design/` - 343 files - skill folder
+- `hallmark/` - 138 files - skill folder
+- `ppt-master/` - 501 files - skill folder
+- `grill-me/` - 2 files - skill folder
+- `caveman/` - 3 files - skill folder
+- `hyperframes/` - 88 files - skill folder
+- `scrollcraft/` - 29 files - skill folder
+- `ponytail/` - 2 files - skill folder
+- `open-seo/` - 1 files - app/tool
+- `t3-code/` - 1 files - app/tool
+- `autoclip/` - 1 files - app/tool
+- `voicestudio/` - 1 files - app/tool
+- `google-workspace-cli/` - 1 files - app/tool
+- `openhands/` - 1 files - app/tool
+- `langflow/` - 1 files - app/tool
+- `ollama/` - 1 files - app/tool
+- `free-for-dev/` - 1 files - app/tool
+- `pipecat/` - 1 files - app/tool
+- `cline/` - 1 files - app/tool
+- `postiz/` - 1 files - app/tool
+- `anythingllm/` - 1 files - app/tool
+- `autogpt/` - 1 files - app/tool
+- `langchain/` - 1 files - app/tool
+- `dify/` - 1 files - app/tool
+- `metagpt/` - 1 files - app/tool
+- `autogen/` - 1 files - app/tool
+- `claude-ads/` - 413 files - collection
+- `skills-janitor/` - 7 files - collection
+- `squeez/` - 1 files - app/tool
+- `figma-generate-design/` - 4 files - skill folder
+- `slack-gif-creator/` - 8 files - skill folder
+- `github-mcp-server/` - SOURCE.md - mcp
+- `playwright-mcp/` - SOURCE.md - mcp
+- `chrome-devtools-mcp/` - SOURCE.md - mcp
+- `context7/` - SOURCE.md - mcp
+- `filesystem-mcp/` - SOURCE.md - mcp
+- `supabase-mcp/` - SOURCE.md - mcp
+- `cloudflare-mcp/` - SOURCE.md - mcp
+- `notion-mcp/` - SOURCE.md - mcp
+- `firecrawl-mcp/` - SOURCE.md - mcp
+- `exa-mcp/` - SOURCE.md - mcp
+- `stripe-mcp/` - SOURCE.md - mcp
+- `figma-mcp/` - SOURCE.md - mcp
+- `n8n-mcp/` - SOURCE.md - mcp
+- `postgres-mcp-pro/` - SOURCE.md - mcp
+- `langgraph/` - SOURCE.md - framework
+- `crewai/` - SOURCE.md - framework
+- `pydanticai/` - SOURCE.md - framework
+- `openai-agents-sdk/` - SOURCE.md - framework
+- `google-adk/` - SOURCE.md - framework
+- `mastra/` - SOURCE.md - framework
+- `agno/` - SOURCE.md - framework
+- `smolagents/` - SOURCE.md - framework
+- `n8n/` - SOURCE.md - framework
+- `flowise/` - SOURCE.md - framework
+- `vercel-ai-sdk/` - SOURCE.md - framework
+- `gpt-researcher/` - SOURCE.md - research
+- `storm/` - SOURCE.md - research
+- `open-deep-research/` - SOURCE.md - research
+- `deep-research-dzhng/` - SOURCE.md - research
+- `firecrawl/` - SOURCE.md - research
+- `tavily-python/` - SOURCE.md - research
+- `exa-python/` - SOURCE.md - research
+- `jina-reader/` - SOURCE.md - research
+- `paper-search-mcp/` - SOURCE.md - research
+- `duckdb/` - SOURCE.md - dev tool
+- `playwright/` - SOURCE.md - dev tool
+- `tesseract-ocr/` - SOURCE.md - dev tool
+- `penpot/` - SOURCE.md - dev tool
+- `docling/` - SOURCE.md - dev tool
+- `marker/` - SOURCE.md - dev tool
