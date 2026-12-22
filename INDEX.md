@@ -364,6 +364,16 @@ https://www.instagram.com/reel/Df4gX2ntDHw/ (hamzaali.pro, 4w). The caption desc
 | # | Name | What it does | Source | Licence | Free | Lane | First use |
 |---|---|---|---|---|---|---|---|
 | 188 | client-room-skill | A Claude Code skill that runs twelve agents on a lead hunt: eight scouts working the live web (new businesses, people asking for the service, bad Google reviews, old websites, freelance jobs), one teardown agent that throws out anything weak, closed or out of date, three judges that score who can pay, who fits and who needs it now, then a secret vote on the top three. Output is three businesses with the proof behind each and a first message, which the person sends themselves. Runs best on a paid Claude plan. | https://github.com/alexyc9381/client-room-skill | MIT | the skill is free; it needs a paid Claude plan to run well | client hunt | Routed, and it is the most directly useful thing in the last five links: our lead hunt already finds and scores, but it has no adversarial step. The teardown agent plus the secret vote is the filter our queue lacks, and the "you send it, it never contacts anyone" design is the same rule this lane runs on |
+## Q. Imported for the BI and automation lanes, 23 Dec 2026
+
+Imported to complete two working sets, because the new lanes need a chart layer and a workflow runner and the library had neither.
+
+| # | Name | What it does | Source | Licence | Free | Lane | First use |
+|---|---|---|---|---|---|---|---|
+| 189 | Chart.js | The default chart layer: canvas charts, no build step, works from a single file on a static page. | https://github.com/chartjs/Chart.js | MIT | yes | BI and dashboards | Routed as the first choice for a dashboard chart: 67,902 stars, pushed the day of import |
+| 190 | Apache ECharts | Denser, more interactive charts; heavier than Chart.js and worth it only when the data is big or the interaction matters. | https://github.com/apache/echarts | Apache-2.0 | yes | BI and dashboards | Routed as the second choice, named so nobody reaches for it by default |
+| 191 | uPlot | Very fast time-series charts, tiny footprint, built for many points. | https://github.com/leeoniya/uPlot | MIT | yes | BI and dashboards | Routed for a time series with thousands of points, where Chart.js would stutter |
+| 192 | Activepieces | Self-hostable workflow automation with a visual editor: triggers, branches, app connectors. | https://github.com/activepieces/activepieces | MIT core, with portions under a separate licence - read the LICENSE before self-hosting for a client | the core is free; hosting is ours or a server's | automation | Routed as the option when a workflow has to be edited by someone who will not read code. For our own loops a script plus a wake schedule is still the first choice, because it needs no server |
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.

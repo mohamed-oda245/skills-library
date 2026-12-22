@@ -99,14 +99,19 @@ This sits above every route below and applies to everything we produce.
 - Standard (his): cinematic, voice-over with music, never a plain screen recording, reviewer 9.5 or above.
 - Cannot route: 156-159 need GPU compute we do not pay for.
 
-## A dashboard or a data job
-- **113 Docling** - PDFs, DOCX and slides into structured tables before anything is charted.
-- **114 Marker** - PDF to markdown when tables must survive.
-- **111 Tesseract OCR** - scanned pages only.
-- **109 DuckDB** - the query layer when the data is a file, not a warehouse.
-- **161 EvilCharts** - chart layer for a product screen (repo link still gated).
-- **179 Reverse API Engineer** - when a site has data we are allowed to read and no API: it captures the site's own requests and writes a client. Never against a site whose terms forbid it, whatever the post claims.
-- Rule: a number on a dashboard is quoted in the currency we measured it in.
+## A dashboard or a BI build
+
+In the order a build actually calls them.
+1. **133 Constitutional AI** - write the definition of each number down before the number exists: what counts as money, as a client, as a reply. A dashboard whose definitions are not written is a picture, not a report.
+2. **113 Docling**, **114 Marker**, **111 Tesseract OCR** - get the data out of the documents, in that order of preference.
+3. **109 DuckDB** - query it when the data is files rather than a warehouse.
+4. **179 Reverse API Engineer** - only when the source is a website with no API and its terms allow it.
+5. **189 Chart.js** first, **190 Apache ECharts** only when the data is big or the interaction matters, **191 uPlot** for a time series with thousands of points. Pick one, not three.
+6. **121 Impeccable** and axe - the same page gates as any page.
+7. **53 PPT Master** if it has to leave as a deck; **51 Diagram Design** for the one diagram a report needs.
+8. **161 EvilCharts** only on a product screen, and its repo link is still gated, so treat it as a name.
+9. **187 20sec.video pattern** for the event data behind it: a per-prospect link with opens and dwell logged.
+Rules: the page reads a data file and never carries a number typed by hand; a zero shows as zero; no send count without the bounce count and the reply count in the same line.
 
 ## A cold email or a first touch
 - **116 Outbound Kit** (`lead-hunter`, `icp-radar`) - pick the business before writing a word.
@@ -129,6 +134,17 @@ This sits above every route below and applies to everything we produce.
 - **182 dream-loop**, **183 pretext** - hero visuals only, and only when the page can carry a strong effect without dating.
 - **45 Webapp Testing** - drive the demo before you show it.
 - **1**, **2**, **4**, **6** - at most two taste items, or it looks like a kit.
+
+## An automation build
+
+In the order a build actually calls them.
+1. **133 Constitutional AI** - the rule goes down in writing first: what the automation is allowed to do, and what it must stop and ask about.
+2. Decide where it runs: a script plus a wake schedule for our own loops (free, no server), **192 Activepieces** only when someone who does not read code will edit the workflow.
+3. **179 Reverse API Engineer** when the system it must reach has no API; **120 Claude Outreach** only for prompt text, never for sending.
+4. **116 Outbound Kit** and **117 Lead Generation Skills** to pick and score what it acts on; **188 client-room-skill** for the teardown-and-vote before anything is written.
+5. **187 20sec.video pattern** to capture what happened: per-target link, opens and dwell, so the loop can be measured instead of assumed.
+6. Guards, before it acts: HUNT-APPROVED before any cold send, cap 3-5 a day from the address, one send per minute, no money, no delete, no message to a person without a human reading it.
+7. Prove it: run it once on real work and report the output, not the log.
 
 ## Admin, reporting, a retro
 - **133 Constitutional AI** - the shape of any rules file or standing instruction we write.
