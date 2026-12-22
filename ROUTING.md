@@ -101,7 +101,7 @@ If nothing here fits the task, do not conclude that nothing applies. Search the 
 - **24 $100M Offers** - the offer frame, not the price.
 - **119 GTM Skills** - the playbook when the segment is new.
 - **120 Claude Outreach** (`outreach-icp`, `outreach-offer`) - prompt text only; sending needs an Emelia account we do not have.
-- Hard rules, every time: HUNT-APPROVED in the lane file before any cold send; cap 3-5 a day from the address, whoever sends; one send then a full minute; a first touch ends with one easy question, never with words that teach the person how to decline; send from the role address, never his personal inbox; no price in a first touch.
+- Hard rules, every time: HUNT-APPROVED in the lane file before any cold send; cap 3-5 a day from the address, whoever sends; one send then a full minute; a first touch ends with one easy question, never with words that teach the person how to decline; cold outreach sends from his Gmail unless he changes it, the5vs threads stay in the the5vs address, and applications follow the 17 Dec rule (his Gmail to continue one, the5vs for a new one); no price in a first touch.
 
 ## A demo or a prototype build
 - **121 Impeccable** - gate before showing it.

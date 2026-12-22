@@ -9,6 +9,6 @@ Before you start any task, do this and show it in your first status:
 Non-negotiable, on any task that sends a message to a person:
 - **Send guard.** No cold send without HUNT-APPROVED in the lane file. Cap 3-5 cold sends a day from the address, whoever sends. One send, then a full minute. Never a burst.
 - **One easy question.** A first touch ends with one easy question, never with words that teach the person how to decline. He killed the refusal invitation on 22 Dec: handing someone "not interested" is how we got it back.
-- **Role inbox.** Sends go from the role address, never his personal inbox. The recipient sees the role, not him.
+- **Which address.** Cold outreach email sends from his Gmail unless he changes it. the5vs threads stay in the the5vs address. Applications follow his 17 Dec rule: his Gmail to continue an existing application, the5vs for a new one.
 
 On any page, before it is called done: `npx -y impeccable detect <live url>` and axe both return zero, and you have looked at the rendered page yourself. A passing count is not a passing page.
