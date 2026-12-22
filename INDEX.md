@@ -336,6 +336,18 @@ https://www.instagram.com/p/Dgw64JEE1lP/ (julian.goldie_, 1w). The caption names
 | 183 | Skill: pretext | Type that flows around a 3D orb. `hermes skills search pretext` | same post | hub skill, licence not read | yes | page build | Routed as an option for a hero; parked in practice until a page wants that treatment, because it is a strong effect that dates fast |
 
 Two of the five are already in the library: **150 Anatomy** (wheresryan22/anatomy) and **57 Scrollcraft**, both of which are also Hermes skills under the same names. Their rows stand; this section records that they are reachable through the hub as well.
+
+## N. Eleventh and twelfth links, 23 Dec 2026
+
+**Eleventh:** https://www.instagram.com/reel/DhKjG9PtQbI/ (omnyalab, 2d). Not a tool list: a pipeline. A flat 2D floor plan goes to Claude, which turns it into 3D and flies a camera through it; Higgsfield turns the first and last frames into photographs; Kling turns those into video; it ends on one page where a buyer picks a floor and walks inside. The example is Burj Al Waha, Dubai Hills. The gate ("comment 3D") sells a community, not the tools, so nothing came from it.
+
+**Twelfth:** https://www.instagram.com/reel/DhPLKKSOrbl/ (b2bfp, 19h). The caption names nothing: it offers "the repo with the UI, dashboard & agents" for a "System" comment, and the frame shows a personal dashboard ("Good morning Bennett", agent cards, metrics). I searched the open web for the repo and found no public match; the closest results are unrelated Instagram-comment-DM tools. No row, and nothing invented to fill the gap.
+
+| # | Name | What it does | Source | Licence | Free | Lane | First use |
+|---|---|---|---|---|---|---|---|
+| 184 | Higgsfield | Cloud image and video generation, used in the reel to turn a rendered frame into something that reads as a photograph. | https://higgsfield.ai | commercial service | free tier, then paid credits; the price was not read from a pricing page tonight, so treat it as unverified | video, design assets | Routed with a hard caveat: it can make our own modelled geometry look photographic, but it must never be used to make a real venue look like something it is not. For River Hall that means a clearly labelled concept clip of our model, never a stand-in photo of Sakia's hall |
+| 185 | Kling | Video generation model, used in the reel to turn two stills into a moving clip. | https://klingai.com | commercial service | free credits, then paid | video | Same caveat as 184. The honest use for the ticket demo is a short fly-through of the geometry we actually built, labelled as a render |
+| 186 | Plan-to-walkthrough pipeline | The method, not a tool: 2D floor plan to 3D, a camera fly-through, two stills, a short video, and one page where the buyer picks a floor and walks inside. | https://www.instagram.com/reel/DhKjG9PtQbI/ | n/a | the tools inside it are not free at scale | real-estate demos, client pitch | Routed as the product shape: it is what the Zed West and River Hall builds already are, and the reel is the first time we have seen the whole sequence written down. The reusable half is the floor selector plus the fly-in, which we do not have yet |
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.

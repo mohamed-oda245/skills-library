@@ -2,7 +2,7 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 183 numbered rows, five of which (77-81) are used twice in the index, so 178 distinct items. **92 routed, 91 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 186 numbered rows, five of which (77-81) are used twice in the index, so 181 distinct items. **95 routed, 91 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
 ## Block by block
 
@@ -46,4 +46,4 @@ Parked here: 139, 141, 142, 144, 145, 146, 147, 151, 154, 155, 156, 157, 158, 15
 
 ## What this means
 
-The library stops being a count and becomes a set of decisions: 92 rows reachable from a task today, 91 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
+The library stops being a count and becomes a set of decisions: 95 rows reachable from a task today, 91 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.

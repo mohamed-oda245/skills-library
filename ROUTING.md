@@ -93,6 +93,8 @@ This sits above every route below and applies to everything we produce.
 - **171 video-editing**, **172 procedural-film**, **173 media** (MengTo/Skills) - shot structure, transitions, media handling.
 - **165 MengTo/Skills** - 3D and motion scenes for a b-roll insert.
 - **152 Theatre.js** - keyframed motion for a title sequence.
+- **184 Higgsfield** and **185 Kling** - only for a clip of geometry we built ourselves, and the page says it is a render. Never to make a real place look like something it is not.
+- **186 plan-to-walkthrough pipeline** - the product shape for a property: plan, fly-through, floor selector, walk inside. Build the selector first; it is the part we do not have.
 - Standard (his): cinematic, voice-over with music, never a plain screen recording, reviewer 9.5 or above.
 - Cannot route: 156-159 need GPU compute we do not pay for.
 
@@ -121,6 +123,7 @@ This sits above every route below and applies to everything we produce.
 - **165 MengTo/Skills** and **166-170** its five named scenes - start from a skill file, not a blank page.
 - **148 Three.js** or **153 React Three Fiber** - only when the demo is genuinely 3D.
 - **181 system-atlas** - a 3D map of how a client's work actually flows; the strongest sales asset in the library for a first meeting.
+- **186 plan-to-walkthrough pipeline** - when the client has a plan drawing and no 3D: the sequence that turns it into a page a buyer walks.
 - **182 dream-loop**, **183 pretext** - hero visuals only, and only when the page can carry a strong effect without dating.
 - **45 Webapp Testing** - drive the demo before you show it.
 - **1**, **2**, **4**, **6** - at most two taste items, or it looks like a kit.
