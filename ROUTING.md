@@ -2,7 +2,9 @@
 
 Read this before starting any task. Find the task type, pull the rows it names, apply the one line beside each. A lane that has not named the rows it routed is visibly skipping this step.
 
-Rules: pull a row only if it changes what you do in this task. Two or three that fit beat ten that might. If nothing fits, write "routed: nothing" in one line and carry on.
+Rules: pull a row only if it changes what you do in this task. Two or three that fit beat ten that might.
+
+If nothing here fits the task, do not conclude that nothing applies. Search the whole library first (INDEX.md), because the rows parked in PARKED.md are the second pass, not the bin: every one of them is still in the library, waiting for the task that needs it. If a parked row turns out to be the right tool, use it, add it to the route, and say so in your status.
 
 ---
 
@@ -99,7 +101,7 @@ Rules: pull a row only if it changes what you do in this task. Two or three that
 - **24 $100M Offers** - the offer frame, not the price.
 - **119 GTM Skills** - the playbook when the segment is new.
 - **120 Claude Outreach** (`outreach-icp`, `outreach-offer`) - prompt text only; sending needs an Emelia account we do not have.
-- Hard rules, every time: HUNT-APPROVED in the lane file before any cold send; cap 3-5 a day from the address, whoever sends; one send then a full minute; every first touch invites a no in plain words; send from the role address, never his personal inbox; no price in a first touch.
+- Hard rules, every time: HUNT-APPROVED in the lane file before any cold send; cap 3-5 a day from the address, whoever sends; one send then a full minute; a first touch ends with one easy question, never with words that teach the person how to decline; send from the role address, never his personal inbox; no price in a first touch.
 
 ## A demo or a prototype build
 - **121 Impeccable** - gate before showing it.
@@ -123,5 +125,5 @@ Rules: pull a row only if it changes what you do in this task. Two or three that
 
 ---
 
-## Not routed here
-Every row not named above is settled in PRUNED.md with one line saying why. Nothing is left undecided.
+## Parked, not removed
+Every row not named above is listed in PARKED.md with one line saying why it is not routed today. Nothing is removed: a parked row is still in the library and comes back the moment a task needs it. See the fallback rule at the top.

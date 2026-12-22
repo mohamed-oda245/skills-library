@@ -1,0 +1,47 @@
+# Parked, not removed: every row is either routed or waiting
+
+Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
+
+Totals: 176 numbered rows, five of which (77-81) are used twice in the index, so 171 distinct items. **86 routed, 90 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+
+## Block by block
+
+**Rows 1-48, the 12 Dec carousel, 48 skill packs.** What it contains: frontend and canvas design, copywriting, SEO and CRO, offers and messaging, product-management and jobs-to-be-done, resumes and documents, MCP building and web-app testing. This block does earn its place: it is the largest usable block in the library, and it sat unused only because nobody routed it. 19 rows are now wired into page build, cold email, proposal, CV, video, research and competition routes.
+
+Parked here: 3, 5, 7, 9, 12, 13, 14, 15, 17, 21, 22, 25, 27, 28, 29, 30, 31, 33, 35, 36, 37, 38, 41, 42, 43, 44, 46, 47, 48. Reason: prompt packs for work we do not do (tweets, ad buying, PM rituals, diagramming we already have) or duplicates of a routed row.
+
+**Rows 49-76, the earlier Instagram posts, 5-11 Dec.** What it contains: unslop, UI/UX Pro Max, diagram and PPT packs, scroll and motion packs, AutoClip and VoiceStudio, the Google Workspace CLI, a long tail of agent frameworks, Ollama, free-for-dev, Pipecat, Cline, Postiz, AnythingLLM and a few one-off design tools. 9 wired: 49 unslop and 50 UI/UX Pro Max (page build), 51 Diagram Design and 53 PPT Master (presentation), 56 Hyperframes and 57 Scrollcraft (page motion), 62 VoiceStudio (video), 63 Google Workspace CLI (admin), 54 Grill Me (competition).
+
+Parked here: 52, 55, 58, 59, 60, 61, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76. Reason: 64-66, 69, 72-76 agent frameworks and local model runners: we build with skill files and the tools CLI, and a framework adds a runtime no lane asks for. 70 Postiz: we do not post. 68 Pipecat: voice agents are not a lane we run. 67 free-for-dev: a directory, not a tool. The rest duplicate something routed.
+
+**Rows 77-90, MCP servers, 14.** What it contains: MCP wrappers for GitHub, Playwright, Chrome DevTools, Context7, filesystem, Supabase, Cloudflare, Notion, Firecrawl, Exa, Stripe, Figma, n8n, Postgres. 5 wired: 78 Playwright MCP and 79 Chrome DevTools MCP (page verification), 80 Context7 (current API questions), 85 Firecrawl MCP and 86 Exa MCP (research).
+
+Parked here: 77, 81, 82, 83, 84, 87, 88, 89, 90. Reason: each is already covered by a connected integration in the tools CLI (GitHub, Cloudflare) or a service we do not run.
+
+**Rows 91-100, agent frameworks, 10.** What it contains: LangGraph, CrewAI, PydanticAI, OpenAI Agents SDK, Google ADK, Mastra, Agno, smolagents, n8n, Vercel AI SDK. None wired.
+
+Parked here: 91, 92, 93, 94, 95, 96, 97, 98, 99, 100. Reason: we build agents from skill files and the tools CLI; every framework here adds a runtime we would maintain for no lane that asks for it.
+
+**Rows 101-108, research tooling, 8.** What it contains: gpt-researcher, STORM, deep-research (dzhng), Firecrawl, Tavily, Exa, Jina Reader, paper-search-mcp. 4 wired: 104 Firecrawl, 105 Tavily, 106 Exa, 107 Jina Reader.
+
+Parked here: 101, 102, 103, 108. Reason: 101-103 are archived or dormant (section G already records it); 108 reads papers by search, which no lane does.
+
+**Rows 109-114, developer tools, 6.** What it contains: DuckDB, Playwright, Tesseract, Penpot, Docling, Marker. All 6 wired: DuckDB (data job), Playwright (page checks), Tesseract (scans), Penpot (diagrams), Docling and Marker (documents to tables).
+
+**Rows 115-120, the GTM sets, 6.** What it contains: Sales Skills, Outbound Kit, Lead Generation Skills, AI Sales Team, GTM Skills, Claude Outreach. All 6 wired into client reply, cold email and proposal routes.
+
+**Rows 121-126, the first import batch, 6.** What it contains: Impeccable, css-doodle, Spectral.js, Motion, anime.js, and one combined papers row. 5 wired; 126 pruned because 127-137 replaced it with one row per paper.
+
+Parked here: 126. Reason: superseded by rows 127-137.
+
+**Rows 127-137, the 11 papers.** What it contains: Attention, scaling laws, GPT-3, Chinchilla, chain-of-thought, InstructGPT, Constitutional AI, RAG, ReAct, LoRA, DPO. All 11 wired to the competition and research routes; 133 also to admin and rules writing.
+
+**Rows 138-164, the taste and video items, 27.** What it contains: GSAP, 13 visual-asset libraries, Three.js, Theatre.js, React Three Fiber, Blender MCP, Babylon.js, four video-generation models, five UI kits. 9 wired: 138 GSAP (reference until its licence is read), 140 Canvas UI (reference only, no-resale), 143 Tegaki, 148 Three.js, 152 Theatre.js, 153 React Three Fiber, 161 EvilCharts.
+
+Parked here: 139, 141, 142, 144, 145, 146, 147, 151, 154, 155, 156, 157, 158, 159, 160, 162, 163, 164. Reason: 139-151 visual-asset libraries with no page in our set that needs them; 154 Blender MCP (Blender is not installed where we run); 155 Babylon.js (duplicates Three.js); 156-159 GPU compute we do not pay for; 160, 162-164 named only inside a post whose links sit behind a DM gate, so they are names, not tools.
+
+**Rows 165-176, MengTo/Skills, 12.** What it contains: the repo, its five named 3D scenes, and six skill categories. All 12 wired: scenes to demo build, video-editing and procedural-film and media to video, ui and web-design to page build, workflow to admin and agent building.
+
+## What this means
+
+The library stops being a count and becomes a set of decisions: 86 rows reachable from a task today, 90 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
