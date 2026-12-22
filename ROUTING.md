@@ -91,6 +91,7 @@ If nothing here fits the task, do not conclude that nothing applies. Search the 
 - **111 Tesseract OCR** - scanned pages only.
 - **109 DuckDB** - the query layer when the data is a file, not a warehouse.
 - **161 EvilCharts** - chart layer for a product screen (repo link still gated).
+- **179 Reverse API Engineer** - when a site has data we are allowed to read and no API: it captures the site's own requests and writes a client. Never against a site whose terms forbid it, whatever the post claims.
 - Rule: a number on a dashboard is quoted in the currency we measured it in.
 
 ## A cold email or a first touch
@@ -100,6 +101,7 @@ If nothing here fits the task, do not conclude that nothing applies. Search the 
 - **11 Marketing Psychology** - only if the first line is doing the work.
 - **24 $100M Offers** - the offer frame, not the price.
 - **119 GTM Skills** - the playbook when the segment is new.
+- **178 client-acquisition ranking** - the channel mix check before writing: it names the three methods we never use (referrals, inbound community, a personalised Loom) and the one we lean on too hard (cold email alone).
 - **120 Claude Outreach** (`outreach-icp`, `outreach-offer`) - prompt text only; sending needs an Emelia account we do not have.
 - Hard rules, every time: HUNT-APPROVED in the lane file before any cold send; cap 3-5 a day from the address, whoever sends; one send then a full minute; a first touch ends with one easy question, never with words that teach the person how to decline; cold outreach sends from his Gmail unless he changes it, the5vs threads stay in the the5vs address, and applications follow the 17 Dec rule (his Gmail to continue one, the5vs for a new one); no price in a first touch.
 

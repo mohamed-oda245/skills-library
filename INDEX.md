@@ -312,6 +312,17 @@ https://www.instagram.com/reel/DhPOIX1KXLj/ (gamal_ai_, Arabic, 17h old at intak
 | # | Name | What it does | Source | Licence | Free | Lane | First use |
 |---|---|---|---|---|---|---|---|
 | 177 | Freefall | Voice and screen agent: it streams your screen and your voice, plans with a large model and hands quick judgments to a fast one, then clicks, types and scrolls in your apps. macOS 14+ (Windows and Linux in preview). Works with any model: OpenAI, Anthropic, Gemini, OpenRouter or a local one. MIT, 40,131 stars, pushed the day of intake. | https://github.com/walidboulanouar/freefall | MIT | the app is free; running it needs a model, local or an API key | none of ours yet | Parked, not used: it is a desktop app and our lanes run in a headless sandbox with no desktop to drive. It becomes useful the day a task needs to operate his own Mac, which is his machine and not ours |
+
+## L. Eighth and ninth links, 23 Dec 2026
+
+**Eighth:** https://www.instagram.com/reel/DfbO_2xP4cy/ (stevan.mp4, 6w). Its caption names no tool. The reel ranks 17 client-acquisition methods in five bands, read off the frames: ELITE (personalised Loom, inbound community, client referrals, ultra-targeted DM, cold personalised Loom); SOLID (niche cold DM, authority content, free audit, cold email); OKAY (portfolio website, LinkedIn outreach, social presence); LIMIT (generic cold email, outsourcing your outbound, cold email blast); AVOID (wait to be found, spam work for free, competing on Elance). The gated "CLIENTS" training was not used.
+
+**Ninth:** https://www.instagram.com/reel/DhAYRmuAyt4/ (nick_saraev, 6d). Names one tool, Reverse API Engineer, verified at https://github.com/kalil0321/reverse-api-engineer: MIT, 7,703 stars, pushed the day of intake, installs with `uv tool install reverse-api-engineer`, and drives an existing coding agent (Claude Code by default, or Codex, Cursor, Copilot, OpenCode, Hermes). It watches a site's own network traffic and writes a typed API client from it.
+
+| # | Name | What it does | Source | Licence | Free | Lane | First use |
+|---|---|---|---|---|---|---|---|
+| 178 | Client-acquisition ranking (17 methods) | A ranked list of how freelance and agency work actually arrives, from ELITE to AVOID. Not a tool: a method sheet. | https://www.instagram.com/reel/DfbO_2xP4cy/ | n/a | yes | client hunt, cold email | Routed, not yet used on a send: it is the check we run on our channel mix before writing. It names three things we do not do at all (client referrals, inbound community, a personalised Loom) and one we do too much of (cold email alone) |
+| 179 | Reverse API Engineer | Watches a website's own requests while an agent browses it, then writes a typed API client from what it saw. Needs an existing coding-agent login to drive it. | https://github.com/kalil0321/reverse-api-engineer | MIT | yes to install; needs a coding agent | data and BI, research | Routed for a data job, with a guardrail: only against sites whose terms allow it. The post advertises LinkedIn, Instagram and Reddit; we do not do that |
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
