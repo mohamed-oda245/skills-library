@@ -174,6 +174,34 @@ Opened, then rejected: archived or dormant. They are listed so nobody re-adds th
 | STORM | https://github.com/stanford-oval/storm | MIT | Last push 2025-09-30, 14 months dormant: usable code, unmaintained |
 | deep-research (dzhng) | https://github.com/dzhng/deep-research | MIT | Last push 2026-04-11, 8 months quiet: the idea is good, the repo is not maintained |
 
+## H. GTM skill sets evaluated 22 Dec 2026
+
+Read for the three gaps in the client-getting machine: scoring a business before we spend effort, deliverability and verification, and reply triage. Licence read from each repo's own file. Nothing here is copied into `skills/` yet; the row records the verdict and the reason, which is what the backlog is for.
+
+| # | Name | What it does | Source | Installable | Licence | Status | Folder |
+|---|---|---|---|---|---|---|---|
+| 115 | Sales Skills (manypicom) | 31 outbound skills with no paid tooling claimed: email-verification, email-deliverability, spf-dkim-dmarc-setup, inbox-rotation-scaling, email-warmup, bounce-recovery, catch-all-risky-emails, spam-filter-triggers, lead-scoring-qualification, icp-definition, job-posting-signals, technographic-signals, reply-handling, cold-email-copywriting, suppression-list-management, outbound-compliance. README states dig, curl, a spreadsheet and patience cover it. | https://github.com/manypicom/sales-skills | collection | MIT | VERIFIED | none (link only, not copied) |
+| 116 | Outbound Kit (KrishnaShuk) | 8 skills, one job each: hiring-radar (hiring-signal outreach), icp-radar, lead-hunter, rival-xray, call-dossier, dial-ready, talent-scout, zero-slop-email. | https://github.com/KrishnaShuk/outbound-kit | collection | MIT | VERIFIED | none (link only, not copied) |
+| 117 | Lead Generation Skills (Arsh-Singh1) | 11 skills, no API keys: ideal-customer-profile, lead-scoring, reply-handling, email-deliverability, cold-email, cold-email-sequence, lead-enrichment, outreach-tracker. Discovery sources are OpenStreetMap, the App Store and the business's own site. | https://github.com/Arsh-Singh1/lead-generation-skills | collection | MIT | VERIFIED | none (link only, not copied) |
+| 118 | AI Sales Team (zubair-trabzada) | 14 skills and 5 parallel agents: sales-qualify (BANT and MEDDIC), sales-prospect, sales-research, sales-contacts, sales-outreach, sales-objections, sales-prep, sales-proposal, sales-report-pdf. Python deps are reportlab, beautifulsoup4, requests: no paid API. | https://github.com/zubair-trabzada/ai-sales-team-claude | collection | MIT | VERIFIED | none (link only, not copied) |
+| 119 | GTM Skills (LeadMagic) | 211 skills across 25 categories with a skill lockfile and CI validation. The playbooks are plain markdown; the enrichment skills call LeadMagic and need its key. | https://github.com/LeadMagic/gtm-skills | collection | MIT | VERIFIED | none (link only, not copied) |
+| 120 | Claude Outreach (emelia-io) | 16 sub-skills and 5 sub-agents: outreach-icp, outreach-offer, outreach-replies, outreach-deliverability, outreach-verify, outreach-find-email, outreach-find-phone, outreach-sequence, outreach-audit. The sourcing, finding and sending path connects the Emelia MCP server and needs an Emelia account; the ICP, offer and reply sub-skills are prompt text. | https://github.com/emelia-io/claude-outreach | collection | MIT | VERIFIED | none (link only, not copied) |
+
+**Rejected the same day, with the reason:**
+
+| Name | Source | Licence | Why not |
+|---|---|---|---|
+| Cargo Skills | https://github.com/getcargohq/cargo-skills | MIT | Every skill runs on the Cargo CLI, which is paid |
+| Leadsets Skills | https://github.com/leadsets/leadsets-skills | MIT | Each skill calls Leadsets tools and needs a Leadsets account |
+| RouterGrowth skills | https://github.com/RouterGrowth/skills | MIT | Pay per call, no free tier |
+| MisarReach MCP | https://github.com/Misar-AI/misarreach-mcp | MIT | An MCP server that needs an account to do anything |
+| intent-outreach | https://github.com/jeremylongshore/intent-outreach | not read | Drafts only, needs your own data-provider keys |
+| claude-skills-linkedin | https://github.com/claude-dev-code/claude-skills-linkedin | not read | Needs LinkupAPI |
+| outreach-agent | https://github.com/Abhipaddy8/outreach-agent | not read | Needs Prospeo or Apollo credits |
+| ColdIQ GTM Skills | https://github.com/Cold-IQ/ColdIQ-s-GTM-Skills | none (no licence file) | No licence file, and every skill executes on ColdIQ's paid API |
+| Extruct gtm-skills | https://github.com/extruct-ai/gtm-skills | none (no licence file) | No licence file, and it needs Extruct, Perplexity, Prospeo, Fullenrich and Instantly keys |
+| agent-gtm-skills | https://github.com/chadboyda/agent-gtm-skills | none (no licence file) | No licence file: 18 good playbooks, nothing licensed to copy, no paid account needed either |
+
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
