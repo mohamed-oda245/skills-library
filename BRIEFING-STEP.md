@@ -11,4 +11,11 @@ Non-negotiable, on any task that sends a message to a person:
 - **One easy question.** A first touch ends with one easy question, never with words that teach the person how to decline. He killed the refusal invitation on 22 Dec: handing someone "not interested" is how we got it back.
 - **Which address.** Cold outreach email sends from his Gmail unless he changes it. the5vs threads stay in the the5vs address. Applications follow his 17 Dec rule: his Gmail to continue an existing application, the5vs for a new one.
 
+**4. Nothing that reads as machine-made.** This applies to everything we produce, not only pages.
+- No emoji used as headers, no template cards and gradients, no stock marketing sentences, no placeholder rhythm. A stranger should believe a studio made it.
+- Real typography, especially Arabic: a proper Arabic face, correct line height, correct numerals and punctuation. Arabic set in a Latin-first stack is the clearest tell there is.
+- Copy written for this specific recipient, with their own details in it, not a template with the name swapped.
+- Then the library, named: the rows you actually applied (121 Impeccable and 49 unslop are the two that exist for exactly this).
+- Before anything goes out, a hostile critique pass: what would make someone say this is AI-made, fix it, and report what you fixed.
+
 On any page, before it is called done: `npx -y impeccable detect <live url>` and axe both return zero, and you have looked at the rendered page yourself. A passing count is not a passing page.

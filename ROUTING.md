@@ -8,6 +8,17 @@ If nothing here fits the task, do not conclude that nothing applies. Search the 
 
 ---
 
+## Before any task: the machine-made tell
+
+This sits above every route below and applies to everything we produce.
+- No emoji as headers, no template cards and gradients, no stock marketing sentences, no placeholder rhythm. A stranger should believe a studio made it.
+- Real typography, especially Arabic: a proper Arabic face, correct line height, correct numerals and punctuation. Arabic set in a Latin-first stack is the clearest tell there is.
+- Copy written for this specific recipient with their own details in it.
+- Name the rows you applied, as everywhere else.
+- Before it goes out: a hostile critique pass. What would make someone say this is AI-made? Fix that, and report what you fixed. Rows 121 Impeccable and 49 unslop are the mechanical half of this pass; your eyes are the other half.
+
+---
+
 ## A client reply arrives
 - **117 Lead Generation Skills** (`reply-handling`) - the reply categories - classify before writing back.
 - **115 Sales Skills** (`email-deliverability`) - only for a bounce or spam notice - check the sending setup, not the words.
