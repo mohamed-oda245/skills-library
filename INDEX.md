@@ -304,6 +304,14 @@ His rule, 22 Dec: everything imported, nothing dropped, each row carrying the la
 **Sixth link, 22 Dec:** https://www.instagram.com/p/DgaGBSPjYYu/ (sanskaar.ai, "repositories that help you understand how AI agents work"). The caption carries no names, only a "comment Agents" gate; the names are on the slides, and the slides were not read in this pass. No rows from it yet, and no row invented to fill the gap.
 
 **Used tonight out of these 50 rows: 2.** 133 (Constitutional AI, the shape of every rules file we write) and 121 (Impeccable, run on 13 live pages). Everything else carries a lane and no use yet, with the reason on the row.
+
+## K. Seventh link, 23 Dec 2026
+
+https://www.instagram.com/reel/DhPOIX1KXLj/ (gamal_ai_, Arabic, 17h old at intake). The caption names nothing: it says the tool is free and open source and that the name comes by commenting "open". The name is on screen in the reel itself, in Arabic: "البرنامج ده اسمه Freefall" ("this program is called Freefall"), shown over a demo of a Gmail screen taking the spoken instruction "Reply to Grace at Elim Physio. Tuesday at 10 works." Nothing came from the comment gate.
+
+| # | Name | What it does | Source | Licence | Free | Lane | First use |
+|---|---|---|---|---|---|---|---|
+| 177 | Freefall | Voice and screen agent: it streams your screen and your voice, plans with a large model and hands quick judgments to a fast one, then clicks, types and scrolls in your apps. macOS 14+ (Windows and Linux in preview). Works with any model: OpenAI, Anthropic, Gemini, OpenRouter or a local one. MIT, 40,131 stars, pushed the day of intake. | https://github.com/walidboulanouar/freefall | MIT | the app is free; running it needs a model, local or an API key | none of ours yet | Parked, not used: it is a desktop app and our lanes run in a headless sandbox with no desktop to drive. It becomes useful the day a task needs to operate his own Mac, which is his machine and not ours |
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
@@ -435,3 +443,4 @@ His rule, 22 Dec: everything imported, nothing dropped, each row carrying the la
 - `penpot/` - SOURCE.md - dev tool
 - `docling/` - SOURCE.md - dev tool
 - `marker/` - SOURCE.md - dev tool
+

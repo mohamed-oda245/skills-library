@@ -2,7 +2,7 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 176 numbered rows, five of which (77-81) are used twice in the index, so 171 distinct items. **86 routed, 90 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 177 numbered rows, five of which (77-81) are used twice in the index, so 172 distinct items. **86 routed, 91 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
 ## Block by block
 
@@ -42,6 +42,8 @@ Parked here: 139, 141, 142, 144, 145, 146, 147, 151, 154, 155, 156, 157, 158, 15
 
 **Rows 165-176, MengTo/Skills, 12.** What it contains: the repo, its five named 3D scenes, and six skill categories. All 12 wired: scenes to demo build, video-editing and procedural-film and media to video, ui and web-design to page build, workflow to admin and agent building.
 
+**Row 177, the seventh link, 23 Dec.** Freefall, the voice and screen agent (MIT, 40,131 stars). Parked here: it is a desktop app for macOS, and our lanes run in a headless sandbox with no desktop to drive; running it also needs a model, local or a key. It comes back the day a task needs to operate his own Mac.
+
 ## What this means
 
-The library stops being a count and becomes a set of decisions: 86 rows reachable from a task today, 90 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
+The library stops being a count and becomes a set of decisions: 86 rows reachable from a task today, 91 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
