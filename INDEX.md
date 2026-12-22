@@ -242,6 +242,68 @@ The post's own PDF bundle sits behind a "comment PAPERS" gate. The titles are on
 | Theatre.js, React Three Fiber, Babylon.js, Blender MCP | link 3 caption | mixed | 3D stack with no current use in our page set |
 | Liquid Glass, Looseleaf, Tegaki, Hairline, ascii.rest, GLSL Studies, MapToPoster, Pixelcore, Anatomy, Cloud Lab, Dimensional Drawing | https://novitckii.com/resources/ai-taste-repos/ | mostly MIT | Visual-asset libraries; parked as a group, nothing in the current page set needs them |
 
+## J. Every item from six links, with a lane and a first use (22-23 Dec 2026)
+
+His rule, 22 Dec: everything imported, nothing dropped, each row carrying the lane it serves and the first real use. Licence column read from the repo's own licence field through the GitHub API on 22 Dec, not from a post. "Free" means free to run here with no paid account; it does not mean free to ship.
+
+| # | Name | What it does | Source | Licence | Free | Lane | First use |
+|---|---|---|---|---|---|---|---|
+| 127 | Attention Is All You Need (2017) | The transformer paper. | https://arxiv.org/abs/1706.03762 | arXiv licence, free to read | yes | AI positioning, AlphaNova write-ups | none yet: read, not cited. The one line it changes is "we build on transformer-era work", which is already implied |
+| 128 | Scaling Laws for Neural Language Models (2020) | Loss falls as a power law in size, data and compute. | https://arxiv.org/abs/2001.08361 | arXiv, free | yes | AlphaNova measurement | none yet: the compute/loss tradeoff is not what we write about |
+| 129 | Language Models are Few-Shot Learners (2020) | In-context learning from a few examples. | https://arxiv.org/abs/2005.14165 | arXiv, free | yes | prompt craft, all lanes | none yet: practised, not written up |
+| 130 | Training Compute-Optimal LLMs (Chinchilla, 2022) | Data and parameters should scale together. | https://arxiv.org/abs/2203.15556 | arXiv, free | yes | AlphaNova measurement | none yet |
+| 131 | Chain-of-Thought Prompting (2022) | Worked steps beat answer-only prompting. | https://arxiv.org/abs/2201.11903 | arXiv, free | yes | prompt craft | none yet |
+| 132 | InstructGPT / RLHF (2022) | Human rankings turn a completion engine into an assistant. | https://arxiv.org/abs/2203.02155 | arXiv, free | yes | AI positioning | none yet |
+| 133 | Constitutional AI (2022) | The model critiques itself against written rules. | https://arxiv.org/abs/2212.08073 | arXiv, free | yes | how we write agent rules files | USED: it is the reason every rules file we write is a short written constitution rather than a list of preferences. Applied in the library gate tonight |
+| 134 | RAG (2020) | Retrieve first, then generate. | https://arxiv.org/abs/2005.11401 | arXiv, free | yes | clinic assistant, AlphaNova | none yet: the clinic bot already answers from clinic data, which is RAG-shaped, but no write-up names it |
+| 135 | ReAct (2022) | Reason and act in a loop, using tools. | https://arxiv.org/abs/2210.03629 | arXiv, free | yes | agent design, all lanes | none yet |
+| 136 | LoRA (2021) | Freeze the model, train small matrices. | https://arxiv.org/abs/2106.09685 | arXiv, free | yes | AlphaNova | none yet |
+| 137 | DPO (2023) | Preference pairs without a reward model. | https://arxiv.org/abs/2305.18290 | arXiv, free | yes | AlphaNova | none yet |
+| 138 | GSAP | High-performance JS animation. | https://github.com/greensock/GSAP | own free licence (not OSI) | yes | site and demos | none yet: we animate in CSS today. Licence needs reading before we ship it |
+| 139 | Dimensional Drawing | Apple-style dimensional drawings of UI components. | https://github.com/enesozturk/dimensional-drawing | MIT | yes | design assets | none yet |
+| 140 | Canvas UI | Creative canvas components with WebGL over real HTML. | https://github.com/DavidHDev/canvas-ui | NOASSERTION: no-resale terms | yes to read and learn | design reference | none, and it will stay none: its licence forbids the commercial use our pages are for |
+| 141 | Liquid Glass | Refracting glass controls for React. | https://github.com/bilalgursen/liquid-glass | MIT | yes | design assets | none yet |
+| 142 | Looseleaf | 123 hand-drawn-looking React components. | https://github.com/kevintngo/looseleaf | MIT | yes | design assets | none yet |
+| 143 | Tegaki | Handwriting animation for any font. | https://github.com/gkurt/tegaki | MIT | yes | video and editing | none yet: a strong candidate for the Arabic title cards |
+| 144 | Hairline | Isometric line figures that answer the pointer. | https://github.com/lucasmarkes/hairline | MIT | yes | site and demos | none yet |
+| 145 | ascii.rest | Animated ASCII art for the web. | https://github.com/bas3line/ascii | MIT | yes | design assets | none yet |
+| 146 | GLSL Studies | 1000 procedural graphics studies for WebGL2. | https://github.com/gokayfem/glsl-studies | MIT | yes | design reference | none yet |
+| 147 | MapToPoster | City map art. | https://github.com/originalankur/maptoposter | MIT | yes | design assets | none yet: needs map data, no lane use |
+| 148 | Three.js | The 3D library. | https://github.com/mrdoob/three.js | MIT | yes | site and demos | none yet |
+| 149 | Pixelcore | Agent skill for pixel-art games and animation. | https://github.com/xikhar/pixelcore | MIT | yes | video and editing | none yet |
+| 150 | Anatomy | Agent skill for isometric illustrations of machines. | https://github.com/wheresryan22/anatomy | MIT | yes | design assets | none yet |
+| 151 | Cloud Lab | Volumetric clouds in WebGL2. | https://github.com/lovisdotio/cloud-lab | MIT | yes | design reference | none yet |
+| 152 | Theatre.js | Motion design editor for the web. | https://github.com/theatre-js/theatre | Apache-2.0 | yes | video and editing | none yet: last push Aug 2024 |
+| 153 | React Three Fiber | React renderer for Three.js. | https://github.com/pmndrs/react-three-fiber | MIT | yes | site and demos | none yet |
+| 154 | Blender MCP | Drives Blender from an agent. | https://github.com/ahujasid/blender-mcp | licence not read (repo moved) | yes | design and 3D | none, and not soon: needs Blender installed |
+| 155 | Babylon.js | Full 3D engine. | https://github.com/BabylonJS/Babylon.js | Apache-2.0 | yes | site and demos | none yet |
+| 156 | ComfyUI | Node-based image and video generation. | https://github.com/Comfy-Org/ComfyUI | GPL-3.0 | yes to run, needs a GPU | video and editing | none, and cannot be: needs GPU compute we do not pay for |
+| 157 | Wan 2.1 | Open video generation model. | https://github.com/Wan-Video/Wan2.1 | Apache-2.0 | weights free, needs a GPU | video and editing | none, same reason: GPU compute |
+| 158 | HunyuanVideo | Large video generation framework. | https://github.com/Tencent-Hunyuan/HunyuanVideo | Tencent licence, NOASSERTION | weights free, needs a GPU | video and editing | none, same reason |
+| 159 | LTX-Video | Fast video generation. | https://github.com/Lightricks/LTX-Video | Apache-2.0 | weights free, needs a GPU | video and editing | none, same reason |
+| 160 | mapcn | Map components for product screens. | https://www.instagram.com/p/Dg7KiugHEb2/ (named in caption) | not read | unknown | site and demos | none yet: link 4 named it, the repo link is behind a DM gate |
+| 161 | EvilCharts | Chart layer for product screens. | same post | not read | unknown | data and BI delivery | none yet, same reason |
+| 162 | Kibo UI | Product block kit for real screens. | same post | not read | unknown | site and demos | none yet, same reason |
+| 163 | ReUI | Product block kit, second option. | same post | not read | unknown | site and demos | none yet, same reason |
+| 164 | Motion Primitives | Motion layer for small interactions. | same post | not read | unknown | site and demos | none yet, same reason |
+| 165 | MengTo/Skills | 310 agent skill files for 3D web pages, Codex and Claude. | https://github.com/MengTo/Skills | MIT | yes | site and demos, video | none yet |
+| 166 | Scene: cursor robot, rain on glass buttons | A skill for a robot that follows the cursor. | https://github.com/MengTo/Skills (RAIN-HOLLOW.md) | MIT | yes | site and demos | none yet |
+| 167 | Scene: 3D objects dissolving into particles | Particle dissolve skill. | same repo, agent-skills/3d | MIT | yes | site and demos | none yet |
+| 168 | Scene: ink drawings that reveal on hover | Illustration reveal skill. | same repo, agent-skills/illustration | MIT | yes | design assets | none yet |
+| 169 | Scene: endless motorbike ride in Three.js | Three.js scroll scene skill. | same repo, agent-skills/3d | MIT | yes | site and demos | none yet |
+| 170 | Scene: a room you can look around | Five skills combined into a walkable room. | https://github.com/MengTo/Skills (ROOM-07.md) | MIT | yes | site and demos | none yet |
+| 171 | Skills: video-editing | Editing skill files. | same repo, agent-skills/video-editing | MIT | yes | video and editing | none yet |
+| 172 | Skills: procedural-film | Procedural film skill files. | same repo, agent-skills/procedural-film | MIT | yes | video and editing | none yet |
+| 173 | Skills: media | Media handling skill files. | same repo, agent-skills/media | MIT | yes | video and editing | none yet |
+| 174 | Skills: ui | UI skill files. | same repo, agent-skills/ui | MIT | yes | site and demos | none yet |
+| 175 | Skills: web-design | Web design skill files. | same repo, agent-skills/web-design | MIT | yes | site and demos | none yet |
+| 176 | Skills: workflow | Workflow skill files. | same repo, agent-skills/workflow | MIT | yes | admin and reporting | none yet |
+
+**Already in the library before tonight, so not rowed twice:** unslop (row in section A), shadcn/ui, Impeccable (121), css-doodle (122), Spectral.js (123), Motion (124), anime.js (125), GSAP and Three.js appear in both the taste list and the video post and are rowed once each (138, 148).
+
+**Sixth link, 22 Dec:** https://www.instagram.com/p/DgaGBSPjYYu/ (sanskaar.ai, "repositories that help you understand how AI agents work"). The caption carries no names, only a "comment Agents" gate; the names are on the slides, and the slides were not read in this pass. No rows from it yet, and no row invented to fill the gap.
+
+**Used tonight out of these 50 rows: 2.** 133 (Constitutional AI, the shape of every rules file we write) and 121 (Impeccable, run on 13 live pages). Everything else carries a lane and no use yet, with the reason on the row.
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
