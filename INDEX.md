@@ -356,6 +356,14 @@ https://www.instagram.com/reel/DakwVRrp3tb/ (thesaar.ai, 23w). Names one product
 | # | Name | What it does | Source | Licence | Free | Lane | First use |
 |---|---|---|---|---|---|---|---|
 | 187 | 20sec.video / NYC Agent Pilot | Turns a listing's own photos, floor plan or a phone video into a secure, trackable pre-walkthrough link tied to the property address. The prospect walks it before any in-person showing, so the agent only turns up for people who have already qualified themselves. | https://20sec.video (live; the site titles itself "20sec Apps", and I did not find a page of its own for the NYC Agent Pilot offer) | commercial product | no, it is a paid product | real-estate demos, client pitch | Routed: it names the half of tonight's builds we do not have. Zed West and River Hall both show a property well and tell us nothing about who looked. A per-prospect link with opens and room dwell is the difference between a demo and something an office can run its day on |
+
+## P. Fourteenth link, 23 Dec 2026
+
+https://www.instagram.com/reel/Df4gX2ntDHw/ (hamzaali.pro, 4w). The caption describes the skill in full but does not name the repo; the gate ("comment CLIENT") offers the skill and a setup guide. Found on the open web instead of commenting: https://github.com/alexyc9381/client-room-skill - MIT, 19 stars, pushed 27 Oct 2026, "Lock 12 Claudes in a room until they find you paying clients: 4 ways to hunt, a secret vote, your top 3 with proof and a first message."
+
+| # | Name | What it does | Source | Licence | Free | Lane | First use |
+|---|---|---|---|---|---|---|---|
+| 188 | client-room-skill | A Claude Code skill that runs twelve agents on a lead hunt: eight scouts working the live web (new businesses, people asking for the service, bad Google reviews, old websites, freelance jobs), one teardown agent that throws out anything weak, closed or out of date, three judges that score who can pay, who fits and who needs it now, then a secret vote on the top three. Output is three businesses with the proof behind each and a first message, which the person sends themselves. Runs best on a paid Claude plan. | https://github.com/alexyc9381/client-room-skill | MIT | the skill is free; it needs a paid Claude plan to run well | client hunt | Routed, and it is the most directly useful thing in the last five links: our lead hunt already finds and scores, but it has no adversarial step. The teardown agent plus the secret vote is the filter our queue lacks, and the "you send it, it never contacts anyone" design is the same rule this lane runs on |
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.

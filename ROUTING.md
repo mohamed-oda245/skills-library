@@ -111,6 +111,7 @@ This sits above every route below and applies to everything we produce.
 ## A cold email or a first touch
 - **116 Outbound Kit** (`lead-hunter`, `icp-radar`) - pick the business before writing a word.
 - **117 Lead Generation Skills** (`lead-scoring`, `cold-email`) - the scoring rule and the first-touch shape.
+- **188 client-room-skill** - the adversarial step our queue does not have: a teardown agent that kills weak, closed or stale leads, three judges scoring who can pay, and a secret vote on the top three. Run it before writing openers, never instead of checking the lead ourselves.
 - **10 Copywriting** and **23 StoryBrand Messaging** - one problem, one proof, one ask.
 - **11 Marketing Psychology** - only if the first line is doing the work.
 - **24 $100M Offers** - the offer frame, not the price.
