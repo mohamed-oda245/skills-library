@@ -120,6 +120,8 @@ This sits above every route below and applies to everything we produce.
 - **121 Impeccable** - gate before showing it.
 - **165 MengTo/Skills** and **166-170** its five named scenes - start from a skill file, not a blank page.
 - **148 Three.js** or **153 React Three Fiber** - only when the demo is genuinely 3D.
+- **181 system-atlas** - a 3D map of how a client's work actually flows; the strongest sales asset in the library for a first meeting.
+- **182 dream-loop**, **183 pretext** - hero visuals only, and only when the page can carry a strong effect without dating.
 - **45 Webapp Testing** - drive the demo before you show it.
 - **1**, **2**, **4**, **6** - at most two taste items, or it looks like a kit.
 
@@ -135,6 +137,7 @@ This sits above every route below and applies to everything we produce.
 - **135 ReAct** - the reason-and-act loop under every agent we build.
 - **134 RAG** - when the agent must answer from documents.
 - **149 Pixelcore**, **150 Anatomy** - only for art or illustration agents.
+- **180 Hermes Agent** - the second runtime that can host a skill-driven agent with a model you supply; read its LICENSE before building on it (MIT text, but GitHub reports NOASSERTION).
 
 ---
 

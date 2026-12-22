@@ -323,6 +323,19 @@ https://www.instagram.com/reel/DhPOIX1KXLj/ (gamal_ai_, Arabic, 17h old at intak
 |---|---|---|---|---|---|---|---|
 | 178 | Client-acquisition ranking (17 methods) | A ranked list of how freelance and agency work actually arrives, from ELITE to AVOID. Not a tool: a method sheet. | https://www.instagram.com/reel/DfbO_2xP4cy/ | n/a | yes | client hunt, cold email | Routed, not yet used on a send: it is the check we run on our channel mix before writing. It names three things we do not do at all (client referrals, inbound community, a personalised Loom) and one we do too much of (cold email alone) |
 | 179 | Reverse API Engineer | Watches a website's own requests while an agent browses it, then writes a typed API client from what it saw. Needs an existing coding-agent login to drive it. | https://github.com/kalil0321/reverse-api-engineer | MIT | yes to install; needs a coding agent | data and BI, research | Routed for a data job, with a guardrail: only against sites whose terms allow it. The post advertises LinkedIn, Instagram and Reddit; we do not do that |
+
+## M. Tenth link, 23 Dec 2026
+
+https://www.instagram.com/p/Dgw64JEE1lP/ (julian.goldie_, 1w). The caption names everything publicly: Hermes Agent and five of its skills, with the command to find each. The comment gate only offers the same five as a DM bundle, so nothing was taken from it.
+
+| # | Name | What it does | Source | Licence | Free | Lane | First use |
+|---|---|---|---|---|---|---|---|
+| 180 | Hermes Agent | An open-source agent runtime with a skills hub (the post claims 100,000+ skills; the hub is searched with `hermes skills search`). You bring the model. 275,495 stars, pushed the day of intake. | https://github.com/NousResearch/hermes-agent | LICENSE is the MIT text ("MIT License, Copyright (c) 2025 Nous Research"), but GitHub reports NOASSERTION, so read the file before we ship anything built on it | yes; the model is yours | building an agent or a skill; also a candidate runtime for the voice-and-screen line | Routed, not yet run: it is the second runtime that could host a voice agent with skills, next to Freefall. Not tested tonight, and not to be installed before the key question is settled |
+| 181 | Skill: system-atlas | Builds a 3D city that shows how a team or a project flows. `hermes skills search system-atlas` | Hermes Skills Hub, named in https://www.instagram.com/p/Dgw64JEE1lP/ | hub skill, licence not read | yes | demo build, client pitch | Routed: it is the one thing in this post worth building for us. A 3D map of a clinic's day (who calls whom, where the queue forms) is a sales asset that shows an office its own problem, which is what our offer page argues in words |
+| 182 | Skill: dream-loop | Builds a glowing 3D world from a description. `hermes skills search dream-loop` | same post | hub skill, licence not read | yes | design assets | Routed as an option for a hero visual; nothing in our page set needs it today |
+| 183 | Skill: pretext | Type that flows around a 3D orb. `hermes skills search pretext` | same post | hub skill, licence not read | yes | page build | Routed as an option for a hero; parked in practice until a page wants that treatment, because it is a strong effect that dates fast |
+
+Two of the five are already in the library: **150 Anatomy** (wheresryan22/anatomy) and **57 Scrollcraft**, both of which are also Hermes skills under the same names. Their rows stand; this section records that they are reachable through the hub as well.
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
