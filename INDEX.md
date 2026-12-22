@@ -202,6 +202,46 @@ Read for the three gaps in the client-getting machine: scoring a business before
 | Extruct gtm-skills | https://github.com/extruct-ai/gtm-skills | none (no licence file) | No licence file, and it needs Extruct, Perplexity, Prospeo, Fullenrich and Instantly keys |
 | agent-gtm-skills | https://github.com/chadboyda/agent-gtm-skills | none (no licence file) | No licence file: 18 good playbooks, nothing licensed to copy, no paid account needed either |
 
+## I. From three Instagram links, 22 Dec 2026
+
+Intake from three posts he sent that night. Each item read on the open web, licence read where a licence file was reachable, and one of them run against our own live page.
+
+| # | Name | What it does | Source | Installable | Licence | Status | Folder |
+|---|---|---|---|---|---|---|---|
+| 121 | Impeccable | Design anti-pattern detector: runs against a live URL and names concrete defects (nested cards, unbalanced headings, contrast, spacing). `npx -y impeccable detect <url>`. | https://github.com/pbakaus/impeccable | npx, no account | Apache-2.0 | VERIFIED (LICENSE read) and RUN on /offer/ 22 Dec | none (npx, not copied) |
+| 122 | css-doodle | Generative CSS patterns and backgrounds, no image files. | https://github.com/css-doodle/css-doodle | script tag / npm | MPL-2.0 | guide-read, LICENSE not read | none (link only) |
+| 123 | Spectral.js | Pigment-style colour mixing, so palettes blend the way paint does. | https://github.com/rvanwijnen/spectral.js | npm / script tag | MIT | guide-read, LICENSE not read | none (link only) |
+| 124 | Motion | Animation library; the maintained successor to Framer Motion. | https://github.com/motiondivision/motion | npm / script tag | MIT | VERIFIED (repo page) | none (link only) |
+| 125 | anime.js | Small animation library for timelines and SVG. | https://github.com/juliangarnier/anime | npm / script tag | MIT | VERIFIED (repo page) | none (link only) |
+| 126 | 11-paper LLM reading list | The papers under every LLM tool, with arXiv IDs, listed below. | https://www.instagram.com/p/DhDMZ5RDHg1/ | reading | n/a | VERIFIED: all 11 titles checked against the arXiv API 22 Dec | none (link only) |
+
+**Run proof, row 121.** `npx -y impeccable detect https://the5vs-clinic-demos.pages.dev/offer/` returned 2 anti-patterns (`nested-cards` x2) and 1 advisory (`unbalanced-heading`, last line 21% width). Real defects on a page we published.
+
+**The 11 papers (titles read from the slides, each one matched to its arXiv record):**
+
+1. Attention Is All You Need, 2017, Google. https://arxiv.org/abs/1706.03762
+2. Scaling Laws for Neural Language Models, 2020, OpenAI. https://arxiv.org/abs/2001.08361
+3. Language Models are Few-Shot Learners, 2020, OpenAI. https://arxiv.org/abs/2005.14165
+4. Training Compute-Optimal Large Language Models, 2022, DeepMind. https://arxiv.org/abs/2203.15556
+5. Chain-of-Thought Prompting Elicits Reasoning in Large Language Models, 2022, Google. https://arxiv.org/abs/2201.11903
+6. Training Language Models to Follow Instructions with Human Feedback, 2022, OpenAI. https://arxiv.org/abs/2203.02155
+7. Constitutional AI: Harmlessness from AI Feedback, 2022, Anthropic. https://arxiv.org/abs/2212.08073
+8. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, 2020, Meta AI. https://arxiv.org/abs/2005.11401
+9. ReAct: Synergizing Reasoning and Acting in Language Models, 2022, Princeton and Google. https://arxiv.org/abs/2210.03629
+10. LoRA: Low-Rank Adaptation of Large Language Models, 2021, Microsoft. https://arxiv.org/abs/2106.09685
+11. Direct Preference Optimization: Your Language Model is Secretly a Reward Model, 2023, Stanford. https://arxiv.org/abs/2305.18290
+
+The post's own PDF bundle sits behind a "comment PAPERS" gate. The titles are on the public slides, so nothing was taken from the gate.
+
+**Rejected, with the reason:**
+
+| Name | Source | Licence | Why not |
+|---|---|---|---|
+| Canvas UI | https://github.com/DavidHDev/canvas-ui | no-resale terms | Our pages are commercial work; the licence forbids resale |
+| ComfyUI, Wan 2.1, HunyuanVideo, LTX-Video | link 3 caption | mixed | GPU-bound video generation; nothing in this lane can run them without paid compute |
+| Theatre.js, React Three Fiber, Babylon.js, Blender MCP | link 3 caption | mixed | 3D stack with no current use in our page set |
+| Liquid Glass, Looseleaf, Tegaki, Hairline, ascii.rest, GLSL Studies, MapToPoster, Pixelcore, Anatomy, Cloud Lab, Dimensional Drawing | https://novitckii.com/resources/ai-taste-repos/ | mostly MIT | Visual-asset libraries; parked as a group, nothing in the current page set needs them |
+
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
