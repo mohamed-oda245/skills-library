@@ -94,7 +94,8 @@ This sits above every route below and applies to everything we produce.
 - **165 MengTo/Skills** - 3D and motion scenes for a b-roll insert.
 - **152 Theatre.js** - keyframed motion for a title sequence.
 - **184 Higgsfield** and **185 Kling** - only for a clip of geometry we built ourselves, and the page says it is a render. Never to make a real place look like something it is not.
-- **186 plan-to-walkthrough pipeline** - the product shape for a property: plan, fly-through, floor selector, walk inside. Build the selector first; it is the part we do not have.
+- **186 plan-to-walkthrough pipeline** - the product shape for a property: plan, fly-through, floor selector, walk inside.
+- **187 20sec.video / NYC Agent Pilot** - the gate and the tracking on top of it: a per-prospect link, opens and room dwell logged, so the office sees who is serious before it sends anyone. This is the part that turns a walkthrough into an operation.
 - Standard (his): cinematic, voice-over with music, never a plain screen recording, reviewer 9.5 or above.
 - Cannot route: 156-159 need GPU compute we do not pay for.
 

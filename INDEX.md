@@ -348,6 +348,14 @@ Two of the five are already in the library: **150 Anatomy** (wheresryan22/anatom
 | 184 | Higgsfield | Cloud image and video generation, used in the reel to turn a rendered frame into something that reads as a photograph. | https://higgsfield.ai | commercial service | free tier, then paid credits; the price was not read from a pricing page tonight, so treat it as unverified | video, design assets | Routed with a hard caveat: it can make our own modelled geometry look photographic, but it must never be used to make a real venue look like something it is not. For River Hall that means a clearly labelled concept clip of our model, never a stand-in photo of Sakia's hall |
 | 185 | Kling | Video generation model, used in the reel to turn two stills into a moving clip. | https://klingai.com | commercial service | free credits, then paid | video | Same caveat as 184. The honest use for the ticket demo is a short fly-through of the geometry we actually built, labelled as a render |
 | 186 | Plan-to-walkthrough pipeline | The method, not a tool: 2D floor plan to 3D, a camera fly-through, two stills, a short video, and one page where the buyer picks a floor and walks inside. | https://www.instagram.com/reel/DhKjG9PtQbI/ | n/a | the tools inside it are not free at scale | real-estate demos, client pitch | Routed as the product shape: it is what the Zed West and River Hall builds already are, and the reel is the first time we have seen the whole sequence written down. The reusable half is the floor selector plus the fly-in, which we do not have yet |
+
+## O. Thirteenth link, 23 Dec 2026
+
+https://www.instagram.com/reel/DakwVRrp3tb/ (thesaar.ai, 23w). Names one product: the NYC Agent Pilot by 20sec.video. The post is a description of the offer, not a tool list, and there is no gate to work around.
+
+| # | Name | What it does | Source | Licence | Free | Lane | First use |
+|---|---|---|---|---|---|---|---|
+| 187 | 20sec.video / NYC Agent Pilot | Turns a listing's own photos, floor plan or a phone video into a secure, trackable pre-walkthrough link tied to the property address. The prospect walks it before any in-person showing, so the agent only turns up for people who have already qualified themselves. | https://20sec.video (live; the site titles itself "20sec Apps", and I did not find a page of its own for the NYC Agent Pilot offer) | commercial product | no, it is a paid product | real-estate demos, client pitch | Routed: it names the half of tonight's builds we do not have. Zed West and River Hall both show a property well and tell us nothing about who looked. A per-prospect link with opens and room dwell is the difference between a demo and something an office can run its day on |
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
