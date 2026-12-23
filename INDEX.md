@@ -505,6 +505,32 @@ Two passes, as asked. Every row was checked against the project's own repository
 
 **Honest count for this round.** 18 rows added. Genuinely additive: 5 (220, 221, 225, 232, 233). Candidates that need a real test before anyone promises them: 9 (222, 223, 228, 230, 231, 234, 235, 236, 237). Parked with the reason on the row: 4 (224, 226, 227, 229). Rows in real use from this round: 0, because nothing here has run yet - the count that matters is tomorrow's, not today's.
 
+## X. 360 virtual tours for real estate, 24 Dec 2026: methods, not a reading list
+
+He asked for tutorials, guides, repos and sources on how a 360 tour is actually made. This category holds the method in each one, in the order a tour is built, so a lane does not have to rediscover it. Every link was opened on 24 Dec; where a repo has no licence that is said on the row rather than smoothed over.
+
+**The four things that decide whether a tour works**, and they hold for every item below:
+1. **The input is one equirectangular image at 2:1** - width exactly twice the height, the whole sphere flattened. Every viewer here takes that file and nothing else.
+2. **The viewer is not optional.** Showing the same image flat is what makes glazing bow into an arch and walls lean: a flat render of a 360 image is a distorted picture, not a room. The image is only correct when it is wrapped on a sphere and seen through a camera at the centre.
+3. **Three.js is the full-control option** - camera, projection, hotspots and animation written by us. It is what our own tour page uses.
+4. **Pannellum is the drop-in option** - about 21 kB gzipped, one file, one script tag, no build step: the right answer for a client who wants a simple tour on a page. **Marzipano is the one to reach for when the tour spans several rooms with hotspots between them**, because it tiles the image and stays smooth on a phone with large panoramas.
+
+**Free tier: all of these are free and open source. Nothing here is paid, and no item needs an account or a card.**
+
+| # | Name | The method in it, and what to take | Source | Licence | Where it applies |
+|---|---|---|---|---|---|
+| 238 | three.js equirectangular panorama example | The shortest working sphere: a 2:1 texture mapped to the inside of a sphere with the camera at its centre, mouse or touch to look around. Take the geometry and the texture mapping, then write the camera path and hotspots yourself. | https://threejs.org/examples/webgl_panorama_equirectangular.html | MIT (three.js) | The tour page when we want control over movement, hotspots and UI |
+| 239 | Pannellum "Simple tutorial" | The five-minute path: one `<script>`, one `<div>`, one config object with `panorama` and `type: equirectangular`. Take the config shape and the hotspot syntax; it is the fastest way to get a client's first tour on a page. | https://pannellum.org/documentation/overview/tutorial/ | MIT (Pannellum, row 193) | A single-room tour for a client who wants something simple |
+| 240 | simple-marzipano-viewer (mvtango) | A single-file HTML app derived from Marzipano's own demo: read it to see how a Marzipano scene, hotspots and the tile source are wired together. It carries **no licence** and its last push was June 2018, so read it as an example and do not ship it. | https://github.com/mvtango/simple-marzipano-viewer | none stated | Reference only, for wiring Marzipano (row 194) |
+| 241 | egjs-view360 (Naver) | A 360 viewing library with framework wrappers: equirectangular, cubemap and tiled projections, plus a projector API for adding markers. Take it when the tour has to live inside an existing React or Vue app rather than a plain page. MIT, 559 stars, last push Jan 2024. | https://github.com/naver/egjs-view360 | MIT | A tour embedded in an app, not a standalone page |
+| 242 | BlenderNation: how to create a 360 panoramic image in Blender (16 Mar 2024) | The production method: render with Blender's panoramic camera set to equirectangular, keep the output at exactly 2:1, and set the camera at eye height in the middle of the room so the horizon lands where a standing person sees it. | https://www.blendernation.com/2024/03/16/how-to-create-a-360-panoramic-image-in-blender/ | article, method only | Producing the image when there is no phone on site |
+| 243 | Video: "Create 360 Panoramic Images and Videos in BLENDER" (Brandon 3D) | The same production method shown end to end, including rendering a still and a video panorama from one camera setup. Watch it once, then work from the written method above. | https://www.youtube.com/watch?v=1qkldqKMvuM | video, method only | Producing panoramas from a model |
+| 244 | Video: "Professional Blender Arch-vis Tutorial - Moody Room" (iMeshh) | Not a 360 tutorial: it is the lighting and materials pass that makes a rendered interior read as a photograph instead of a render, which is the difference between a tour a buyer trusts and one that looks synthetic. Use it on the scene before the panorama is rendered. | https://www.youtube.com/watch?v=VvQW5we8GkA | video, method only | The look of a rendered tour |
+
+**How the pieces fit, in build order:** produce or shoot the equirectangular image (242, 243, or the phone's own panorama mode), finish its look if it is rendered (244), stitch if it came from several phone shots (225 OpenStitching), cut the weight (196 Squoosh, 197 sharp), then view it - 239 Pannellum for one room, 194 Marzipano with 198 its plugins for several, 238 three.js when we need control, 241 egjs-view360 when it lives inside an app.
+
+**In use: 0. Routed: 6** (238, 239, 241, 242, 243, 244). **Parked: 1** (240, no licence). Rows 193 Pannellum and 194 Marzipano already exist and are referenced here rather than rowed twice.
+
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
