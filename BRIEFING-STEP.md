@@ -1,5 +1,11 @@
 # The routing step: paste into every lane briefing
 
+**The three lines to paste into a brief (keep them first, before the job):**
+1. Read https://github.com/mohamed-oda245/skills-library/blob/main/ROUTING.md before you start, and find your task type.
+2. Your first status starts with `routed:` and the row numbers you pulled, plus one line each on how you apply them. Nothing applies: write `routed: nothing`.
+3. A row you needed that is parked is not off limits: use it, then say so.
+
+
 Before you start any task, do this and show it in your first status:
 
 1. Read https://github.com/mohamed-oda245/skills-library/blob/main/ROUTING.md and find the task type.
