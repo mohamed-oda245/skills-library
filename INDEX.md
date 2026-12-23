@@ -615,6 +615,15 @@ Every line below was read from its publisher's own page on 24 Dec 2026. The ques
 | 291 | LiteLLM | A self-hosted proxy that puts one OpenAI-shaped endpoint in front of every provider, with a budget and a key per project. Use it to keep spend visible across lanes. | The repository reports its licence as Other: the core is free to self-host and some features sit under a commercial licence, which the repo states. No card, no account. | pass-through | Free and routed |
 | 292 | Portkey | The other gateway: routing, retries and guardrails in front of any provider. | The open-source gateway is MIT and free to self-host. The hosted pricing page would not load on two attempts, so the free cloud tier's size is unverified. | pass-through | Free and routed, gateway only |
 
+### Y6. IDEs
+
+| # | Name | What it is | Licence / free / key | Checked |
+|---|---|---|---|---|
+| 279 | VS Code | Microsoft's editor, and the surface most of the agents above plug into; its own docs are where the definition of a tool in an agent loop comes from. | free to use; the Microsoft build is not open source, and the code-oss core is MIT - I did not re-read the repository today | 24 Dec |
+| 280 | Zed | A fast editor with a built-in agent panel that can host external agents. NOASSERTION on GitHub (97,497 stars, pushed 23 Dec 2026): its licence is a mix, so read it before embedding it. | free to use, custom licence | 24 Dec, live |
+| 281 | Windsurf | An agent-first editor. | paid beyond a trial | Parked: paid |
+| 282 | JetBrains AI | JetBrains' assistant inside its IDEs. | paid | Parked: paid |
+
 ### Y7. Catalogs and registries (the seven entries the first parse missed)
 
 These are the entries the directory's markup hid from the first pass. All seven are free to browse, and none of them is installed by being rowed.
@@ -628,15 +637,6 @@ These are the entries the directory's markup hid from the first pass. All seven 
 | 297 | Agent Skills (agentskills.io) | The open standard behind SKILL.md, now at the Agentic AI Foundation, with the spec and the list of agents that support it. The reason our own skill files travel. | free, no key | 24 Dec |
 | 298 | Claude community marketplace | Anthropic's second marketplace: third-party plugins their authors submitted, not added by default. Same review as any third-party code. | free; the code is third-party and unreviewed | 24 Dec |
 | 299 | Gemini CLI extensions | The gallery of Gemini CLI extensions, which bundle MCP servers, commands, hooks and skills, the plugin equivalent for Gemini CLI (row 262). | free, no key | 24 Dec |
-
-### Y6. IDEs
-
-| # | Name | What it is | Licence / free / key | Checked |
-|---|---|---|---|---|
-| 279 | VS Code | Microsoft's editor, and the surface most of the agents above plug into; its own docs are where the definition of a tool in an agent loop comes from. | free to use; the Microsoft build is not open source, and the code-oss core is MIT - I did not re-read the repository today | 24 Dec |
-| 280 | Zed | A fast editor with a built-in agent panel that can host external agents. NOASSERTION on GitHub (97,497 stars, pushed 23 Dec 2026): its licence is a mix, so read it before embedding it. | free to use, custom licence | 24 Dec, live |
-| 281 | Windsurf | An agent-first editor. | paid beyond a trial | Parked: paid |
-| 282 | JetBrains AI | JetBrains' assistant inside its IDEs. | paid | Parked: paid |
 
 ### Named in the sources and not rowed, with the reason
 - **The seven directory entries that did not parse at first** are now rowed as section Y7 (293-299).
