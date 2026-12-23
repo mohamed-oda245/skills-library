@@ -228,5 +228,13 @@ The methods live in INDEX.md section X. In the order a tour is built:
 6. **Skills and plugins** - **255** is the eleven-plugin set for Claude Code, **256** find-skills searches the skill registry, **257** agent-browser drives a browser, **258** is Anthropic's own skill set.
 7. **Parked in this block** - **259** Supabase Postgres skills (licence not read), **266-268** and **281-282** (paid).
 
+## Which model or router to reach for (added 24 Dec 2026)
+1. **Free, no card, from Egypt** - **285** Gemini first: a real free tier, Egypt on its available-regions list, and the key that already runs the voice demos. **290** OpenRouter when we need a model we hold no key for (free models, 50 requests a day).
+2. **Any key we do hold** - put **291** LiteLLM or **292** Portkey in front of it, so spend and keys stay visible per lane instead of scattered across scripts.
+3. **No key at all, and the data cannot leave the machine** - **286** Llama's weights on hardware we control. No account, no card, no country.
+4. **Card required, so parked** - **283** Claude API, **284** GPT API, **288** DeepSeek, **289** Mistral, and **287** Qwen whose free quota is unverified. Nothing here is bought before profit.
+5. **Never quote a price from this page** - every figure is dated 24 Dec 2026; read the model's own pricing page the day it matters, and remember a converted number is an invented number.
+6. **Browsing before installing** - **294** MCP Registry to see who publishes a server, **295** and **298** the two Claude marketplaces, **296** skills.sh, **297** the SKILL.md standard, **299** Gemini CLI extensions, **293** Matt Pocock's engineering skills.
+
 ## Parked, not removed
 Every row not named above is listed in PARKED.md with one line saying why it is not routed today. Nothing is removed: a parked row is still in the library and comes back the moment a task needs it. See the fallback rule at the top.
