@@ -2,7 +2,7 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 208 numbered rows, five of which (77-81) are used twice in the index, so 203 distinct items. **112 routed, 96 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 211 numbered rows, five of which (77-81) are used twice in the index, so 206 distinct items. **112 routed, 99 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
 ## Block by block
 
@@ -48,6 +48,10 @@ Parked here: 139, 141, 142, 144, 145, 146, 147, 151, 154, 155, 156, 157, 158, 15
 
 Parked here: 202, 203, 205, 207, 208. Reason: each is a candidate rather than a route - 202 has 12 stars and its ranking needs reading before I trust it, 203 is only useful inside an analysis loop, 205 needs a judge to re-run the entry, 207 was last pushed in June, and 208 is a self-hosted app, not a skill.
 
+**Rows 209-211, the floor-plan-to-3D round, 23 Dec, 11.** What it contains: two open-source converters that turn a 2D floor plan into a 3D model, and one Blender-based converter that is now stale. 0 wired: none of the three has run yet, and the post that prompted them sells the finished page, not the converter.
+
+Parked here: 209 planTo3D, 210 floorplan-to-3d, 211 FloorplanToBlender3d. Reason: 209 and 210 are candidates that need a real plan to test on before anything is promised to a client, and 211 needs Blender installed where we run (row 154 is parked for the same reason) and was last pushed in October 2024.
+
 ## What this means
 
-The library stops being a count and becomes a set of decisions: 112 rows reachable from a task today, 96 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
+The library stops being a count and becomes a set of decisions: 112 rows reachable from a task today, 99 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
