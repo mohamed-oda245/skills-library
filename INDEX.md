@@ -600,7 +600,34 @@ The ten below are new to the library. The ones already rowed - GitHub (77), Play
 
 ### Y5. LLMs
 
-No row is written here, and that is deliberate: a model's licence is the model's own, not its runtime's, and I did not verify any of them today. What the sources name, for the record: the Claude family, the GPT family, Gemini, Llama, Qwen, DeepSeek, Mistral, and the gateways that front them (OpenRouter, LiteLLM, Portkey). A row for any of these waits until its licence and its free access are read from the publisher's own page, which is the next pass.
+Every line below was read from its publisher's own page on 24 Dec 2026. The question that decides each row is his: can someone in Egypt use the free tier without a card. Gemini is the benchmark, because it already runs our voice demos on a free key.
+
+| # | Name | What it is and what we would use it for | Free tier, Egypt, card | Context | Checked |
+|---|---|---|---|---|---|
+| 283 | Claude (Anthropic) | The frontier family behind Claude Code (row 260). Use it for the work where a plan has to hold up: long documents, careful writing, agentic coding. | No free API tier: the API is prepaid credits or a paid plan, and the rate-limit page lists tiers by prepaid spend. Egypt is on Anthropic's supported-countries list. The free plan is the web app, which is not an API. | up to 1M, varies by model | Parked: the API needs a card |
+| 284 | GPT (OpenAI) | The other frontier family. Use it as a second opinion, not a default, because nothing here is free. | No free API tier: priced per 1M tokens, paid. Egypt is on OpenAI's supported-countries list. | 1.05M | Parked: needs a card |
+| 285 | Gemini (Google) | Google's family, and our free workhorse: the voice demos already run on a free key, and it reads long documents and images at 1M context. | Genuinely free tier, no card, with per-model requests-per-minute and requests-per-day limits. Egypt is on the Gemini API's available-regions list. | 1M | Free and routed: the benchmark |
+| 286 | Llama (Meta) | Open-weight family. Use it when there is no key at all or the data cannot leave the machine. | The weights are free under the Llama Community License (GitHub reports the licence as Other). No account, no card, nothing to be blocked from: you download the weights, and hosting is the only cost. | 128K on 3.1 and 3.2 | Free and routed |
+| 287 | Qwen (Alibaba) | Alibaba's family, strong at code and multilingual work including Arabic. | Not verified: Alibaba Model Studio's free-quota page would not render for me today, and the account is an Alibaba Cloud one. | not verified | Parked: free quota unverified, so not called free |
+| 288 | DeepSeek | Chinese lab's family, cheap and strong at reasoning and code. | Paid API, priced per 1M tokens. The chat app is free but is not an API. A card tops up the account. | not verified | Parked: needs a card |
+| 289 | Mistral | French lab's family, with a European data story. | The free plan covers the Vibe chat and coding product, not the API; the API is priced per 1M tokens. | not verified | Parked: the API needs a card |
+| 290 | OpenRouter | One key and one endpoint in front of hundreds of models, including free ones. Use it when we need a model we hold no key for. | Free models exist at $0 per 1M tokens with an account, limited to 50 requests a day, rising to 1,000 a day once $10 of credit is bought. No card is needed for the free allowance. Payment for credit is card, AliPay or crypto. No country restriction was stated on the page I read. | the model's own | Free and routed |
+| 291 | LiteLLM | A self-hosted proxy that puts one OpenAI-shaped endpoint in front of every provider, with a budget and a key per project. Use it to keep spend visible across lanes. | The repository reports its licence as Other: the core is free to self-host and some features sit under a commercial licence, which the repo states. No card, no account. | pass-through | Free and routed |
+| 292 | Portkey | The other gateway: routing, retries and guardrails in front of any provider. | The open-source gateway is MIT and free to self-host. The hosted pricing page would not load on two attempts, so the free cloud tier's size is unverified. | pass-through | Free and routed, gateway only |
+
+### Y7. Catalogs and registries (the seven entries the first parse missed)
+
+These are the entries the directory's markup hid from the first pass. All seven are free to browse, and none of them is installed by being rowed.
+
+| # | Name | What it is | Licence / free / key | Checked |
+|---|---|---|---|---|
+| 293 | Matt Pocock's skills | A well-regarded engineering skill set: grill-me (interviews you about a plan until it holds), tdd, triage, diagnosing-bugs. Installed with `npx skills add mattpocock/skills`. Its grill-me is the same idea as row 54. | free, no key | 24 Dec |
+| 294 | MCP Registry | The official registry of public MCP servers, run by the MCP project: look a server up and see who really publishes it. registry.modelcontextprotocol.io | free, no key | 24 Dec |
+| 295 | Claude Marketplace | The web catalog of Anthropic's official plugin marketplace, with install counts and verified marks, to browse before `/plugin` installs anything. | free, needs a Claude account to install | 24 Dec |
+| 296 | skills.sh | Vercel's leaderboard and search across agent skills, with all-time and trending install counts. The CLI behind it is row 256. | free, no key | 24 Dec |
+| 297 | Agent Skills (agentskills.io) | The open standard behind SKILL.md, now at the Agentic AI Foundation, with the spec and the list of agents that support it. The reason our own skill files travel. | free, no key | 24 Dec |
+| 298 | Claude community marketplace | Anthropic's second marketplace: third-party plugins their authors submitted, not added by default. Same review as any third-party code. | free; the code is third-party and unreviewed | 24 Dec |
+| 299 | Gemini CLI extensions | The gallery of Gemini CLI extensions, which bundle MCP servers, commands, hooks and skills, the plugin equivalent for Gemini CLI (row 262). | free, no key | 24 Dec |
 
 ### Y6. IDEs
 
@@ -612,12 +639,12 @@ No row is written here, and that is deliberate: a model's licence is the model's
 | 282 | JetBrains AI | JetBrains' assistant inside its IDEs. | paid | Parked: paid |
 
 ### Named in the sources and not rowed, with the reason
-- **Six of the directory's 59 entries** did not parse out of its markup (it renders some cards differently); they are unrowed rather than dropped, and the directory is the place to read them.
-- **Model families in Y5** - licence and free access not verified today.
+- **The seven directory entries that did not parse at first** are now rowed as section Y7 (293-299).
+- **Model families** are rowed in Y5, with the two I could not verify marked as unverified rather than guessed.
 - **Repositories whose paths moved** since the directory was written - getsentry/sentry-mcp and supabase-community/supabase-mcp both redirect now. The row says so; the vendor's own docs are the source of truth.
 - **Anything paid-only** is parked above with its reason rather than left out: Copilot, Cursor, Amp, Windsurf, JetBrains AI.
 
-**Counts for this import: 28 rows (255-282). Free and rowed: 22. Parked with a reason: 6** (Supabase Postgres skills, licence not read; Copilot, Cursor, Amp, Windsurf and JetBrains AI, all paid). **Archived: none** - every repository checked today was live; the only archived thing in this part of the library is Marzipano, from the previous batch.
+**Counts for this import: 45 rows (255-299). Free and rowed: 34. Parked with a reason: 11** (Supabase Postgres skills, licence not read; Copilot, Cursor, Amp, Windsurf and JetBrains AI, all paid; Claude, GPT, DeepSeek and Mistral APIs, card required; Qwen, free quota unverified). **Archived: none** - every repository checked today was live; the only archived thing in this part of the library is Marzipano, from the previous batch.
 
 ## Licence cautions
 
