@@ -211,9 +211,13 @@ The methods live in INDEX.md section X. In the order a tour is built:
 2. **If it is rendered, finish the look first** - **244** iMeshh's lighting and materials pass; a render that looks synthetic loses the buyer before the tour loads.
 3. **If it came from several phone shots, stitch** - **225 OpenStitching**.
 4. **Cut the weight** - **196 Squoosh CLI**, then **197 sharp** for tiles.
-5. **View it** - **239** Pannellum's tutorial for one room, **194** Marzipano with **198** its plugins for several rooms with hotspots, **238** the three.js example when we need camera and hotspot control, **241** egjs-view360 when the tour lives inside an app.
-6. Never show the 2:1 image flat: a flat 360 image bows glazing into an arch. The viewer is the thing that makes it a room.
-7. Parked, read-only: **240** simple-marzipano-viewer, no licence, last push 2018.
+5. **View it** - **239** Pannellum's tutorial for one room, **194** Marzipano with **198** its plugins for several rooms with hotspots, **245** PSV's tour plugin when the transitions have to feel designed, **238** the three.js example when we need camera and hotspot control, **241** egjs-view360 when the tour lives inside an app.
+6. **When one panorama is too big to load whole** - **247** Pannellum's multires utilities build the cube tiles it streams; **197** sharp does the same job if we are already in Node.
+7. **Before choosing a viewer** - **251** and **252** are written comparisons: orientation, not measurement. **246** is the only written account of Marzipano's scene model, and Marzipano is archived, which matters if a client expects fixes.
+8. **Building the room rather than shooting it** - **253** or **254** for the interior, then **242** for the 360 render, then **244** for the light.
+9. Parked: **249** Spacery (free to try, hosting from 5 USD a month), **248** andarama and **250** Tourbine (both alive, both tiny, copyleft).
+10. Never show the 2:1 image flat: a flat 360 image bows glazing into an arch. The viewer is the thing that makes it a room.
+11. Parked, read-only: **240** simple-marzipano-viewer, no licence, last push 2018.
 
 ## Parked, not removed
 Every row not named above is listed in PARKED.md with one line saying why it is not routed today. Nothing is removed: a parked row is still in the library and comes back the moment a task needs it. See the fallback rule at the top.
