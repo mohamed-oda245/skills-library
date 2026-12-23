@@ -388,6 +388,24 @@ The lane moved today from rendered walkthroughs to a photographic panorama tour 
 - **Matterport** - the standard for property tours, and a paid subscription with no free tier that fits a single office. Rejected on cost, not on quality.
 - **Kuula** - paid tiers for the hosting that matters (custom domain, no branding). Rejected on cost.
 - **Photo Sphere Viewer** - could not confirm the canonical repository's licence tonight (the first search returned a stale fork with no licence field), so it is skipped rather than added with a guessed licence. Revisit only if Pannellum and Marzipano both fail a real tour.
+
+## S. Panorama round, 23 Dec 2026: the tour's own toolchain
+
+One targeted round, scoped to the photographic tour the real estate lane moved to this morning. Licences, stars and last push read from each project's own field at 10:05.
+
+| # | Name | What it does | Source | Licence | Free | Status on the tour |
+|---|---|---|---|---|---|---|
+| 195 | Photo Sphere Viewer | Panorama viewer with a plugin system (markers, virtual tour, video, compass, stereo). MIT, 2,428 stars, pushed 17 Dec 2026. The earlier licence check hit a stale fork; this is the canonical repo, confirmed tonight. | https://github.com/mistic100/Photo-Sphere-Viewer | MIT | yes | Candidate: the plugin set is the reason to prefer it over Pannellum when a tour needs compass, video or stereo |
+| 196 | Squoosh CLI | Image compression from the command line (MozJPEG, WebP, AVIF) with a visual diff of the result. Apache-2.0, 26,323 stars, pushed 15 Dec 2026. | https://github.com/GoogleChromeLabs/squoosh | Apache-2.0 | yes | In use: the first tool to run on the office's 360 stills before they go on a page, because a 2.4 MB page is already at the edge on mobile data |
+| 197 | sharp | Node image pipeline: resize, crop, convert, generate the tile pyramids a big panorama needs. Apache-2.0, 32,951 stars, pushed the day of import. | https://github.com/lovell/sharp | Apache-2.0 | yes | Candidate: the tile generator for a multi-room tour, where one equirectangular file would be too heavy |
+| 198 | Pannellum plugins (hotspots, tour, video, compass) | Pannellum ships these as part of the same MIT project: hotspots, a multi-scene tour, video panoramas and a compass, all from the one script tag. | https://github.com/mpetroff/pannellum (row 193, same repo, plugins in `src/`) | MIT | yes | In use: hotspots and tour are what turn eight stills into a walk between rooms |
+
+**Rejected in this round, with the reason:**
+- **Krpano** - the professional panorama engine, and a paid licence per domain. Rejected on cost.
+- **Hugin / enblend** - free (GPL) and genuinely good at exposure blending, seam repair and tripod removal, but they are desktop GUI tools with a heavy dependency chain and cannot run in our box. Rejected for now: the work they do is done at capture time by the phone app, and a GPL binary chain is not something to put in a client pipeline without a reason.
+- **Phone 360 capture apps** - every maintained one I checked either has a paid tier for full resolution or is an account-bound service. Recorded as rejected rather than imported, because the honest advice to the office is to shoot with the phone's own panorama mode and send the files.
+
+**In use on the tour build: 2** (196 Squoosh CLI for weight, 198 Pannellum's own hotspot and tour plugins). **Candidates: 2** (195, 197). **Rejected: 3.**
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
