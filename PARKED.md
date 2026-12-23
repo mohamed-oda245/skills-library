@@ -2,7 +2,7 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 219 numbered rows, five of which (77-81) are used twice in the index, so 214 distinct items. **118 routed, 101 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 237 numbered rows, five of which (77-81) are used twice in the index, so 232 distinct items. **123 routed, 105 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
 ## Block by block
 
@@ -56,6 +56,10 @@ Parked here: 209 planTo3D, 210 floorplan-to-3d, 211 FloorplanToBlender3d. Reason
 
 Parked here: 218 Belfort, 219 Robbins. Reason: the straight line is built for a live voice and our lanes are written; the six needs add vocabulary to objection handling that 216 and 218 already handle mechanically.
 
+**Rows 220-237, the volume round, 23 Dec, 11.** What it contains: 12 rows on floor plans, 3D, panorama and upscaling, and 6 that make the running lanes better. 5 wired: 220 and 221 and 225 into the property-tour route, 232 into the page gate, 233 into the BI build.
+
+Parked here: 224 FloorplanTransformation (research code, no push since 2022), 226 SuperSplat (edits a splat we cannot capture), 227 gsplat (needs CUDA), 229 Upscayl (AGPL and a GPU for anything fast).
+
 ## What this means
 
-The library stops being a count and becomes a set of decisions: 118 rows reachable from a task today, 101 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
+The library stops being a count and becomes a set of decisions: 123 rows reachable from a task today, 105 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
