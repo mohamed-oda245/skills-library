@@ -197,5 +197,13 @@ The real estate lane moved to a photographic panorama tour on 23 Dec, and the fl
 7. Not yet: **222 openhouse-3d** and **228 Brush** are the two that could remove the capture step, and neither has been tested on a real listing. **226 SuperSplat** and **227 gsplat** wait on a GPU we do not have; **224 FloorplanTransformation** and **229 Upscayl** are parked with their reasons in the index.
 8. The same page gates as any page: **121 Impeccable**, axe (**232 mcp-accessibility-scanner** is the in-loop version), and the screenshot before it is called done.
 
+## A venue, hall, seat map or stage (from 23 Dec 2026)
+- **venue-3d** (`skills/venue-3d/SKILL.md`, in this repo) - read it first. One config drives the 2D seat map, the three.js hall and the Blender stills; it also carries the verified free 3D and image toolchain, the measured quotas and the licences, so nothing here is researched twice.
+- **venuekit** (MIT npm, v0.15.0) and **@wix/seating-3d-viewer** (MIT npm) - the config schema and the "plan owns the data, model owns only geometry" split. Adopt them; do not invent a venue model.
+- Fill rooms from CC0 libraries first (Poly Haven, Quaternius, Poly Pizza). Generated furniture is the slow path and the weaker one.
+- **193 Pannellum** or **195 Photo Sphere Viewer** - only for a photographic tour of a hall, never for a seat map.
+- **223 blueprint-js** or **231 threejs-sims-house-builder** - reference code for a walkable interior.
+- Same page gates as any page: **121 Impeccable**, axe, and a phone-width screenshot before it is called done.
+
 ## Parked, not removed
 Every row not named above is listed in PARKED.md with one line saying why it is not routed today. Nothing is removed: a parked row is still in the library and comes back the moment a task needs it. See the fallback rule at the top.
