@@ -60,6 +60,21 @@ Thin furnishing is what makes a hall read as a model. Fill rooms from these libr
 
 **ZeroGPU quota, measured 23 Dec 2026 on the free account `mohamed-oda245`:** 300 s of GPU a day. Two Hunyuan shape runs left 257 s, so a shape costs about 21 s of GPU; that is roughly 13 assets a day. Unauthenticated the allowance is 2 minutes a day per IP, shared, and TRELLIS's 90 s block ate it in one attempt. A free account's per-task cap is below 360 s, which is why TRELLIS cannot run at all. The token goes in as `HF_TOKEN`; call the Space with `gradio_client` (`/start_session`, `/preprocess_image`, `/shape_generation` for Hunyuan; note TRELLIS.2's live endpoints are `/start_session`, `/preprocess_image`, `/start_generation`, `/generate_glb`, not the older `/image_to_3d`). A generated shape arrives as a ~4 MB GLB; run it through glTF-Transform before it goes on a page.
 
+## The one endpoint a lane should call (live, 23 Dec 2026)
+
+`POST https://hf-relay.mohamed-sayedoda.workers.dev/hf/hunyuan-shape` - the image bytes as the body with `content-type: image/png` or `image/jpeg` (or multipart with an `image` file field). It uploads, queues and waits server-side, and returns the mesh as `model/gltf-binary`, with `x-elapsed-seconds` and `x-glb-bytes` headers. Errors come back as JSON carrying the upstream text. The Hugging Face token lives only in that worker's `HF_TOKEN` secret; callers never hold it. Only three Spaces are whitelisted and only Hunyuan shape generation is wired.
+
+```bash
+curl -s -X POST "https://hf-relay.mohamed-sayedoda.workers.dev/hf/hunyuan-shape" \
+  -H "content-type: image/png" --data-binary @seat.png -o seat.glb
+```
+
+**The single-object rule.** Feed it one framed object, never a room or a hall. A 2048x1024 bedroom render came back as a wide, shallow diorama (5.09 MB, 282,750 tris, bbox 2.0 x 0.55 x 1.39) - the correct output for a 2:1 photo and useless as a room. A single chair, table or lectern against a plain background is what this model is for.
+
+**Cost, measured.** About 17.5 s of GPU per shape (remove background 0.9 s, shape 16.5 s, export 0.06 s; 19.1 s wall end to end). A free Hugging Face account has 300 s of GPU a day **and a separate cap on the number of runs**: on 23 Dec the account hit "You have exceeded your ZeroGPU runs limit" after four generations, with about 200 s of the daily seconds still unused. Budget runs, not just seconds.
+
+**Then decimate before anything ships.** `npx @gltf-transform/cli optimize in.glb out.glb --compress draco --texture-compress webp` took the 5.09 MB mesh to 120 KB and 282,750 tris to 77,990. Draco needs `DRACOLoader` in three.js; use `--compress meshopt` with `MeshoptDecoder` if the page would rather not ship a decoder.
+
 ## Images
 
 - **The Gemini API has no free tier for any image model.** `gemini-nano-banana-3`, `nano-banana-2.1`, `3.1-flash-image`, `3.1-flash-lite-image`, `3-pro-image` and `2.5-flash-image` all read "Free Tier: Not available"; paid output is about $0.034-$0.134 per image. `gemini-2.5-flash-image` shuts down 15 Mar 2027.
