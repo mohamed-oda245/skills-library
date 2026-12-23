@@ -1,0 +1,92 @@
+# Router: read this file first
+
+One fetch, well under 8 KB. Find your task type, take the row numbers, then open the catalogue part named beside them (`catalog/part-N.md`). Row numbers are the same in every file.
+
+**Before any task:** no emoji headers, no template cards, real typography (especially Arabic), copy written for this one recipient, and a hostile critique pass before anything goes out (rows 121, 49). On any page: impeccable and axe both zero, and you have looked at the rendered page yourself.
+
+### A client reply arrives
+Rows: 115, 117, 121 · part 2
+Start with: 117 Lead Generation Skills (reply-handling) - the reply categories - classify before writing back.
+
+### A price question
+Rows: 10, 24, 115 · part 1, 2
+Start with: 24 $100M Offers - the offer frame - value before number, one price, never a range.
+
+### A proposal or a scoped offer
+Rows: 16, 40, 51, 53, 118, 119, 121 · part 1, 2
+Start with: 119 GTM Skills (offer, icp) - scope, number, deadline, in that order.
+
+### A presentation or a deck
+Rows: 40, 51, 53 · part 1
+Start with: 53 PPT Master - deck structure - one idea per slide.
+
+### A CV for a role
+Rows: 34, 39, 111, 116, 206, 207, 208 · part 1, 2, 3
+Start with: 116 Outbound Kit (hiring-radar) - read the posting for the signal they hire on.
+
+### A LinkedIn post or a profile change
+Rows: 10, 11, 121 · part 1, 2
+Start with: 10 Copywriting - one idea, one proof, one ask.
+
+### A competition submission (AlphaNova, Devpost)
+Rows: 54, 127, 130, 133, 136, 204, 205 · part 1, 2, 3
+Start with: 130 Chinchilla and 136 LoRA - the vocabulary a reviewer expects around compute-optimal training and cheap a.
+
+### A research task or a deep brief
+Rows: 26, 32, 80, 85, 86, 104, 105, 106, 107 · part 1, 2
+Start with: 26 Deep Research - question, sources, what would change the answer.
+
+### A page build or a page fix
+Rows: 1, 2, 4, 6, 18, 19, 20, 49, 50, 56, 57, 78, 79, 110, 121, 122, 123, 124, 125, 138, 140, 174, 175, 201, 202, 235 · part 1, 2, 3, 4
+Start with: 121 Impeccable - npx -y impeccable detect <live url> before calling any page done.
+
+### A video or an edit
+Rows: 8, 62, 143, 152, 165, 171, 172, 173, 184, 185, 186, 187 · part 1, 2, 3
+Start with: 143 Tegaki - title cards that write themselves.
+
+### A dashboard or a BI build
+Rows: 51, 53, 109, 111, 113, 114, 121, 133, 161, 179, 187, 189, 190, 191, 203, 233 · part 1, 2, 3, 4
+Start with: 203 mcp-server-chart (AntV) - only when the chart has to be produced inside an analysis loop, self-hosted.
+
+### A cold email or a first touch
+Rows: 10, 11, 23, 24, 116, 117, 119, 120, 178, 188, 199, 200 · part 1, 2, 3
+Start with: 116 Outbound Kit (lead-hunter, icp-radar) - pick the business before writing a word.
+
+### A demo or a prototype build
+Rows: 1, 2, 4, 6, 45, 121, 148, 153, 165, 166, 181, 182, 183, 186, 193, 194, 196, 197, 198 · part 1, 2, 3
+Start with: 121 Impeccable - gate before showing it.
+
+### An automation build
+Rows: 116, 117, 120, 133, 179, 187, 188, 192 · part 2, 3
+
+### Admin, reporting, a retro
+Rows: 63, 112, 133, 176 · part 1, 2
+Start with: 133 Constitutional AI - the shape of any rules file or standing instruction we write.
+
+### Building an agent or a skill
+Rows: 134, 135, 149, 150, 165, 175, 176, 180 · part 2, 3
+Start with: 165 MengTo/Skills, 175 web-design, 176 workflow - the skill-file format agents read before they build.
+
+### The eight personas, 23 Dec 2026
+Rows: 212, 213, 214, 215, 216, 217, 218, 219 · part 4
+Start with: 212 Hormozi lead magnet - client hunt: the free artefact that goes before any price talk.
+
+### A property tour or a 3D walkthrough (from 23 Dec 2026)
+Rows: 121, 193, 194, 195, 196, 197, 198, 209, 210, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232 · part 2, 3, 4
+
+### A venue, hall, seat map or stage (from 23 Dec 2026)
+Rows: 121, 193, 195, 223, 231 · part 2, 3, 4
+Start with: venue-3d (skills/venue-3d/SKILL.md, in this repo) - read it first. One config drives the 2D seat map, the t.
+
+### A 360 tour, from the image to the page (added 24 Dec 2026)
+Rows: 194, 196, 197, 198, 225, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254 · part 3, 4
+
+### Picking a coding agent, an MCP server or an editor (added 24 Dec 2026)
+Rows: 81, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281 · part 1, 5
+
+### Which model or router to reach for (added 24 Dec 2026)
+Rows: 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299 · part 5
+
+**Nothing above fits?** Search the parts in order; parked rows are the second pass, not the bin. If still nothing, write `routed: nothing` in one line and carry on.
+
+**Files:** `INDEX.md` entry (1 KB) · `ROUTER.md` this file · `catalog/part-1..5.md` the rows (22-27 KB each) · `ROUTING.md` long-form route detail (23 KB, needs curl) · `PARKED.md` why a row is not routed (11 KB) · `BRIEFING-STEP.md` the block to paste into a lane brief.
