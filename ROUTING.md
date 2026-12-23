@@ -84,6 +84,7 @@ This sits above every route below and applies to everything we produce.
 - **49 unslop** - when the page reads AI-generated.
 - **18 SEO Audit**, **19 Page CRO**, **20 Claude SEO** - structure and conversion, once the layout is settled.
 - **201 seo-audit** (marketingskills) - the second opinion on titles, headings and structured data.
+- **235 CrawlSEO** - only for the AI-visibility read, which nothing else here gives.
 - **202 landing-page-conversion-audit** - when the page has to convert, not just pass: fix list ordered by expected impact.
 - **122 css-doodle** - only a generated background, never over text.
 - **123 Spectral.js** - only a palette that mixes like paint.
@@ -113,6 +114,7 @@ In the order a build actually calls them.
 2. **113 Docling**, **114 Marker**, **111 Tesseract OCR** - get the data out of the documents, in that order of preference.
 3. **109 DuckDB** - query it when the data is files rather than a warehouse.
 4. **179 Reverse API Engineer** - only when the source is a website with no API and its terms allow it.
+4b. **233 Pandera** - validate the dataframe before any chart reads it: columns, types, ranges, fail loudly.
 5. **189 Chart.js** first, **190 Apache ECharts** only when the data is big or the interaction matters, **191 uPlot** for a time series with thousands of points. Pick one, not three.
 - **203 mcp-server-chart** (AntV) - only when the chart has to be produced inside an analysis loop, self-hosted.
 6. **121 Impeccable** and axe - the same page gates as any page.
@@ -183,6 +185,17 @@ Six of the eight frameworks are routed, two are parked; the index row says which
 - **216 Kennedy direct response** - cold email and reply kits: structure first, problem-agitate-solve.
 - **217 Cardone follow-up** - client hunt: five touches with a different reason each, stop on a clear no.
 - Parked: **218 Belfort** (voice only), **219 Robbins** (vocabulary, not steps).
+
+## A property tour or a 3D walkthrough (from 23 Dec 2026)
+The real estate lane moved to a photographic panorama tour on 23 Dec, and the floor-plan work came after it. In the order a tour is actually built:
+1. **225 OpenStitching** - stitch the phone's overlapping shots into one equirectangular image, before anything else.
+2. **196 Squoosh CLI** then **197 sharp** - weight, then tiles. A 2.4 MB page is already too heavy on mobile data.
+3. **193 Pannellum** with **198 its plugins** - the tour itself: one scene per room, a hotspot between them. **195 Photo Sphere Viewer** only if the tour needs compass, video or stereo; **194 Marzipano** only when the images are large enough that Pannellum stutters on a phone.
+4. **230 avir** - only if a tile needs resizing that sharp does not already do.
+5. When there is a plan and no building: **209 planTo3D** or **210 floorplan-to-3d** for the model, **223 blueprint-js** or **231 threejs-sims-house-builder** for "pick a floor and walk in", **220 pascalorg/editor** when the plan has to be edited rather than just viewed.
+6. **221 skills-for-architects** - read before any of the above on a real project; it is the only skill set here written for architecture.
+7. Not yet: **222 openhouse-3d** and **228 Brush** are the two that could remove the capture step, and neither has been tested on a real listing. **226 SuperSplat** and **227 gsplat** wait on a GPU we do not have; **224 FloorplanTransformation** and **229 Upscayl** are parked with their reasons in the index.
+8. The same page gates as any page: **121 Impeccable**, axe (**232 mcp-accessibility-scanner** is the in-loop version), and the screenshot before it is called done.
 
 ## Parked, not removed
 Every row not named above is listed in PARKED.md with one line saying why it is not routed today. Nothing is removed: a parked row is still in the library and comes back the moment a task needs it. See the fallback rule at the top.
