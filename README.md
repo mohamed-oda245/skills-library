@@ -1,3 +1,5 @@
+**Start here: `ROUTER.md`.** It is under 5 KB and fits in one fetch: it names the rows that apply to your task type, and points at the catalogue part that holds them (`catalog/part-1..5.md`, rows 1-299). `INDEX.md` is the one-screen entry. A page fetcher truncates anything over about 33 KB, so never judge the catalogue by a partial read.
+
 # skills-library
 
 Agent skills and MCP server setup notes, collected from their real public sources and checked one by one. Built for Claude Code and any agent that loads a `SKILL.md`.
