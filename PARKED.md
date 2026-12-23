@@ -2,7 +2,7 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 244 numbered rows, five of which (77-81) are used twice in the index, so 239 distinct items. **129 routed, 106 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 254 numbered rows, five of which (77-81) are used twice in the index, so 249 distinct items. **136 routed, 109 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
 ## Block by block
 
@@ -64,6 +64,10 @@ Parked here: 224 FloorplanTransformation (research code, no push since 2022), 22
 
 Parked here: 240 simple-marzipano-viewer. Reason: no licence stated on the repository and no push since June 2018, so it is a wiring example to read, not code to ship.
 
+**Rows 245-254, the 360 tour second batch, 24 Dec, 01.** What it contains: PSV's tour plugin, Marzipano's documentation, Pannellum's multires tiling, two self-hosted platforms (andarama, Tourbine), Spacery, two written comparisons and two production courses. 7 wired into the 360 tour route.
+
+Parked here: 249 Spacery (paid hosting - free to try, from 5 USD a month - and the viewer it links states no licence), 248 andarama (EUPL, 1 star, alive but untested by anyone), 250 Tourbine (GPL-3.0, 2 stars, alive and copyleft, so not for a client deliverable).
+
 ## What this means
 
-The library stops being a count and becomes a set of decisions: 129 rows reachable from a task today, 106 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
+The library stops being a count and becomes a set of decisions: 136 rows reachable from a task today, 109 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
