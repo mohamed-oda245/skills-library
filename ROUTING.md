@@ -174,5 +174,15 @@ In the order a build actually calls them.
 
 ---
 
+## The eight personas, 23 Dec 2026
+Six of the eight frameworks are routed, two are parked; the index row says which and why.
+- **212 Hormozi lead magnet** - client hunt: the free artefact that goes before any price talk.
+- **213 Vaynerchuk content model** - LinkedIn: one pillar cut into native posts, not one post repeated.
+- **214 Godin smallest viable audience** - client hunt and offers: decide who is not in the list.
+- **215 Brunson hook, story, offer** - every single page or email, in that order.
+- **216 Kennedy direct response** - cold email and reply kits: structure first, problem-agitate-solve.
+- **217 Cardone follow-up** - client hunt: five touches with a different reason each, stop on a clear no.
+- Parked: **218 Belfort** (voice only), **219 Robbins** (vocabulary, not steps).
+
 ## Parked, not removed
 Every row not named above is listed in PARKED.md with one line saying why it is not routed today. Nothing is removed: a parked row is still in the library and comes back the moment a task needs it. See the fallback rule at the top.
