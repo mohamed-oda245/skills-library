@@ -2,7 +2,7 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 211 numbered rows, five of which (77-81) are used twice in the index, so 206 distinct items. **112 routed, 99 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 219 numbered rows, five of which (77-81) are used twice in the index, so 214 distinct items. **118 routed, 101 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
 ## Block by block
 
@@ -52,6 +52,10 @@ Parked here: 202, 203, 205, 207, 208. Reason: each is a candidate rather than a 
 
 Parked here: 209 planTo3D, 210 floorplan-to-3d, 211 FloorplanToBlender3d. Reason: 209 and 210 are candidates that need a real plan to test on before anything is promised to a client, and 211 needs Blender installed where we run (row 154 is parked for the same reason) and was last pushed in October 2024.
 
+**Rows 212-219, the eight personas, 23 Dec, 11.** What it contains: eight frameworks built from their own published material rather than from the DM the post gated. 6 wired: 212 and 217 to the client hunt, 213 to LinkedIn, 214 to offers, 215 to any single page or email, 216 to cold email and replies.
+
+Parked here: 218 Belfort, 219 Robbins. Reason: the straight line is built for a live voice and our lanes are written; the six needs add vocabulary to objection handling that 216 and 218 already handle mechanically.
+
 ## What this means
 
-The library stops being a count and becomes a set of decisions: 112 rows reachable from a task today, 99 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
+The library stops being a count and becomes a set of decisions: 118 rows reachable from a task today, 101 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
