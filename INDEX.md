@@ -433,6 +433,27 @@ The five directories he named, read at 10:06-10:07 today: cmds.si (18,283 skills
 
 **In use this round: 0** - nothing here has run on real work yet, and a row that has not run is a shelf. **Routed: 5** (199, 200, 201, 204, 206). **Candidates: 5** (202, 203, 205, 207, 208). **Rejected: 6.**
 
+## U. Two more links, 23 Dec 2026: floor plan to 3D, and a persona panel
+
+**First link**, https://www.instagram.com/p/DhI5yBlDRhd/ (omnyalab; the sixth slide is a video of the finished tower, so the method is in the caption, read signed out). It names Claude, Higgsfield, Kling, and a paid community called THE 3D FUTURE whose link is sent by DM. Rows 184 Higgsfield and 185 Kling already exist from the eleventh link, so they are not rowed twice; today's price check is below. The step the post assumes - turning a 2D plan into a 3D model - was the gap, and that is what this section adds.
+
+| # | Name | What it does | Source | Licence | Free | Status |
+|---|---|---|---|---|---|---|
+| 209 | planTo3D | Turns a 2D floor plan into a 3D model with no LLM in the loop. MIT, 88 stars, pushed 4 Dec 2026. | https://github.com/23f2005639/planTo3D | MIT | yes | Candidate: the free route to the step the post sells, and it needs a real plan from the office before anything is promised |
+| 210 | floorplan-to-3d (Yytsi) | Segments a plan with a ResNet-UNet trained on CubiCasa5K, then extrudes walls, doors and windows into a model you orbit in the browser. MIT, 49 stars, one push 13 May 2026. | https://github.com/Yytsi/floorplan-to-3d | MIT | yes | Candidate: the version that ends in a browser, which is closer to our page than a Blender file |
+| 211 | FloorplanToBlender3d | Builds 3D rooms in Blender from floor plans, with Docker and a Swagger API. GPL-3.0, 650 stars, last push 9 Oct 2024. | https://github.com/grebtsew/FloorplanToBlender3d | GPL-3.0 | yes | Parked: needs Blender where we run (row 154 is parked for the same reason) and has not been pushed since 2024 |
+
+**Price check on the paid services in the post, read from their own pricing pages on 23 Dec:**
+- **Higgsfield** - a free plan exists with 0 credits a month and a limited model set; Starter $19/mo for 270 credits, Plus $59/mo ($30/mo billed annually) for 1,200, Ultra from $129/mo ($45 annual) for 3,000. There is no free route to a finished image.
+- **Kling** - Basic is $0 with daily free credits but no commercial use and no 1080p on the free tier; Standard $8.80/mo after a $6.99 first month for 660 credits, Pro $32.56/mo for 3,000. Step 4 of the post is therefore paid for anything a client sees.
+- **Claude** - the free tier is enough for step 1 as the post describes it; Pro is $20/mo, $17 on the annual rate.
+
+**Does any of it beat what we have?** No, and it is not the same job. Our tour is photographic: real rooms, real light, Pannellum with hotspots (rows 193 and 198). The post's page is a model built from a plan, which is what you show for a unit that does not exist yet. The honest reading for the real estate lane: keep the panorama tour for built space, and reach for 209 or 210 only when the office has a plan and no building. The one idea worth taking for free is the post's last line - buyers pick a floor - which Pannellum already does with one scene per floor and a hotspot between them.
+
+**Second link**, https://www.instagram.com/p/DgfPZ3jH8P7/ (bitbyybit, 3 Dec). It names ChatGPT and eight people - Alex Hormozi, Gary Vee, Seth Godin, Russell Brunson, Dan Kennedy, Grant Cardone, Jordan Belfort, Tony Robbins - as personas for one assistant. It names no repo, no MCP, no agent framework and no source we can open: the setup guide and prompts go by DM to anyone who comments, and we do not comment or message. **Imported: nothing**, because there is nothing in it that is not already a row. What is real is the pattern - one persona per framework inside a single assistant - and rows 24 ($100M Offers), 23 (StoryBrand) and 10 (Copywriting) already give us that from the books themselves rather than from a repackaging of them. The eight authors' own material is paid; none of it needs buying to use the pattern.
+
+**In use: 0. Routed: 0. Candidates: 2** (209, 210). **Parked: 1** (211). **Rows from the second link: 0.**
+
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
@@ -565,4 +586,3 @@ The five directories he named, read at 10:06-10:07 today: cmds.si (18,283 skills
 - `penpot/` - SOURCE.md - dev tool
 - `docling/` - SOURCE.md - dev tool
 - `marker/` - SOURCE.md - dev tool
-
