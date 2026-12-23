@@ -374,6 +374,20 @@ Imported to complete two working sets, because the new lanes need a chart layer 
 | 190 | Apache ECharts | Denser, more interactive charts; heavier than Chart.js and worth it only when the data is big or the interaction matters. | https://github.com/apache/echarts | Apache-2.0 | yes | BI and dashboards | Routed as the second choice, named so nobody reaches for it by default |
 | 191 | uPlot | Very fast time-series charts, tiny footprint, built for many points. | https://github.com/leeoniya/uPlot | MIT | yes | BI and dashboards | Routed for a time series with thousands of points, where Chart.js would stutter |
 | 192 | Activepieces | Self-hostable workflow automation with a visual editor: triggers, branches, app connectors. | https://github.com/activepieces/activepieces | MIT core, with portions under a separate licence - read the LICENSE before self-hosting for a client | the core is free; hosting is ours or a server's | automation | Routed as the option when a workflow has to be edited by someone who will not read code. For our own loops a script plus a wake schedule is still the first choice, because it needs no server |
+
+## R. Intake cycle, 23 Dec 2026: the panorama layer for the real estate lane
+
+The lane moved today from rendered walkthroughs to a photographic panorama tour with a presentation layer. The library had no panorama viewer, which is the gap this cycle closes. Licences read from each repo's own licence field, stars and last push read the same minute.
+
+| # | Name | What it does | Source | Licence | Free | Lane | First use |
+|---|---|---|---|---|---|---|---|
+| 193 | Pannellum | Lightweight panorama viewer: equirectangular and cube panoramas, hotspots, tour scenes, no build step, one script tag. MIT, 4,952 stars, pushed 20 Dec 2026. | https://github.com/mpetroff/pannellum | MIT | yes | real estate demos, page build | Routed as the first choice for the photographic tour: it is the smallest thing that turns the office's own 360 stills into a walkable tour with hotspots between rooms, and it needs no server |
+| 194 | Marzipano | Google's panorama viewer: multi-resolution tiles, hotspots, and it stays smooth on a phone with large images. Apache-2.0, 2,256 stars, but last pushed 8 Oct 2023, so it is stable rather than maintained. | https://github.com/google/marzipano | Apache-2.0 | yes | real estate demos | Routed as the second choice, for the day a tour carries many rooms and the images are large enough that Pannellum stutters on a phone |
+
+**Rejected this cycle, so we stop re-evaluating them:**
+- **Matterport** - the standard for property tours, and a paid subscription with no free tier that fits a single office. Rejected on cost, not on quality.
+- **Kuula** - paid tiers for the hosting that matters (custom domain, no branding). Rejected on cost.
+- **Photo Sphere Viewer** - could not confirm the canonical repository's licence tonight (the first search returned a stale fork with no licence field), so it is skipped rather than added with a guessed licence. Revisit only if Pannellum and Marzipano both fail a real tour.
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.

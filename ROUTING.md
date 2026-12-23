@@ -131,6 +131,7 @@ Rules: the page reads a data file and never carries a number typed by hand; a ze
 - **148 Three.js** or **153 React Three Fiber** - only when the demo is genuinely 3D.
 - **181 system-atlas** - a 3D map of how a client's work actually flows; the strongest sales asset in the library for a first meeting.
 - **186 plan-to-walkthrough pipeline** - when the client has a plan drawing and no 3D: the sequence that turns it into a page a buyer walks.
+- **193 Pannellum** - the photographic panorama tour: the office's own 360 stills, hotspots between rooms, no server. **194 Marzipano** only when the tour is big enough that Pannellum stutters on a phone. This is the lane's current shape: photographic tour plus a presentation layer, not a rendered model.
 - **182 dream-loop**, **183 pretext** - hero visuals only, and only when the page can carry a strong effect without dating.
 - **45 Webapp Testing** - drive the demo before you show it.
 - **1**, **2**, **4**, **6** - at most two taste items, or it looks like a kit.
