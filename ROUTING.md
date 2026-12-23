@@ -219,5 +219,14 @@ The methods live in INDEX.md section X. In the order a tour is built:
 10. Never show the 2:1 image flat: a flat 360 image bows glazing into an arch. The viewer is the thing that makes it a room.
 11. Parked, read-only: **240** simple-marzipano-viewer, no licence, last push 2018.
 
+## Picking a coding agent, an MCP server or an editor (added 24 Dec 2026)
+1. **A coding agent in the terminal** - **260** Claude Code where a plan already exists; **261** Codex and **262** Gemini CLI are free to install and each carries a free tier; **263** opencode when the model has to be switched mid-task; **264** Aider when every change should land as its own git commit; **265** goose when the work is MCP-shaped rather than code-shaped.
+2. **Before installing any of them** - these are CLIs on a machine, not a connected account. Nothing in this library installs one, and nothing here is signed up for.
+3. **An MCP server for a service we already use** - **269** Sentry, **270** Linear, **271** Atlassian, **272** Slack, **273** Vercel and **276** PostHog each need an account; **274** AWS needs credentials; **275** Microsoft Learn and **277** shadcn/ui need nothing at all.
+4. **Read a server before granting it** - **272** Slack's token is the widest credential in this block, a whole workspace's message history; **278** Serena's licence is custom and must be read; the reference servers are **81**, already parked as educational rather than production.
+5. **Editors** - **279** VS Code and **280** Zed are where the agents above plug in. Both are free to use; neither is cleanly open source.
+6. **Skills and plugins** - **255** is the eleven-plugin set for Claude Code, **256** find-skills searches the skill registry, **257** agent-browser drives a browser, **258** is Anthropic's own skill set.
+7. **Parked in this block** - **259** Supabase Postgres skills (licence not read), **266-268** and **281-282** (paid).
+
 ## Parked, not removed
 Every row not named above is listed in PARKED.md with one line saying why it is not routed today. Nothing is removed: a parked row is still in the library and comes back the moment a task needs it. See the fallback rule at the top.
