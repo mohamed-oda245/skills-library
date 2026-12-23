@@ -471,6 +471,40 @@ The post (https://www.instagram.com/p/DgfPZ3jH8P7/, bitbyybit) names eight peopl
 
 **Honest count.** Genuinely additive: 3 (213 Vaynerchuk, 215 Brunson, 217 Cardone). Partly additive, one new step each: 3 (212 Hormozi, 214 Godin, 216 Kennedy). Repackaging of what rows 10, 23 and 24 already hold: 2 (218 Belfort, 219 Robbins). Routed: 6 (212-217). Parked: 2 (218, 219) with the reasons in the table.
 
+## W. The volume round, 23 Dec 2026: floor plans to 3D, then everything else
+
+Two passes, as asked. Every row was checked against the project's own repository field (licence, stars, last push) on 23 Dec, and the three facts that decide usability are stated on the row: licence, whether it runs headless on Linux, and whether it needs a GPU we do not have. Where I did not test it, the row says so rather than implying it works.
+
+### Pass 1 - the lane being built today
+
+| # | Name | What it does | Source | Licence | Headless on Linux / GPU | Verdict |
+|---|---|---|---|---|---|---|
+| 220 | pascalorg/editor | Open-source 3D architecture editor for AECO and scan-to-BIM, browser-based and built to be driven by an agent. MIT, 26,772 stars, pushed 21 Dec 2026. | https://github.com/pascalorg/editor | MIT | self-hosted web app; no GPU for viewing or editing, GPU only if we ever render | ADDITIVE: an editor for plans and interiors, which we have never had; the tour tools only view |
+| 221 | skills-for-architects | 69 agent skills for architects and designers, for Claude Code and compatible agents. MIT, 508 stars, pushed 21 Dec 2026. | https://github.com/AlpacaLabsLLC/skills-for-architects | MIT | prompt and script skills; no GPU | ADDITIVE: a whole skill set aimed at the office's own trade, and the only collection here written for architecture rather than for generic 3D |
+| 222 | openhouse-3d | Turns real-estate listing photos into a 3D house model and a cinematic walkthrough. MIT, 150 stars, pushed 26 Sep 2026. | https://github.com/yunfanye/openhouse-3d | MIT | Python, headless; the reconstruction step wants a GPU, untested here | CANDIDATE: the closest thing found to the job the office actually sells, but small and unproven on a real listing |
+| 223 | blueprint-js | Browser 3D floor-plan editor, the ES6 port of blueprint3d: draw walls, drop doors and furniture, walk the result. MIT, 590 stars, pushed 11 Nov 2026. | https://github.com/aalavandhaann/blueprint-js | MIT | static JS in a browser; no GPU | CANDIDATE: an editor a client could use on the page itself, with no build step |
+| 224 | FloorplanTransformation | Raster floor plan to vector: walls, rooms and openings extracted from an image. MIT, 694 stars, last push 21 Jun 2022. | https://github.com/art-programmer/FloorplanTransformation | MIT | Python, CPU is enough; not tested | PARKED: research code, four years without a push, so it is a reference for the step rather than a tool to run |
+| 225 | OpenStitching | Panorama stitching in Python: fast, robust image stitching for turning overlapping phone shots into one equirectangular image. Apache-2.0, 2,652 stars, pushed 21 Dec 2026. | https://github.com/OpenStitching/stitching | Apache-2.0 | Python, CPU, headless | ADDITIVE: the step before Pannellum that we have been skipping, and the reason a phone panorama has a visible seam |
+| 226 | SuperSplat | PlayCanvas' 3D Gaussian Splat editor in the browser: clean, crop, combine and publish a splat scene. MIT, 10,877 stars, pushed 7 Dec 2026. | https://github.com/playcanvas/supersplat | MIT | browser, no local GPU for editing | PARKED: excellent at what it does, but it edits a splat we cannot capture without a GPU |
+| 227 | gsplat | CUDA-accelerated rasterisation for 3D Gaussian splatting. Apache-2.0, 6,117 stars, pushed 3 Dec 2026. | https://github.com/nerfstudio-project/gsplat | Apache-2.0 | needs an NVIDIA GPU with CUDA | PARKED: we have no GPU |
+| 228 | Brush | 3D reconstruction that runs in the browser on WebGPU. Apache-2.0, 5,595 stars, pushed 23 Dec 2026. | https://github.com/ArthurBrussee/brush | Apache-2.0 | browser, uses the visitor's GPU rather than ours | CANDIDATE: the one reconstruction route that needs no GPU of our own, if it holds up on phone footage |
+| 229 | Upscayl | Free open-source AI upscaler for Linux, macOS and Windows, with a CLI path. AGPL-3.0, 54,760 stars, pushed 23 Dec 2026. | https://github.com/upscayl/upscayl | AGPL-3.0 | CLI is headless; the AI models want a GPU, CPU works but slowly | PARKED: AGPL in a client pipeline and a GPU for anything fast |
+| 230 | avir | High-quality HDR image resizing and scaling in C++, no AI model and no GPU. MIT, 504 stars, pushed 22 Aug 2026. | https://github.com/avaneev/avir | MIT | headless, CPU only | CANDIDATE: the resize step for tile pyramids when sharp is not already doing it, and the honest non-AI answer to upscaling |
+| 231 | threejs-sims-house-builder | Browser 3D house builder: multi-floor homes drawn and walked in Three.js. MIT, 165 stars, pushed 21 Dec 2026. | https://github.com/ch-bas/threejs-sims-house-builder | MIT | static JS; no GPU beyond the browser's | CANDIDATE: a working pattern for "pick a floor and walk in" without a game engine |
+
+### Pass 2 - what makes the running lanes better
+
+| # | Name | What it does | Source | Licence | Headless on Linux / GPU | Verdict |
+|---|---|---|---|---|---|---|
+| 232 | mcp-accessibility-scanner | MCP server that runs an accessibility audit of a page and returns the violations, so the gate we run by script becomes a tool the agent can call mid-build. MIT, 59 stars, pushed 22 Dec 2026. | https://github.com/JustasMonkev/mcp-accessibility-scanner | MIT | Node, headless via Playwright; no GPU | ADDITIVE: the axe gate is currently a separate script; this puts it inside the build loop |
+| 233 | Pandera | Statistical schema validation for dataframes: declare the columns, types and ranges, fail the build when the data does not match. MIT, 4,574 stars, pushed 19 Dec 2026. | https://github.com/unionai-oss/pandera | MIT | Python, CPU, headless | ADDITIVE: the check between a messy export and a chart, which is the failure the BI lane keeps having |
+| 234 | seo (iannuttall) | Agent-native SEO over real Search Console and Google Analytics data. Apache-2.0, 695 stars, pushed 23 Dec 2026. | https://github.com/iannuttall/seo | Apache-2.0 | Node, headless; needs his Search Console access | CANDIDATE: useful only once a site of ours is in Search Console, and that needs his account |
+| 235 | CrawlSEO | Self-hosted SEO and AI-visibility monitoring: crawl, index status, and how the site reads to assistants. MIT, 752 stars, pushed 23 Dec 2026. | https://github.com/crawlseo/crawlseo | MIT | self-hosted, headless | CANDIDATE: the AI-visibility half is new to us; the crawl half duplicates what seo-audit (row 201) does |
+| 236 | ProdigyQA | Python test framework and pytest plugin for browser tests on Playwright or Selenium. Apache-2.0, 39 stars, pushed 22 Dec 2026. | https://github.com/pyqa/prodigyqa | Apache-2.0 | Python, headless browsers | CANDIDATE: a QA loop for the demo pages, once we have more than a handful of pages to check |
+| 237 | Cleanlab | Data-centric AI library for finding label and data errors in a dataset. Apache-2.0, 11,798 stars, pushed 13 Jan 2026. | https://github.com/cleanlab/cleanlab | Apache-2.0 | Python, CPU; some modules want sklearn | CANDIDATE: for competition data, not for a clinic's contact list, and the last push is January |
+
+**Honest count for this round.** 18 rows added. Genuinely additive: 5 (220, 221, 225, 232, 233). Candidates that need a real test before anyone promises them: 9 (222, 223, 228, 230, 231, 234, 235, 236, 237). Parked with the reason on the row: 4 (224, 226, 227, 229). Rows in real use from this round: 0, because nothing here has run yet - the count that matters is tomorrow's, not today's.
+
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
