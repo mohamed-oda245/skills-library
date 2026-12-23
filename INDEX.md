@@ -588,13 +588,13 @@ The ten below are new to the library. The ones already rowed - GitHub (77), Play
 | # | Name | What it is | Licence / free / key | Checked |
 |---|---|---|---|---|
 | 269 | Sentry MCP | Your Sentry issues, stack traces, events and releases inside the agent session. | free with a Sentry account; the repository path in the directory now redirects, so read the vendor's own docs | 24 Dec |
-| 270 | Linear MCP | Issues, projects and comments for Linear, hosted by Linear with OAuth. | free with a Linear account | 24 Dec |
-| 271 | Atlassian Remote MCP | Jira and Confluence search and read, hosted by Atlassian with OAuth and admin allow-lists. | free tier per Atlassian's own plan limits | 24 Dec |
-| 272 | Slack MCP Server | Search messages and read channels and threads. | free with a Slack workspace; a Slack token is one of the highest-blast-radius credentials we could grant | 24 Dec |
+| 270 | Linear MCP | Issues, projects and comments for Linear, hosted by Linear with OAuth. | free with a Linear account | 24 Dec. Covered: the connected Linear integration in the tools CLI already does this, so the MCP adds nothing we lack. |
+| 271 | Atlassian Remote MCP | Jira and Confluence search and read, hosted by Atlassian with OAuth and admin allow-lists. | free tier per Atlassian's own plan limits | 24 Dec. The registry (row 294) lists the official one as com.atlassian/atlassian-mcp-server, Atlassian Rovo, v2.0.0, active, 24 Dec. |
+| 272 | Slack MCP Server | Search messages and read channels and threads. | free with a Slack workspace; a Slack token is one of the highest-blast-radius credentials we could grant | 24 Dec. Covered: a direct Slack integration exists in the tools CLI, not yet connected; the MCP adds nothing over it. |
 | 273 | Vercel MCP | Docs search, projects, deployments and analytics for Vercel, hosted with OAuth. | free with a Vercel account | 24 Dec |
 | 274 | AWS MCP Servers | AWS Labs' collection of servers across AWS services: documentation, cost, and service-specific tools. Apache-2.0, 10,061 stars, pushed 23 Dec 2026. | Apache-2.0, free, needs AWS credentials | 24 Dec, live |
 | 275 | Microsoft Learn MCP | Searches Microsoft's own documentation and code samples. MIT, 3,951 stars, pushed 23 Dec 2026. | MIT, free, no key | 24 Dec, live |
-| 276 | PostHog MCP | Product analytics, feature flags and errors from PostHog. | free tier with a PostHog account | 24 Dec |
+| 276 | PostHog MCP | Product analytics, feature flags and errors from PostHog. | free tier with a PostHog account | 24 Dec. The registry shows the official server as com.posthog/mcp (1.0.0, active) and io.github.PostHog/mcp marked deprecated, so name the former. |
 | 277 | shadcn/ui MCP | Browses, searches and installs shadcn/ui components and their source. MIT (shadcn-ui/ui, 131,416 stars, pushed 23 Dec 2026). | MIT, free, no key | 24 Dec, live |
 | 278 | Serena | Semantic code tools on top of language servers: find symbols and edit by meaning rather than by text. NOASSERTION on GitHub (32,477 stars, pushed 23 Dec 2026), so its licence is custom and must be read before use. | custom licence, free to install | 24 Dec, live |
 
@@ -645,6 +645,16 @@ These are the entries the directory's markup hid from the first pass. All seven 
 - **Anything paid-only** is parked above with its reason rather than left out: Copilot, Cursor, Amp, Windsurf, JetBrains AI.
 
 **Counts for this import: 45 rows (255-299). Free and rowed: 34. Parked with a reason: 11** (Supabase Postgres skills, licence not read; Copilot, Cursor, Amp, Windsurf and JetBrains AI, all paid; Claude, GPT, DeepSeek and Mistral APIs, card required; Qwen, free quota unverified). **Archived: none** - every repository checked today was live; the only archived thing in this part of the library is Marzipano, from the previous batch.
+
+### Y8. Adoption, 24 Dec 2026: which of the 34 free rows we can actually use
+
+He said "you do them", so every free and routed row was sorted into one of three and marked here. Strict: A means used in real work today, not usable in principle.
+
+**A, used today (4):** 285 Gemini (runs the negm voice page on a free key), 294 MCP Registry (checked the publisher of four servers we had rowed and corrected rows 271 and 276), 296 skills.sh (install counts settled which grill skill to use: mattpocock/skills at 37.9M installs, grill-me at 1.8M), 297 Agent Skills spec (checked our own skill files against the required frontmatter: six sampled, six conform).
+**B, needs his machine or an install (28):** 255, 256, 257, 258, 260, 261, 262, 263, 264, 265, 269, 271, 273, 274, 275, 276, 277, 278, 279, 280, 286, 290, 291, 292, 293, 295, 298, 299. Every MCP server sits here because an MCP server needs a client to connect to, and no lane runs one.
+**C, already covered (2):** 270 Linear MCP and 272 Slack MCP, both covered by direct integrations in the tools CLI.
+
+Correction to an assumption worth keeping: Vercel and Atlassian are NOT covered by direct integrations here. Only Slack and Linear are, and Slack is not even connected yet.
 
 ## Licence cautions
 
