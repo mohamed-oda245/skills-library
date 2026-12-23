@@ -2,12 +2,15 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 282 numbered rows, five of which (77-81) are used twice in the index, so 277 distinct items. **158 routed, 115 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 299 numbered rows, five of which (77-81) are used twice in the index, so 294 distinct items. **192 routed, 126 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
 ## Block by block
 
 **Rows 255-282, the six-category import, 24 Dec 2026.** What it contains: the plugins, skills, coding agents, MCP servers and editors named by five sources, imported on his order to search and import tools, skills, ready-made agents, MCP servers, LLMs and IDEs. 22 wired: the plugin and skill sets (255-258), the agent CLIs (260-265), the MCP servers for services we already touch (269-277), the two editors (279-280).
 Parked here: 259, 266, 267, 268, 281, 282. Reason: 259 Supabase Postgres skills, licence not read; 266 Copilot, 267 Cursor, 268 Amp, 281 Windsurf, 282 JetBrains AI, all paid beyond a free tier. Nothing in this block is archived: every repository checked on 24 Dec was live.
+
+**Rows 283-299, models, routers and catalogs, 24 Dec 2026.** What it contains: the model families and the gateways in section Y5, and the seven catalogs and registries in Y7. 12 wired: 285 Gemini (the free benchmark), 286 Llama, 290 OpenRouter, 291 LiteLLM, 292 Portkey, and the seven catalogs 293-299.
+Parked here: 283, 284, 287, 288, 289. Reason: 283 Claude, 284 GPT, 288 DeepSeek and 289 Mistral are paid APIs that need a card, which breaks the nothing-spent-before-profit rule; 287 Qwen is parked because its free quota could not be verified today, and an unverified free tier is not called free.
 
 
 **Rows 1-48, the 12 Dec carousel, 48 skill packs.** What it contains: frontend and canvas design, copywriting, SEO and CRO, offers and messaging, product-management and jobs-to-be-done, resumes and documents, MCP building and web-app testing. This block does earn its place: it is the largest usable block in the library, and it sat unused only because nobody routed it. 19 rows are now wired into page build, cold email, proposal, CV, video, research and competition routes.
