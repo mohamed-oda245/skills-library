@@ -48,16 +48,17 @@ Thin furnishing is what makes a hall read as a model. Fill rooms from these libr
 
 ## Image to 3D, what actually works free (23 Dec 2026)
 
-| Path | State | Licence | Verdict |
+| Path | Measured on a free account, 23 Dec 2026 | Licence | Verdict |
 |---|---|---|---|
-| HF Space `microsoft/TRELLIS.2` | RUNNING on ZeroGPU `zero-a10g`; ~3 s per asset at 512, ~17 s at 1024 | MIT (DINOv3 needs separate acceptance) | the pick |
-| HF Space `tencent/Hunyuan3D-2.1` | RUNNING | Tencent community licence: not valid in the EU/UK/South Korea, 1M-MAU clause, provider disclosure | only if TRELLIS fails; 10 GB VRAM shape / 29 GB textured |
-| HF Space `stabilityai/stable-fast-3d` | RUNNING | Stability community licence | fallback |
+| HF Space `tencent/Hunyuan3D-2.1`, `/shape_generation` | **works**: two runs, 23.7 s and 64.6 s wall, ~21 s of GPU each, a 4.0 MB untextured GLB | Tencent community licence: not valid in the EU/UK/South Korea, 1M-MAU clause, provider disclosure if offered as a service | **the pick** for free: ~13 assets a day |
+| HF Space `tencent/Hunyuan3D-2.1`, `/generation_all` (shape + texture) | **refused**: asks for a 270 s GPU block in one go, 90% of the daily free quota | as above | only on a fresh day, one asset |
+| HF Space `microsoft/TRELLIS.2` | **unusable free**: asks for a 360 s GPU block, above the free per-task cap ("Subscribe to PRO") | MIT | needs PRO, so out |
+| HF Space `stabilityai/stable-fast-3d` | upstream exception on every call | Stability community licence | broken |
 | Meshy free | 100 credits/month, 10 assets, GLB with textures | CC BY 4.0 = commercial **with attribution** | ~10 hero props |
 | Tripo free | 200 credits/month | non-commercial only; commercial needs a paid plan | out for anything sold |
 | local TripoSR / Hunyuan3D / TRELLIS | 6-29 GB VRAM | - | out without a GPU |
 
-**ZeroGPU quota, measured:** 2 minutes a day unauthenticated per IP (shared, and TRELLIS asks for a 90 s block per run, so anonymous is one attempt), 5 minutes a day on a free account, resetting 24 h after first use. 5 minutes is roughly 100 assets at 512 or 17 at 1024. A free Hugging Face account is the unlock; its token is passed as `HF_TOKEN` because anonymous calls fail once the shared quota is gone. Call the Space with `gradio_client`: `/start_session`, `/preprocess_image`, `/image_to_3d` (512 preset is fastest), `/extract_glb`.
+**ZeroGPU quota, measured 23 Dec 2026 on the free account `mohamed-oda245`:** 300 s of GPU a day. Two Hunyuan shape runs left 257 s, so a shape costs about 21 s of GPU; that is roughly 13 assets a day. Unauthenticated the allowance is 2 minutes a day per IP, shared, and TRELLIS's 90 s block ate it in one attempt. A free account's per-task cap is below 360 s, which is why TRELLIS cannot run at all. The token goes in as `HF_TOKEN`; call the Space with `gradio_client` (`/start_session`, `/preprocess_image`, `/shape_generation` for Hunyuan; note TRELLIS.2's live endpoints are `/start_session`, `/preprocess_image`, `/start_generation`, `/generate_glb`, not the older `/image_to_3d`). A generated shape arrives as a ~4 MB GLB; run it through glTF-Transform before it goes on a page.
 
 ## Images
 
