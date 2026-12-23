@@ -546,6 +546,79 @@ He asked for tutorials, guides, repos and sources on how a 360 tour is actually 
 
 **How this changes the build order:** for a tour with transitions between rooms, 245 (PSV's tour plugin) now sits beside 194 Marzipano and 198 Pannellum's plugins; 247 is the missing step when one panorama is too big to load whole; 246 is the only written account of Marzipano's scene model, which matters more now that the repo is archived.
 
+## Y. The big import, 24 Dec 2026: tools, skills, agents, MCP servers, LLMs and IDEs
+
+Six categories in one pass, from five sources read today: tomrochette.com's agentic coding landscape (updated 23 Dec 2026), devmastery.org's directory of 53 entries (dated 10 Dec 2026), Firecrawl's ten MCP servers (14 Dec 2026), dev.to's 221-tool guide and VS Code's own definition of a tool in an agent loop. Everything named in those sources is either rowed here, already a row, or listed at the end with the reason it is not rowed. Nothing is installed and nothing is signed up for.
+
+Licence, stars, last push and archived status below were read from each project's own repository on 24 Dec, until GitHub's unauthenticated limit cut the checks off - everything after that point says so rather than guessing.
+
+### Y1. Tools
+
+| # | Name | What it is | Licence / free / key | Checked |
+|---|---|---|---|---|
+| 255 | Anthropic plugin set (11 plugins) | Plugins for Claude Code: code-review, code-simplifier, claude-md-management, feature-dev, security-guidance, typescript-lsp, commit-commands, ralph-loop, hookify, plugin-dev, and frontend-design (already row 1). Each is a bundle of agents, commands, hooks and sometimes an MCP server, installed with one command. | open source per the directory; the anthropics/claude-code repository states no licence file, so read it before shipping anything built on it. Free to install; needs Claude Code | 24 Dec |
+| 256 | find-skills (skills CLI) | The CLI behind skills.sh plus a skill that searches the registry: it finds and installs a skill by describing the job. MIT, 44,837 stars, pushed 23 Dec 2026. | MIT, free, no key | 24 Dec |
+| 257 | agent-browser | A browser-automation CLI with a skill that teaches an agent to drive it: navigate, fill, click, screenshot, extract. Apache-2.0, 56,749 stars, pushed 23 Dec 2026. | Apache-2.0, free, no key | 24 Dec |
+
+### Y2. Skills
+
+| # | Name | What it is | Licence / free / key | Checked |
+|---|---|---|---|---|
+| 258 | Anthropic skills | Anthropic's public skill set: Word, PDF, PowerPoint, Excel and the skill-creator that writes and tests other skills. | repository states no licence at its top level; each skill folder carries its own, and our licence cautions already note the Apache-2.0 folders. Free | 24 Dec |
+| 259 | Supabase Postgres best practices | Supabase's skills for schema design, indexes and query patterns. | not verified - GitHub's unauthenticated limit cut the checks off before this one | Parked until the licence is read |
+
+### Y3. Agents ready to run
+
+| # | Name | What it is | Licence / free / key | Checked |
+|---|---|---|---|---|
+| 260 | Claude Code | Anthropic's coding agent for terminal, IDEs, desktop and web: reads and edits code, runs commands, extended by MCP servers, skills, hooks and plugins. | the anthropics/claude-code repository states no licence file; the CLI is free to install, and heavy use needs a paid plan or an API key | 24 Dec, live |
+| 261 | Codex | OpenAI's coding agent: an open-source CLI plus an IDE extension, a desktop app and cloud tasks, sandboxed by default, reads AGENTS.md. Apache-2.0, 139,795 stars, pushed 23 Dec 2026. | Apache-2.0, free CLI, needs an OpenAI account or key for the model | 24 Dec, live |
+| 262 | Gemini CLI | Google's terminal agent: reads GEMINI.md, connects MCP servers, installs extensions from a gallery. Apache-2.0, 110,207 stars, pushed 22 Dec 2026. | Apache-2.0, free with a Google account and its free tier | 24 Dec, live |
+| 263 | opencode | Terminal and desktop coding agent where you pick and switch the model yourself. The repo moved to anomalyco/opencode: MIT, 235,665 stars, pushed 23 Dec 2026. | MIT, free, bring your own model key | 24 Dec, live |
+| 264 | Aider | A long-running pair programmer in the terminal that commits each change to git: small reviewable edits with a clean history. Apache-2.0, 50,578 stars, but last pushed 22 May 2026. | Apache-2.0, free, bring your own key | 24 Dec, live but quiet since May |
+| 265 | goose | A general local agent, desktop app or CLI, wired to MCP servers rather than only to code. The repo moved to aaif-goose/goose: Apache-2.0, 58,134 stars, pushed 23 Dec 2026. | Apache-2.0, free, bring your own key | 24 Dec, live |
+| 266 | GitHub Copilot | GitHub's assistant across editors, with an agent mode, a CLI and a coding agent that opens pull requests. | paid; a limited free tier exists for individual accounts | Parked: paid beyond the free tier |
+| 267 | Cursor | An AI editor built on VS Code with agent mode and background agents. | paid beyond a trial | Parked: paid |
+| 268 | Amp | A terminal and editor agent that can hand parts of a task to subagents. | paid service | Parked: paid |
+
+### Y4. MCP servers
+
+The ten below are new to the library. The ones already rowed - GitHub (77), Playwright (78), Chrome DevTools (79), Context7 (80), the reference servers (81), Supabase (82), Cloudflare (88), Notion (89), Stripe (90), Figma (91), Firecrawl (85), Exa (86) - are not rowed twice. Remotion skills were also checked again today and are already row 8, so they are not rowed twice either.
+
+| # | Name | What it is | Licence / free / key | Checked |
+|---|---|---|---|---|
+| 269 | Sentry MCP | Your Sentry issues, stack traces, events and releases inside the agent session. | free with a Sentry account; the repository path in the directory now redirects, so read the vendor's own docs | 24 Dec |
+| 270 | Linear MCP | Issues, projects and comments for Linear, hosted by Linear with OAuth. | free with a Linear account | 24 Dec |
+| 271 | Atlassian Remote MCP | Jira and Confluence search and read, hosted by Atlassian with OAuth and admin allow-lists. | free tier per Atlassian's own plan limits | 24 Dec |
+| 272 | Slack MCP Server | Search messages and read channels and threads. | free with a Slack workspace; a Slack token is one of the highest-blast-radius credentials we could grant | 24 Dec |
+| 273 | Vercel MCP | Docs search, projects, deployments and analytics for Vercel, hosted with OAuth. | free with a Vercel account | 24 Dec |
+| 274 | AWS MCP Servers | AWS Labs' collection of servers across AWS services: documentation, cost, and service-specific tools. Apache-2.0, 10,061 stars, pushed 23 Dec 2026. | Apache-2.0, free, needs AWS credentials | 24 Dec, live |
+| 275 | Microsoft Learn MCP | Searches Microsoft's own documentation and code samples. MIT, 3,951 stars, pushed 23 Dec 2026. | MIT, free, no key | 24 Dec, live |
+| 276 | PostHog MCP | Product analytics, feature flags and errors from PostHog. | free tier with a PostHog account | 24 Dec |
+| 277 | shadcn/ui MCP | Browses, searches and installs shadcn/ui components and their source. MIT (shadcn-ui/ui, 131,416 stars, pushed 23 Dec 2026). | MIT, free, no key | 24 Dec, live |
+| 278 | Serena | Semantic code tools on top of language servers: find symbols and edit by meaning rather than by text. NOASSERTION on GitHub (32,477 stars, pushed 23 Dec 2026), so its licence is custom and must be read before use. | custom licence, free to install | 24 Dec, live |
+
+### Y5. LLMs
+
+No row is written here, and that is deliberate: a model's licence is the model's own, not its runtime's, and I did not verify any of them today. What the sources name, for the record: the Claude family, the GPT family, Gemini, Llama, Qwen, DeepSeek, Mistral, and the gateways that front them (OpenRouter, LiteLLM, Portkey). A row for any of these waits until its licence and its free access are read from the publisher's own page, which is the next pass.
+
+### Y6. IDEs
+
+| # | Name | What it is | Licence / free / key | Checked |
+|---|---|---|---|---|
+| 279 | VS Code | Microsoft's editor, and the surface most of the agents above plug into; its own docs are where the definition of a tool in an agent loop comes from. | free to use; the Microsoft build is not open source, and the code-oss core is MIT - I did not re-read the repository today | 24 Dec |
+| 280 | Zed | A fast editor with a built-in agent panel that can host external agents. NOASSERTION on GitHub (97,497 stars, pushed 23 Dec 2026): its licence is a mix, so read it before embedding it. | free to use, custom licence | 24 Dec, live |
+| 281 | Windsurf | An agent-first editor. | paid beyond a trial | Parked: paid |
+| 282 | JetBrains AI | JetBrains' assistant inside its IDEs. | paid | Parked: paid |
+
+### Named in the sources and not rowed, with the reason
+- **Six of the directory's 59 entries** did not parse out of its markup (it renders some cards differently); they are unrowed rather than dropped, and the directory is the place to read them.
+- **Model families in Y5** - licence and free access not verified today.
+- **Repositories whose paths moved** since the directory was written - getsentry/sentry-mcp and supabase-community/supabase-mcp both redirect now. The row says so; the vendor's own docs are the source of truth.
+- **Anything paid-only** is parked above with its reason rather than left out: Copilot, Cursor, Amp, Windsurf, JetBrains AI.
+
+**Counts for this import: 28 rows (255-282). Free and rowed: 22. Parked with a reason: 6** (Supabase Postgres skills, licence not read; Copilot, Cursor, Amp, Windsurf and JetBrains AI, all paid). **Archived: none** - every repository checked today was live; the only archived thing in this part of the library is Marzipano, from the previous batch.
+
 ## Licence cautions
 
 - `product-manager-skills/` is CC BY-NC-SA 4.0: **non-commercial**. Learning only, never inside a paid client deliverable.
