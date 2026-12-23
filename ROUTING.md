@@ -205,5 +205,15 @@ The real estate lane moved to a photographic panorama tour on 23 Dec, and the fl
 - **223 blueprint-js** or **231 threejs-sims-house-builder** - reference code for a walkable interior.
 - Same page gates as any page: **121 Impeccable**, axe, and a phone-width screenshot before it is called done.
 
+## A 360 tour, from the image to the page (added 24 Dec 2026)
+The methods live in INDEX.md section X. In the order a tour is built:
+1. **Get the image as one equirectangular file at 2:1** - shoot it on the phone's own panorama mode, or render it (**242** BlenderNation method, **243** the video walkthrough).
+2. **If it is rendered, finish the look first** - **244** iMeshh's lighting and materials pass; a render that looks synthetic loses the buyer before the tour loads.
+3. **If it came from several phone shots, stitch** - **225 OpenStitching**.
+4. **Cut the weight** - **196 Squoosh CLI**, then **197 sharp** for tiles.
+5. **View it** - **239** Pannellum's tutorial for one room, **194** Marzipano with **198** its plugins for several rooms with hotspots, **238** the three.js example when we need camera and hotspot control, **241** egjs-view360 when the tour lives inside an app.
+6. Never show the 2:1 image flat: a flat 360 image bows glazing into an arch. The viewer is the thing that makes it a room.
+7. Parked, read-only: **240** simple-marzipano-viewer, no licence, last push 2018.
+
 ## Parked, not removed
 Every row not named above is listed in PARKED.md with one line saying why it is not routed today. Nothing is removed: a parked row is still in the library and comes back the moment a task needs it. See the fallback rule at the top.
