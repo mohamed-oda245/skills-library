@@ -2,9 +2,13 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 254 numbered rows, five of which (77-81) are used twice in the index, so 249 distinct items. **136 routed, 109 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 282 numbered rows, five of which (77-81) are used twice in the index, so 277 distinct items. **158 routed, 115 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
 ## Block by block
+
+**Rows 255-282, the six-category import, 24 Dec 2026.** What it contains: the plugins, skills, coding agents, MCP servers and editors named by five sources, imported on his order to search and import tools, skills, ready-made agents, MCP servers, LLMs and IDEs. 22 wired: the plugin and skill sets (255-258), the agent CLIs (260-265), the MCP servers for services we already touch (269-277), the two editors (279-280).
+Parked here: 259, 266, 267, 268, 281, 282. Reason: 259 Supabase Postgres skills, licence not read; 266 Copilot, 267 Cursor, 268 Amp, 281 Windsurf, 282 JetBrains AI, all paid beyond a free tier. Nothing in this block is archived: every repository checked on 24 Dec was live.
+
 
 **Rows 1-48, the 12 Dec carousel, 48 skill packs.** What it contains: frontend and canvas design, copywriting, SEO and CRO, offers and messaging, product-management and jobs-to-be-done, resumes and documents, MCP building and web-app testing. This block does earn its place: it is the largest usable block in the library, and it sat unused only because nobody routed it. 19 rows are now wired into page build, cold email, proposal, CV, video, research and competition routes.
 
