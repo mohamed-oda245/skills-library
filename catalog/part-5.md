@@ -247,4 +247,19 @@ Correction to an assumption worth keeping: Vercel and Atlassian are NOT covered 
 - `docling/` - SOURCE.md - dev tool
 - `marker/` - SOURCE.md - dev tool
 
-**End of part 5 of 5. Last row in this file: 299.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
+### Y9. Daily import, 24 Dec 2026: gaussian splats for the tour lane, and the RTL and visual-diff gaps
+
+Two passes, as the round asks: the lane being built today (3D, panorama, interior), then the tooling the running lanes lack. Every repository was read through the GitHub API today: licence, stars, last push, archived.
+
+| # | Name | What it is and what we would use it for | Licence / free / key | Checked |
+|---|---|---|---|---|
+| 300 | SuperSplat Viewer | PlayCanvas's viewer for 3D Gaussian splats: open the splat file in a browser, orbit it, no plugin and no engine code to write. Use it for the property tour the day we have a splat rather than a panorama. MIT, 657 stars, pushed 23 Dec 2026. | MIT, free, no key | 24 Dec, live |
+| 301 | Spark | A 3D Gaussian splatting renderer for three.js, which we already use. Use it when the splat has to sit inside an existing three.js scene rather than stand alone. MIT, 4,182 stars, pushed 23 Dec 2026. | MIT, free, no key | 24 Dec, live |
+| 302 | Reall3dViewer | A third 3DGS viewer on three.js, with its own loading and controls. Not routed: two viewers above already cover the job. MIT, 544 stars, last push 7 Dec 2026. | MIT, free, no key | 24 Dec, live, candidate only |
+| 303 | Visual Regression Tracker | Self-hosted visual diff testing: capture pages, compare pixels, review the changes. Use it when a page changes often enough that a pixel diff pays for the host it needs; our current gate is impeccable plus axe, which needs no server. Apache-2.0, 732 stars, last push 13 Nov 2026. | Apache-2.0, free, needs a host and a database | 24 Dec, live, candidate |
+| 304 | rtlgate | A release gate for Arabic and RTL web apps: flags physical CSS properties (left, right, margin-left) that break under RTL, which is a defect class we have hit. MIT, but 0 stars and first pushed 21 Dec 2026, so it is unproven. | MIT, free, no key | 24 Dec, live, candidate, unproven |
+| 305 | bidi-lens | A bidi linter and safe autofixer for RTL text. MIT, 1 star, pushed today, unproven for the same reason. | MIT, free, no key | 24 Dec, live, candidate, unproven |
+
+The finding that matters more than the rows: a search for Arabic and RTL linting returns six repositories created in the last three weeks, all MIT, all with 0-2 stars and near-identical descriptions. That is a signal to wait, not to adopt: none of them has survived a real codebase yet, and a page shipped on an unproven linter is worse than one checked by hand. The two 3D viewers are the opposite case: PlayCanvas has been shipping for years and Spark has 4,182 stars, so those are routed today.
+
+**End of part 5 of 5. Last row in this file: 305.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
