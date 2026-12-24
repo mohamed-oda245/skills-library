@@ -72,7 +72,7 @@ Rows: 212, 213, 214, 215, 216, 217, 218, 219 · part 4
 Start with: 212 Hormozi lead magnet - client hunt: the free artefact that goes before any price talk.
 
 ### A property tour or a 3D walkthrough (from 23 Dec 2026)
-Rows: 121, 193, 194, 195, 196, 197, 198, 209, 210, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232 · part 2, 3, 4
+Rows: 121, 193, 194, 195, 196, 197, 198, 209, 210, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 300, 301 · part 2, 3, 4, 5
 
 ### A venue, hall, seat map or stage (from 23 Dec 2026)
 Rows: 121, 193, 195, 223, 231 · part 2, 3, 4
