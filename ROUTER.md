@@ -2,6 +2,8 @@
 
 One fetch, well under 8 KB. Find your task type, take the row numbers, then open the catalogue part named beside them (`catalog/part-N.md`). Row numbers are the same in every file.
 
+**Every constraint we carry names where it was read and when.** A constraint without that provenance is struck, not trusted: a 0.265 turnover ceiling sat in our doctrine for eight days with no artefact behind it and turned out not to exist.
+
 **Before any task:** no emoji headers, no template cards, real typography (especially Arabic), copy written for this one recipient, and a hostile critique pass before anything goes out (rows 121, 49). On any page: impeccable and axe both zero, and you have looked at the rendered page yourself.
 
 ### A client reply arrives
