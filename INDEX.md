@@ -9,8 +9,9 @@ Then open the catalogue part it names:
 - `catalog/part-3.md` - rows 177-208: the 23 Dec links, the intake cycle, the panorama round, five mined directories
 - `catalog/part-4.md` - rows 209-254: floor plan to 3D, the eight personas, the volume round, the 360 tour methods
 - `catalog/part-5.md` - rows 255-299: the big import (tools, skills, agents, MCP servers, LLMs, IDEs, catalogs), licence cautions, folder notes
+- `catalog/part-6.md` - row 300: rust-blender-mcp evaluation and Park verdict; see `mcp/rust-blender-mcp/SETUP.md`.
 
-Every row was checked by opening its real public source. Row numbers run 1-299 across the five parts and never change.
+Every row was checked by opening its real public source. Row numbers run 1-300 across the six parts and never change.
 
 **Other files:** `PARKED.md` (why a row is not routed), `ROUTING.md` (long-form route detail, 23 KB, needs curl rather than a page fetcher), `BRIEFING-STEP.md` (the block to paste into a lane brief).
 
