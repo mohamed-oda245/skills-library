@@ -1,4 +1,4 @@
-**Start here: `ROUTER.md`.** It is under 5 KB and fits in one fetch: it names the rows that apply to your task type, and points at the catalogue part that holds them (`catalog/part-1..5.md`, rows 1-299). `INDEX.md` is the one-screen entry. A page fetcher truncates anything over about 33 KB, so never judge the catalogue by a partial read.
+Start at `ROUTER.md` (under 5 KB). It maps task types to relevant catalog rows and points to the corresponding file in `catalog/part-1..6.md`, covering rows 1-300. `INDEX.md` is the one-screen summary. Page fetches truncate above roughly 33 KB, so do not assess the catalog from a partial fetch.
 
 # skills-library
 
