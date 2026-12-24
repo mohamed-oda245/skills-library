@@ -6,6 +6,10 @@ One fetch, well under 8 KB. Find your task type, take the row numbers, then open
 
 **Before any task:** no emoji headers, no template cards, real typography (especially Arabic), copy written for this one recipient, and a hostile critique pass before anything goes out (rows 121, 49). On any page: impeccable and axe both zero, and you have looked at the rendered page yourself.
 
+**Every deliverable names its rows.** Anything that leaves a lane names the library rows it actually applied, by number and name, and what each one changed in the output. Not everything the lane read, and nothing padded to look thorough: the rows that shaped the work, plus one plain line saying how much came from judgement instead. If no row shaped it, the lane says so in one line rather than staying silent. Client messages, builds, research and reviews all carry it.
+
+**Read the library through the GitHub API, never a page fetcher.** A page fetcher serves a cached copy and truncates past roughly 33 KB, so a lane routing from a fetched page is routing from an old library and does not know it. Pull the file by path through the API or raw.githubusercontent and check the bytes you received against the file's real size before trusting a row number.
+
 ### A client reply arrives
 Rows: 115, 117, 121 · part 2
 Start with: 117 Lead Generation Skills (reply-handling) - the reply categories - classify before writing back.
