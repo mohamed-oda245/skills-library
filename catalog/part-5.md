@@ -262,4 +262,17 @@ Two passes, as the round asks: the lane being built today (3D, panorama, interio
 
 The finding that matters more than the rows: a search for Arabic and RTL linting returns six repositories created in the last three weeks, all MIT, all with 0-2 stars and near-identical descriptions. That is a signal to wait, not to adopt: none of them has survived a real codebase yet, and a page shipped on an unproven linter is worse than one checked by hand. The two 3D viewers are the opposite case: PlayCanvas has been shipping for years and Spark has 4,182 stars, so those are routed today.
 
-**End of part 5 of 5. Last row in this file: 305.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
+### Y10. Intake cycle, 24 Dec 2026: the generation gap between a plan and a walkthrough
+
+The inventory lane read 149 Instagram posts he sent and found the same thing in all of them: the walk is generated from the plan in minutes, and ours is hand-built per unit. So the gap is generation, not the tour. These are the free pieces that close the front half of it, and the honest limit of each.
+
+| # | Name | What it is and what we would use it for | Licence / free / key | Checked |
+|---|---|---|---|---|
+| 306 | Raster-to-Graph | The newest implementation of the front half: a floor plan image in, a vector graph of rooms, walls, doors and windows out. That graph is what a Blender script extrudes into walls. GPL-3.0, 72 stars, pushed 8 May 2026 - the only one of this family still moving. | GPL-3.0: fine to run internally, a problem if we ever ship the code itself to a client. Free, no key, CPU inference | 24 Dec, live |
+| 307 | TF2DeepFloorplan | A maintained TensorFlow 2 port of DeepFloorplan: room boundaries plus room types from a plan image, with training code. Use it when the graph above misreads a hand-drawn or photographed plan. GPL-3.0, 270 stars, last push 17 Jul 2023. | GPL-3.0, free, no key, CPU inference is seconds per image; training needs a GPU we do not have | 24 Dec, live |
+
+Rejected, with reasons rather than a queue: zlzeng/DeepFloorplan (GPL-3.0, 422 stars, last push Feb 2024) is the original and its TF1 environment is a day's work to stand up for no gain over the TF2 port; maikpaixao/deep-floorplan-recognition (GPL-3.0, 30 stars, 2024) adds nothing over the two above; jzubielik/blender-asset-pipeline states no licence at all, so it cannot go near client work; FloorplanTransformation (row 224) is already here and MIT, but it has not moved since 2022.
+
+The honest limit, which matters more than the rows: none of these turns a plan into a finished walk on its own. The pipeline that fits our box is plan image -> 306 or 307 for the vector walls -> row 211 FloorplanToBlender3d to extrude -> a scripted camera path -> render on the CPU. That is minutes of compute and an afternoon of wiring, not a product, and the pretrained weights for 306 and 307 have to be located before any of it can be promised.
+
+**End of part 5 of 5. Last row in this file: 307.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
