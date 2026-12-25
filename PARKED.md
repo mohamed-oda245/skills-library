@@ -2,7 +2,9 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 299 numbered rows, five of which (77-81) are used twice in the index, so 294 distinct items. **192 routed, 126 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 313 numbered rows, five of which (77-81) are used twice in the index, so 308 distinct items. **198 routed, 115 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+
+How these are counted, since the old line did not say and drifted: on 25 Dec 2026 a script took every `| N |` row across `catalog/part-1..5.md` (313 found, highest 313) and every number in every `Rows:` line of `ROUTER.md` (198 of them land on a real row), and called the difference parked. The previous line read 299 rows, 192 routed, 126 parked and did not add up to its own total; this one does.
 
 ## Block by block
 
@@ -75,6 +77,10 @@ Parked here: 240 simple-marzipano-viewer. Reason: no licence stated on the repos
 
 Parked here: 249 Spacery (paid hosting - free to try, from 5 USD a month - and the viewer it links states no licence), 248 andarama (EUPL, 1 star, alive but untested by anyone), 250 Tourbine (GPL-3.0, 2 stars, alive and copyleft, so not for a client deliverable).
 
+**Rows 300-313, the tour and lane imports of 24-25 Dec 2026.** What it contains: two splat viewers and a third (300 SuperSplat, 301 Spark, 302 Reall3dViewer), a pixel-diff page gate (303), two Arabic bidi linters (304, 305), two floor-plan segmenters (306 Raster-to-Graph, 307 TF2DeepFloorplan), and today's six: 308 HorizonNet and 309 HoHoNet (room geometry from a 360 photo), 310 Real-ESRGAN (upscaling), 311 BlenderProc (photorealistic interiors), 312 CubiCasa5K (the non-commercial dataset), 313 crawl4ai (a second crawler). 5 wired: 300, 301, 308, 309, 310, all into the property tour or the 360 tour.
+
+Parked here: 302, 303, 304, 305, 306, 307, 311, 312, 313. Reason: 302 is the third splat viewer when two are already wired; 303 needs a host we do not have; 304 and 305 are 0-1 star and unproven; 306 and 307 are blocked on locating their pretrained weights; 311 needs a GPL Blender toolchain plus a GPU for anything photographic; 312 is CC BY-NC, so nothing trained on it goes near a client deliverable; 313 is a second crawler while our fetch path is settled.
+
 ## What this means
 
-The library stops being a count and becomes a set of decisions: 136 rows reachable from a task today, 109 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
+The library stops being a count and becomes a set of decisions: 198 rows reachable from a task today, 115 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
