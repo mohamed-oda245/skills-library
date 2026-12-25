@@ -78,14 +78,16 @@ Rows: 212, 213, 214, 215, 216, 217, 218, 219 · part 4
 Start with: 212 Hormozi lead magnet - client hunt: the free artefact that goes before any price talk.
 
 ### A property tour or a 3D walkthrough (from 23 Dec 2026)
-Rows: 121, 193, 194, 195, 196, 197, 198, 209, 210, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 300, 301 · part 2, 3, 4, 5
+Rows: 121, 193, 194, 195, 196, 197, 198, 209, 210, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 300, 301, 308, 309, 310 · part 2, 3, 4, 5
+Start with: 308 HorizonNet if the input is a 360 photo (MIT, weights on Hugging Face, CPU inference) - it turns one panorama into walls and corners, which is the half of this route that has published weights. Start with 209 or 211 if the input is a plan, and treat the weights for 306/307 as unlocated until someone finds them.
 
 ### A venue, hall, seat map or stage (from 23 Dec 2026)
 Rows: 121, 193, 195, 223, 231 · part 2, 3, 4
 Start with: venue-3d (skills/venue-3d/SKILL.md, in this repo) - read it first. One config drives the 2D seat map, the t.
 
 ### A 360 tour, from the image to the page (added 24 Dec 2026)
-Rows: 194, 196, 197, 198, 225, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254 · part 3, 4
+Rows: 194, 196, 197, 198, 225, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 308 · part 3, 4, 5
+Start with: 308 to get the room's geometry out of the panorama before choosing a viewer - a tour with walls in the right place is a different product from a photo you can spin.
 
 ### Picking a coding agent, an MCP server or an editor (added 24 Dec 2026)
 Rows: 81, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281 · part 1, 5
