@@ -81,6 +81,10 @@ Start with: 212 Hormozi lead magnet - client hunt: the free artefact that goes b
 Rows: 121, 193, 194, 195, 196, 197, 198, 209, 210, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 300, 301, 308, 309, 310 · part 2, 3, 4, 5
 Start with: 308 HorizonNet if the input is a 360 photo (MIT, weights on Hugging Face, CPU inference) - it turns one panorama into walls and corners, which is the half of this route that has published weights. Start with 209 or 211 if the input is a plan, and treat the weights for 306/307 as unlocated until someone finds them.
 
+### A clinic's own appointment data (added 25 Dec 2026)
+Rows: 49, 121, 113, 314, 315, 316, 317 · part 1, 2, 5
+Start with: 315 on the export before anything else, because it says what the file cannot support. Then 317 to take public holidays and the Friday-Saturday weekend out of the baseline, then 314 to forecast the rate rather than describe the history, and 316 when the names or the messages are Arabic.
+
 ### A venue, hall, seat map or stage (from 23 Dec 2026)
 Rows: 121, 193, 195, 223, 231 · part 2, 3, 4
 Start with: venue-3d (skills/venue-3d/SKILL.md, in this repo) - read it first. One config drives the 2D seat map, the t.
