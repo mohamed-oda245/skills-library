@@ -35,7 +35,7 @@ Rows: 10, 11, 121 · part 1, 2
 Start with: 10 Copywriting - one idea, one proof, one ask.
 
 ### A competition submission (AlphaNova, Devpost)
-Rows: 54, 127, 130, 133, 136, 204, 205 · part 1, 2, 3
+Rows: 54, 127, 130, 133, 136, 204, 205, 329, 330, 331 · part 1, 2, 3, 7
 Start with: 130 Chinchilla and 136 LoRA - the vocabulary a reviewer expects around compute-optimal training and cheap a.
 
 ### A research task or a deep brief
