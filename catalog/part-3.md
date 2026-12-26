@@ -126,7 +126,7 @@ The five directories he named, read at 10:06-10:07 today: cmds.si (18,283 skills
 
 **Rejected in this round, with the reason:**
 - **Excel MCP** (sbroenne/mcp-server-excel, MIT, 998 stars, pushed 20 Dec) - rich Excel automation, but it drives desktop Excel through COM, Power Query, DAX and VBA, so it is Windows-only and cannot run where we work.
-- **ApexCharts** (apexcharts/apexcharts.js, 15,208 stars) - a good chart library, but GitHub reports its licence as "Other" / NOASSERTION, not a clean open licence, so it does not go on a client page. Recorded under Licence cautions.
+- **ApexCharts** (apexcharts/apexcharts.js, 15,213 stars) - a good chart library, but GitHub reports its licence as "Other" / NOASSERTION, not a clean open licence, so it does not go on a client page. Recorded under Licence cautions.
 - **Anthropic's outreach skills** (compose-outreach, draft-outreach, review-proposals) - the skill text assumes Common Room, a paid signals product, for its data step, and the repository declares no licence at its top level. Not imported this round.
 - **Humanizer skills and HideMyAI** - detection is free but the rewrite spends word credits or needs an account; row 200 does the same job with no account.
 - **Property data MCPs from agentscouthq** (Dubai property index, Northern Cyprus, UK licensing check) - real services, wrong market, and paid.
