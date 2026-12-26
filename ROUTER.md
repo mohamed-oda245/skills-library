@@ -133,6 +133,18 @@ Start with: 332 ECC - 329 skills across TDD, research, security, docs, frontend,
 Rows: 333 · part 8
 Start with: 333 AgentShield - secrets and over-broad permissions in an agent setup are the failure nobody notices until it is public. Note it has not been pushed since 18 Oct 2026.
 
+### Selling an API call or a data lookup to an agent (added 26 Dec 2026)
+Rows: 340, 341 · part 9
+Start with: 340 x402 - an endpoint that answers 402 with a price and takes payment per request, no account and no key. 341 MPP is the same idea co-authored by Tempo and Stripe. Neither is a business until there is a paying caller, so this route is for the day a demo turns into a product.
+
+### The clinic assistant lane: how to price the next thing (added 26 Dec 2026)
+Rows: 315, 318, 319, 320, 340, 341 · part 5, 9
+Start with: part-9's ten-model table, then 315 and 318-320 for the invoice-and-export work a clinic already pays a person to do. The post's argument is price per resolved inquiry or per document rather than a monthly fee; the rows are the work that would sit behind that price.
+
+### Before anything of ours goes public (added 26 Dec 2026)
+Rows: 121, 333 · part 1, 8
+Start with: 333 AgentShield for the agent config, then 121 for the page. Part-9's model 10 is the same gate described from the outside.
+
 **Nothing above fits?** Search the parts in order; parked rows are the second pass, not the bin. If still nothing, write `routed: nothing` in one line and carry on.
 
-**Files:** `INDEX.md` entry (1 KB) · `ROUTER.md` this file · `catalog/part-1..8.md` the rows (22-27 KB each) · `ROUTING.md` long-form route detail (23 KB, needs curl) · `PARKED.md` why a row is not routed (11 KB) · `BRIEFING-STEP.md` the block to paste into a lane brief.
+**Files:** `INDEX.md` entry (1 KB) · `ROUTER.md` this file · `catalog/part-1..9.md` the rows (22-27 KB each) · `ROUTING.md` long-form route detail (23 KB, needs curl) · `PARKED.md` why a row is not routed (11 KB) · `BRIEFING-STEP.md` the block to paste into a lane brief.
