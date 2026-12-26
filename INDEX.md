@@ -12,8 +12,9 @@ Then open the catalogue part it names:
 - `catalog/part-6.md` - row 334: rust-blender-mcp evaluation and Park verdict; see `mcp/rust-blender-mcp/SETUP.md`.
 - `catalog/part-7.md` - rows 321-328: the 26 Dec power.ai carousel (10 Claude skills), what it added, and the row-17 count correction.
 - `catalog/part-8.md` - rows 332-333: the 26 Dec mutqintech reel, ECC and AgentShield, and what each is actually usable for.
+- `catalog/part-9.md` - rows 340-341: the aifastlaners carousel, x402 and MPP, and the ten models with the lane each one points at.
 
-Every row was checked by opening its real public source. Row numbers run 1-339 across the eight parts and never change.
+Every row was checked by opening its real public source. Row numbers run 1-341 across the nine parts and never change.
 
 **Conventions for every row:** `CONVENTIONS.md` - every count carries its source URL and the date it was read, and a count with no URL is not a row yet.
 
