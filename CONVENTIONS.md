@@ -14,6 +14,6 @@ Written 26 Dec 2026, after a sweep found 52 of 75 star counts out of date within
 
 **A row number is claimed, not incremented.** Before writing, read the current highest row across every part and take the next number from that - never increment a number you were given, and never assume the file you are writing is the only one being written. On 26 Dec 2026 two lanes wrote in the same hour: the improvement loop put finance rows at 329-331 in part 7 while another lane put ECC and AgentShield at 329-330 in part 8. Both were correct against their own file and both were wrong against the catalogue. The same check caught two older collisions: row 300 existed in part 5 and part 6, and rows 77-81 existed twice inside part 1. Renumbering is the one edit allowed to change a row number; when it happens, say so in the row and in INDEX.
 
-**The part count is a count too.** Every header and footer says "part N of M"; when a part is added, M changes in every one of them. On 26 Dec it went 5 to 6 to 7 to 8 in a single day and each step left the older headers wrong until someone read them.
+**No "part N of M" in the headers.** That count went 5 to 6 to 7 to 8 in a single day on 26 Dec and left the older headers wrong at every step, so it is gone: headers say "part N" and footers say "End of part N. Last row in this file: X." The part list lives in INDEX, which is one file and easy to keep right.
 
 **Row numbers never change.** Correct the text of a row; never renumber it, and never reuse a number.
