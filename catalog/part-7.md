@@ -1,4 +1,4 @@
-# Catalogue part 7: the 26 Dec carousel (power.ai, 10 Claude skills)
+# Catalogue part 7 of 8: the 26 Dec carousel (power.ai, 10 Claude skills)
 
 Read slide by slide from the post itself on 26 Dec 2026: https://www.instagram.com/p/DhZA-HgoCx5/ (11 slides, 10 named skills, posted 25 Dec). Every source below was opened on 26 Dec, and its licence, stars and last push were read from the GitHub API, not from the post.
 
@@ -21,7 +21,7 @@ Read slide by slide from the post itself on 26 Dec 2026: https://www.instagram.c
 
 **What this carousel adds that we did not have:** cross-session memory (328), a codebase-to-graph reader (326), a plan on disk that survives a reset (327), a launch-video generator (325), a prompt writer per tool (322), an output style that cuts preamble (321), and Obsidian's own set (323, 324).
 
-**End of part 7. Last row in this file: 328.**
+**End of part 7 of 8. Last row in this file: 328.**
 
 ## Second batch, same day: portfolio construction for the competitions lane (rows 329-331)
 
