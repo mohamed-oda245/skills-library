@@ -9,11 +9,11 @@ Then open the catalogue part it names:
 - `catalog/part-3.md` - rows 177-208: the 23 Dec links, the intake cycle, the panorama round, five mined directories
 - `catalog/part-4.md` - rows 209-254: floor plan to 3D, the eight personas, the volume round, the 360 tour methods
 - `catalog/part-5.md` - rows 255-320: the big import (tools, skills, agents, MCP servers, LLMs, IDEs, catalogs), licence cautions, folder notes
-- `catalog/part-6.md` - row 300: rust-blender-mcp evaluation and Park verdict; see `mcp/rust-blender-mcp/SETUP.md`.
+- `catalog/part-6.md` - row 334: rust-blender-mcp evaluation and Park verdict; see `mcp/rust-blender-mcp/SETUP.md`.
 - `catalog/part-7.md` - rows 321-328: the 26 Dec power.ai carousel (10 Claude skills), what it added, and the row-17 count correction.
-- `catalog/part-8.md` - rows 329-330: the 26 Dec mutqintech reel, ECC and AgentShield, and what each is actually usable for.
+- `catalog/part-8.md` - rows 332-333: the 26 Dec mutqintech reel, ECC and AgentShield, and what each is actually usable for.
 
-Every row was checked by opening its real public source. Row numbers run 1-330 across the eight parts and never change.
+Every row was checked by opening its real public source. Row numbers run 1-339 across the eight parts and never change.
 
 **Conventions for every row:** `CONVENTIONS.md` - every count carries its source URL and the date it was read, and a count with no URL is not a row yet.
 
