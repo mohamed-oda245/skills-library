@@ -1,8 +1,8 @@
-# Catalogue part 2 of 8: rows 91-176
+# Catalogue part 2: rows 91-176
 
 Agent frameworks, research tooling, developer tools, what was rejected, the GTM sets and the six-link import.
 
-Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the eight parts, so a row keeps its number wherever it lives.
+Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the parts, so a row keeps its number wherever it lives.
 
 ## D. Agent frameworks and templates
 
@@ -185,4 +185,4 @@ His rule, 22 Dec: everything imported, nothing dropped, each row carrying the la
 
 **Used tonight out of these 50 rows: 2.** 133 (Constitutional AI, the shape of every rules file we write) and 121 (Impeccable, run on 13 live pages). Everything else carries a lane and no use yet, with the reason on the row.
 
-**End of part 2 of 8. Last row in this file: 176.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
+**End of part 2. Last row in this file: 176.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
