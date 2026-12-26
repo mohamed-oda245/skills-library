@@ -1,8 +1,8 @@
-# Catalogue part 1 of 7: rows 1-90
+# Catalogue part 1 of 8: rows 1-90
 
 Skills from the 12 Dec carousel, his earlier Instagram posts, and the MCP servers.
 
-Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the seven parts, so a row keeps its number wherever it lives.
+Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the eight parts, so a row keeps its number wherever it lives.
 
 # Skills and tools library
 
@@ -133,4 +133,4 @@ Sources: the 48-skill carousel of 12 Dec 2026 (`DgufdD4Fm9k`, @zurihassan.ai); t
 | 89 | n8n MCP | Lets an agent build and edit n8n workflows. | https://github.com/czlonkowski/n8n-mcp | mcp | MIT | VERIFIED | `n8n-mcp/` |
 | 90 | Postgres MCP Pro | Index tuning, health checks and safe SQL against Postgres. | https://github.com/crystaldba/postgres-mcp | mcp | MIT | VERIFIED | `postgres-mcp-pro/` |
 
-**End of part 1 of 7. Last row in this file: 90.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
+**End of part 1 of 8. Last row in this file: 90.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
