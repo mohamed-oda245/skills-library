@@ -2,9 +2,9 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 320 numbered rows, five of which (77-81) are used twice in the index, so 315 distinct items. **203 routed, 117 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 331 numbered rows, five of which (77-81) are used twice in the index, so 326 distinct items. **212 routed, 119 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
-How these are counted, since the old line did not say and drifted: on 25 Dec 2026 a script took every `| N |` row across `catalog/part-1..5.md` (320 found, highest 320) and every number in every `Rows:` line of `ROUTER.md` (203 of them land on a real row), and called the difference parked. The previous line read 299 rows, 192 routed, 126 parked and did not add up to its own total; this one does.
+How these are counted, since the old line did not say and drifted: on 26 Dec 2026 a script took every `| N |` row across `catalog/part-1..7.md` (331 found, highest 331, 326 distinct because 77-81 appear twice) and every number in every `Rows:` line of `ROUTER.md` (212 of them land on a real row), and called the difference parked: 119. The previous line read 320 rows, 203 routed, 117 parked and was correct for rows 1-320; it was recounted on 26 Dec because part-7 added eleven rows and three routes.
 
 ## Block by block
 
