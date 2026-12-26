@@ -1,8 +1,8 @@
-# Catalogue part 4 of 8: rows 209-254
+# Catalogue part 4: rows 209-254
 
 Floor plan to 3D, the eight personas, the volume round and the 360 tour methods.
 
-Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the eight parts, so a row keeps its number wherever it lives.
+Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the parts, so a row keeps its number wherever it lives.
 
 ## U. Two more links, 23 Dec 2026: floor plan to 3D, and a persona panel
 
@@ -117,4 +117,4 @@ He asked for tutorials, guides, repos and sources on how a 360 tour is actually 
 
 **How this changes the build order:** for a tour with transitions between rooms, 245 (PSV's tour plugin) now sits beside 194 Marzipano and 198 Pannellum's plugins; 247 is the missing step when one panorama is too big to load whole; 246 is the only written account of Marzipano's scene model, which matters more now that the repo is archived.
 
-**End of part 4 of 8. Last row in this file: 254.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
+**End of part 4. Last row in this file: 254.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
