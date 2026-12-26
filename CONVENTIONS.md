@@ -12,4 +12,6 @@ Written 26 Dec 2026, after a sweep found 52 of 75 star counts out of date within
 
 **Licence and archive status are re-read with the count.** A repo can be archived (Marzipano) or change owner (Great Expectations, now under fivetran) while its star count barely moves.
 
+**A row number is claimed, not incremented.** Before writing, read the current highest row across every part and take the next number from that - never increment a number you were given, and never assume the file you are writing is the only one being written. On 26 Dec 2026 two lanes wrote in the same hour: the improvement loop put finance rows at 329-331 in part 7 while another lane put ECC and AgentShield at 329-330 in part 8. Both were correct against their own file and both were wrong against the catalogue. The same check caught two older collisions: row 300 existed in part 5 and part 6, and rows 77-81 existed twice inside part 1. Renumbering is the one edit allowed to change a row number; when it happens, say so in the row and in INDEX.
+
 **Row numbers never change.** Correct the text of a row; never renumber it, and never reuse a number.
