@@ -1,8 +1,8 @@
-# Catalogue part 1 of 5: rows 1-90
+# Catalogue part 1 of 7: rows 1-90
 
 Skills from the 12 Dec carousel, his earlier Instagram posts, and the MCP servers.
 
-Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the five parts, so a row keeps its number wherever it lives.
+Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the seven parts, so a row keeps its number wherever it lives.
 
 # Skills and tools library
 
@@ -40,7 +40,7 @@ Sources: the 48-skill carousel of 12 Dec 2026 (`DgufdD4Fm9k`, @zurihassan.ai); t
 | 14 | Content Research Writer | Researches, cites and iterates a long article section by section. | https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer | prompt-only | none (no licence file) | VERIFIED | `content-research-writer/` |
 | 15 | Advertising Skills | Direct-response ad packs: copy chief, headline matrix, mechanism builder, objection handling, QA. | https://github.com/realkimbarrett/advertising-skills/tree/main/skills | collection | none (no licence file) | VERIFIED | `advertising-skills/` |
 | 16 | Doc Co-Authoring | Structured workflow for co-writing specs, proposals and decision docs with the user. | https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring | prompt-only | Apache-2.0 | VERIFIED | `doc-coauthoring/` |
-| 17 | Marketing Skills | 73 marketing skills: CRO, copy, SEO, ads, pricing, email, analytics, launch, retention. | https://github.com/coreyhaines31/marketingskills/tree/main/skills | collection | MIT | VERIFIED | `marketing-skills/` |
+| 17 | Marketing Skills | 53 marketing skills: CRO, copy, SEO, ads, pricing, email, analytics, launch, retention. | https://github.com/coreyhaines31/marketingskills/tree/main/skills | collection | MIT | VERIFIED | `marketing-skills/` |
 | 18 | SEO Audit | Full-site SEO audit with a scored, prioritised report. | https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit | skill folder | MIT | VERIFIED | `seo-audit/` |
 | 19 | Page CRO | Conversion review of a page or form with prioritised fixes (skill renamed from page-cro to cro in v2). | https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro | skill folder | MIT | VERIFIED | `page-cro/` |
 | 20 | Claude SEO | SEO plugin suite: audits, technical, backlinks, content briefs, schema, competitor pages. | https://github.com/AgriciDaniel/claude-seo/tree/main/skills | collection | MIT | VERIFIED | `claude-seo/` |
@@ -130,4 +130,4 @@ Sources: the 48-skill carousel of 12 Dec 2026 (`DgufdD4Fm9k`, @zurihassan.ai); t
 | 89 | n8n MCP | Lets an agent build and edit n8n workflows. | https://github.com/czlonkowski/n8n-mcp | mcp | MIT | VERIFIED | `n8n-mcp/` |
 | 90 | Postgres MCP Pro | Index tuning, health checks and safe SQL against Postgres. | https://github.com/crystaldba/postgres-mcp | mcp | MIT | VERIFIED | `postgres-mcp-pro/` |
 
-**End of part 1 of 5. Last row in this file: 90.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
+**End of part 1 of 7. Last row in this file: 90.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
