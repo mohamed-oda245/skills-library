@@ -105,11 +105,14 @@ Sources: the 48-skill carousel of 12 Dec 2026 (`DgufdD4Fm9k`, @zurihassan.ai); t
 | 74 | Dify | Self-hostable workspace for agentic workflows and RAG. | https://github.com/langgenius/dify | app/tool | none (no licence file) | VERIFIED | `dify/` |
 | 75 | MetaGPT | Multi-agent framework that assigns software-team roles to agents. | https://github.com/FoundationAgents/MetaGPT | app/tool | MIT | VERIFIED | `metagpt/` |
 | 76 | AutoGen | Microsoft's framework for multi-agent conversations. | https://github.com/microsoft/autogen | app/tool | CC BY 4.0 | VERIFIED | `autogen/` |
-| 77 | Claude Ads | Paid-media pack: reads an ad account and writes a cross-platform ad strategy report. | https://github.com/AgriciDaniel/claude-ads | collection | MIT | VERIFIED | `claude-ads/` |
-| 78 | Skills Janitor | Shows which installed skills you actually use, so the rest can be cut. | https://github.com/khendzel/skills-janitor/tree/main/skills | collection | MIT | VERIFIED | `skills-janitor/` |
-| 79 | Squeez | Token optimiser: compresses what Claude reads down to the part that matters. | https://github.com/claudioemmanuel/squeez | app/tool | Apache-2.0 | VERIFIED | `squeez/` |
-| 80 | Figma Generate Design | Builds or updates Figma screens from a brief, reusing editable layers. | https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design | skill folder | none (no licence file) | VERIFIED | `figma-generate-design/` |
-| 81 | Slack GIF Creator | Creates animated GIFs sized and validated for Slack. | https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator | skill folder | Apache-2.0 | VERIFIED | `slack-gif-creator/` |
+| 335 | Claude Ads | Paid-media pack: reads an ad account and writes a cross-platform ad strategy report. | https://github.com/AgriciDaniel/claude-ads | collection | MIT | VERIFIED | `claude-ads/` |
+| 336 | Skills Janitor | Shows which installed skills you actually use, so the rest can be cut. | https://github.com/khendzel/skills-janitor/tree/main/skills | collection | MIT | VERIFIED | `skills-janitor/` |
+| 337 | Squeez | Token optimiser: compresses what Claude reads down to the part that matters. | https://github.com/claudioemmanuel/squeez | app/tool | Apache-2.0 | VERIFIED | `squeez/` |
+| 338 | Figma Generate Design | Builds or updates Figma screens from a brief, reusing editable layers. | https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design | skill folder | none (no licence file) | VERIFIED | `figma-generate-design/` |
+| 339 | Slack GIF Creator | Creates animated GIFs sized and validated for Slack. | https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator | skill folder | Apache-2.0 | VERIFIED | `slack-gif-creator/` |
+
+
+**Rows 335-339 were written as 77-81 and collided with the MCP block below, which has used 77-90 since 12 Dec; they were renumbered on 26 Dec 2026. The MCP numbers are the ones every route points at.**
 
 ## C. MCP servers, by what they connect to
 
