@@ -1,8 +1,8 @@
-# Catalogue part 3 of 8: rows 177-208
+# Catalogue part 3: rows 177-208
 
 The 23 Dec links, the intake cycle, the panorama round, and five mined directories.
 
-Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the eight parts, so a row keeps its number wherever it lives.
+Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the parts, so a row keeps its number wherever it lives.
 
 ## K. Seventh link, 23 Dec 2026
 
@@ -134,4 +134,4 @@ The five directories he named, read at 10:06-10:07 today: cmds.si (18,283 skills
 
 **In use this round: 0** - nothing here has run on real work yet, and a row that has not run is a shelf. **Routed: 5** (199, 200, 201, 204, 206). **Candidates: 5** (202, 203, 205, 207, 208). **Rejected: 6.**
 
-**End of part 3 of 8. Last row in this file: 208.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
+**End of part 3. Last row in this file: 208.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
