@@ -1,8 +1,8 @@
-# Catalogue part 5 of 8: rows 255-320
+# Catalogue part 5: rows 255-320
 
 The big import: tools, skills, agents, MCP servers, LLMs, IDEs and catalogs, plus the licence cautions and folder notes.
 
-Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the eight parts, so a row keeps its number wherever it lives.
+Read ROUTER.md first: it names the rows for your task type, and this file is the detail behind them. Row numbers continue across the parts, so a row keeps its number wherever it lives.
 
 ## Y. The big import, 24 Dec 2026: tools, skills, agents, MCP servers, LLMs and IDEs
 
@@ -299,4 +299,4 @@ Rejected, with reasons rather than a queue: zlzeng/DeepFloorplan (GPL-3.0, 422 s
 
 The honest limit, which matters more than the rows: none of these turns a plan into a finished walk on its own. The pipeline that fits our box is plan image -> 306 or 307 for the vector walls -> row 211 FloorplanToBlender3d to extrude -> a scripted camera path -> render on the CPU. That is minutes of compute and an afternoon of wiring, not a product, and the pretrained weights for 306 and 307 have to be located before any of it can be promised.
 
-**End of part 5 of 8. Last row in this file: 320.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
+**End of part 5. Last row in this file: 320.** If you cannot see that number, your read was truncated: read it with curl or git, not a page fetcher.
