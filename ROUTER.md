@@ -51,7 +51,7 @@ Rows: 8, 62, 143, 152, 165, 171, 172, 173, 184, 185, 186, 187 · part 1, 2, 3
 Start with: 143 Tegaki - title cards that write themselves.
 
 ### A dashboard or a BI build
-Rows: 51, 53, 109, 111, 113, 114, 121, 133, 161, 179, 187, 189, 190, 191, 203, 233 · part 1, 2, 3, 4
+Rows: 51, 53, 109, 111, 113, 114, 121, 133, 161, 179, 187, 189, 190, 191, 203, 233, 318 · part 1, 2, 3, 4, 5
 Start with: 203 mcp-server-chart (AntV) - only when the chart has to be produced inside an analysis loop, self-hosted.
 
 ### A cold email or a first touch
