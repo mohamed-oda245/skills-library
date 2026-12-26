@@ -131,21 +131,21 @@ Correction to an assumption worth keeping: Vercel and Atlassian are NOT covered 
 - `theme-factory/` - 14 files - skill folder
 - `nothing-design/` - 5 files - skill folder
 - `color-expert/` - 204 files - skill folder
-- `excalidraw-diagram/` - 9 files - skill folder
-- `remotion-skills/` - 256 files - collection
+- `excalidraw-diagram/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
+- `remotion-skills/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `humanizer/` - 9 files - skill folder
 - `copywriting/` - 6 files - skill folder
 - `marketing-psychology/` - 4 files - prompt-only
-- `twitter-algorithm-optimizer/` - 3 files - prompt-only
+- `twitter-algorithm-optimizer/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `tweetclaw/` - 6 files - tool + skill
-- `content-research-writer/` - 3 files - prompt-only
-- `advertising-skills/` - 16 files - collection
+- `content-research-writer/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
+- `advertising-skills/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `doc-coauthoring/` - 3 files - prompt-only
 - `marketing-skills/` - 480 files - collection
 - `seo-audit/` - 12 files - skill folder
 - `page-cro/` - 7 files - skill folder
 - `claude-seo/` - 175 files - collection
-- `competitive-ads-extractor/` - 3 files - prompt-only
+- `competitive-ads-extractor/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `wondelai-skills/` - 501 files - collection
 - `storybrand-messaging/` - 8 files - skill folder
 - `hundred-million-offers/` - 12 files - skill folder
@@ -163,7 +163,7 @@ Correction to an assumption worth keeping: Vercel and Atlassian are NOT covered 
 - `skill-creator/` - 19 files - skill folder
 - `brand-guidelines/` - 4 files - prompt-only
 - `internal-comms/` - 7 files - skill folder
-- `tailored-resume-generator/` - 3 files - prompt-only
+- `tailored-resume-generator/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `document-skills/` - 185 files - collection
 - `superpowers/` - 82 files - collection
 - `repomix-explorer/` - 2 files - tool + skill
@@ -172,39 +172,39 @@ Correction to an assumption worth keeping: Vercel and Atlassian are NOT covered 
 - `webapp-testing/` - 7 files - skill folder
 - `mcp-builder/` - 12 files - skill folder
 - `web-artifacts-builder/` - 6 files - skill folder
-- `vercel-agent-skills/` - 303 files - collection
+- `vercel-agent-skills/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `unslop/` - 13 files - skill folder
 - `ui-ux-pro-max/` - 90 files - skill folder
 - `diagram-design/` - 343 files - skill folder
 - `hallmark/` - 138 files - skill folder
 - `ppt-master/` - 501 files - skill folder
-- `grill-me/` - 2 files - skill folder
+- `grill-me/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `caveman/` - 3 files - skill folder
 - `hyperframes/` - 88 files - skill folder
 - `scrollcraft/` - 29 files - skill folder
 - `ponytail/` - 2 files - skill folder
-- `open-seo/` - 1 files - app/tool
-- `t3-code/` - 1 files - app/tool
-- `autoclip/` - 1 files - app/tool
-- `voicestudio/` - 1 files - app/tool
-- `google-workspace-cli/` - 1 files - app/tool
-- `openhands/` - 1 files - app/tool
-- `langflow/` - 1 files - app/tool
-- `ollama/` - 1 files - app/tool
-- `free-for-dev/` - 1 files - app/tool
-- `pipecat/` - 1 files - app/tool
-- `cline/` - 1 files - app/tool
-- `postiz/` - 1 files - app/tool
-- `anythingllm/` - 1 files - app/tool
-- `autogpt/` - 1 files - app/tool
-- `langchain/` - 1 files - app/tool
-- `dify/` - 1 files - app/tool
-- `metagpt/` - 1 files - app/tool
-- `autogen/` - 1 files - app/tool
+- `open-seo/` - not in this repo; it exists as a catalogue row only
+- `t3-code/` - not in this repo; it exists as a catalogue row only
+- `autoclip/` - not in this repo; it exists as a catalogue row only
+- `voicestudio/` - not in this repo; it exists as a catalogue row only
+- `google-workspace-cli/` - not in this repo; it exists as a catalogue row only
+- `openhands/` - not in this repo; it exists as a catalogue row only
+- `langflow/` - not in this repo; it exists as a catalogue row only
+- `ollama/` - not in this repo; it exists as a catalogue row only
+- `free-for-dev/` - not in this repo; it exists as a catalogue row only
+- `pipecat/` - not in this repo; it exists as a catalogue row only
+- `cline/` - not in this repo; it exists as a catalogue row only
+- `postiz/` - not in this repo; it exists as a catalogue row only
+- `anythingllm/` - not in this repo; it exists as a catalogue row only
+- `autogpt/` - not in this repo; it exists as a catalogue row only
+- `langchain/` - not in this repo; it exists as a catalogue row only
+- `dify/` - not in this repo; it exists as a catalogue row only
+- `metagpt/` - not in this repo; it exists as a catalogue row only
+- `autogen/` - not in this repo; it exists as a catalogue row only
 - `claude-ads/` - 413 files - collection
 - `skills-janitor/` - 7 files - collection
-- `squeez/` - 1 files - app/tool
-- `figma-generate-design/` - 4 files - skill folder
+- `squeez/` - not in this repo; it exists as a catalogue row only
+- `figma-generate-design/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `slack-gif-creator/` - 8 files - skill folder
 - `github-mcp-server/` - SOURCE.md - mcp
 - `playwright-mcp/` - SOURCE.md - mcp
