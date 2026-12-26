@@ -1,4 +1,4 @@
-# Catalogue part 8 of 8: the 26 Dec reel (mutqintech, ECC)
+# Catalogue part 8: the 26 Dec reel (mutqintech, ECC)
 
 Read from the reel itself on 26 Dec 2026: https://www.instagram.com/reel/DhYX2A0kcpl/ - 70 seconds, Arabic, posted the same day. The caption names one project, ECC; the video names one component of it, AgentShield. The install method is gated behind a comment ("write ECC in the comments"), so nothing was commented: both sources were opened directly instead.
 
@@ -15,4 +15,4 @@ Rows 332 and 333 were first written as 329 and 330 and collided with the improve
 
 **Honest limit, because it decides how this gets used:** ECC is built for Claude Code. Our lanes run in this runtime, not in Claude Code, so the installable form does not drop into a lane. What is usable here is its 329 skills as a source we read and adapt (332), and AgentShield as a CLI we can run over a repo before it goes public (333).
 
-**End of part 8 of 8. Last row in this file: 333.**
+**End of part 8. Last row in this file: 333.**
