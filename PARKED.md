@@ -2,9 +2,9 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: 317 numbered rows, five of which (77-81) are used twice in the index, so 312 distinct items. **202 routed, 115 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: 320 numbered rows, five of which (77-81) are used twice in the index, so 315 distinct items. **203 routed, 117 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
-How these are counted, since the old line did not say and drifted: on 25 Dec 2026 a script took every `| N |` row across `catalog/part-1..5.md` (317 found, highest 317) and every number in every `Rows:` line of `ROUTER.md` (202 of them land on a real row), and called the difference parked. The previous line read 299 rows, 192 routed, 126 parked and did not add up to its own total; this one does.
+How these are counted, since the old line did not say and drifted: on 25 Dec 2026 a script took every `| N |` row across `catalog/part-1..5.md` (320 found, highest 320) and every number in every `Rows:` line of `ROUTER.md` (203 of them land on a real row), and called the difference parked. The previous line read 299 rows, 192 routed, 126 parked and did not add up to its own total; this one does.
 
 ## Block by block
 
@@ -76,6 +76,10 @@ Parked here: 240 simple-marzipano-viewer. Reason: no licence stated on the repos
 **Rows 245-254, the 360 tour second batch, 24 Dec, 01.** What it contains: PSV's tour plugin, Marzipano's documentation, Pannellum's multires tiling, two self-hosted platforms (andarama, Tourbine), Spacery, two written comparisons and two production courses. 7 wired into the 360 tour route.
 
 Parked here: 249 Spacery (paid hosting - free to try, from 5 USD a month - and the viewer it links states no licence), 248 andarama (EUPL, 1 star, alive but untested by anyone), 250 Tourbine (GPL-3.0, 2 stars, alive and copyleft, so not for a client deliverable).
+
+**Rows 318-320, the BI lane's tooling, 26 Dec 2026.** What it contains: Evidence (BI as code, SQL and markdown to a static site), Observable Framework (the same idea from Observable), and Great Expectations (rule-based validation of an export, repository moved to fivetran/). 1 wired: 318 into the dashboard route, because it would replace the pattern every board here uses rather than add to it.
+
+Parked here: 319 and 320. Reason: 319 is the alternative to 318 and keeping both would mean two ways to build the same page; 320 is machinery for a pipeline we do not run, where 315 already answers the profiling question in one line.
 
 **Rows 314-317, the clinic lane's own data, 25 Dec 2026.** What it contains: the four things the morning's no-show page could not do - 314 statsforecast (forecast the rate rather than describe the history), 315 ydata-profiling (what the clinic's export is missing before anything is built on it), 316 CAMeL Tools (Arabic names and messages before any matching), 317 python-holidays (public holidays and the Friday-Saturday weekend out of the baseline). All four wired, into the new clinic appointment-data route.
 
