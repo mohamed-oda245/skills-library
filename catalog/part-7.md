@@ -16,7 +16,7 @@ Read slide by slide from the post itself on 26 Dec 2026: https://www.instagram.c
 **Named in the post and already rowed, so not rowed twice:**
 
 - unslop (slide 3) is row 49. Current repo state on 26 Dec: CC BY 4.0, 33,900 stars, pushed 18 Dec 2026.
-- /copywriting (slide 5) is coreyhaines31/marketingskills: rows 10, 11, 17, 18, 19, 199, 200 and 201. The slide says 53 skills and the repo has exactly 53 skill folders on 26 Dec. **Row 17 says "73 marketing skills", which the repo no longer supports; correct it to 53 the next time part-1 is touched.**
+- /copywriting (slide 5) is coreyhaines31/marketingskills: rows 10, 11, 17, 18, 19, 199, 200 and 201. The slide says 53 skills and the repo has exactly 53 skill folders on 26 Dec. Row 17 said "73 marketing skills"; it was corrected to 53 on 26 Dec 2026, after the repo was counted at 53 folders.
 - /skill-creator and the Anthropic set (slide 10) are rows 36 and 258. The slide names 16 folders; the repo has 19 on 26 Dec, including academy-guide and discernment-nudge, which the post does not name. Row 258 covers the set, so nothing new to row.
 
 **What this carousel adds that we did not have:** cross-session memory (328), a codebase-to-graph reader (326), a plan on disk that survives a reset (327), a launch-video generator (325), a prompt writer per tool (322), an output style that cuts preamble (321), and Obsidian's own set (323, 324).
