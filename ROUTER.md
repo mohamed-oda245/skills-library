@@ -99,6 +99,28 @@ Rows: 81, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 269, 270, 
 ### Which model or router to reach for (added 24 Dec 2026)
 Rows: 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299 · part 5
 
+### Work that has to survive a context reset (added 26 Dec 2026)
+Rows: 327, 328 · part 7
+Start with: 327 planning-with-files - the plan goes on disk before the work starts, so a reset costs a read and not the thread.
+
+### An unfamiliar codebase, or a repo someone else built (added 26 Dec 2026)
+Rows: 326 · part 7
+Start with: 326 understand-anything - the graph before the grep; free locally, and the paid cloud tier is not needed.
+
+### A launch video for something we shipped (added 26 Dec 2026)
+Rows: 325 · part 7
+Start with: 325 brag - one command, twenty seconds, free; use --slim where there is no room for bundled assets.
+
+### An answer that has to land on a phone in ten seconds (added 26 Dec 2026)
+Rows: 321 · part 7
+Start with: 321 i-have-adhd - answer first, steps numbered, no preamble.
+
+### A prompt for another AI tool (added 26 Dec 2026)
+Rows: 322 · part 7
+Start with: 322 prompt-master - the profile for that tool and its negative prompt, before writing our own.
+
+Not routed yet: 323 and 324, Obsidian's set and its defuddle skill. Nothing here runs an Obsidian vault, so they sit in the catalogue until one exists; 324 is the one to reach for the day we need a page turned into clean Markdown and the page check in 121 is not the tool.
+
 **Nothing above fits?** Search the parts in order; parked rows are the second pass, not the bin. If still nothing, write `routed: nothing` in one line and carry on.
 
-**Files:** `INDEX.md` entry (1 KB) · `ROUTER.md` this file · `catalog/part-1..5.md` the rows (22-27 KB each) · `ROUTING.md` long-form route detail (23 KB, needs curl) · `PARKED.md` why a row is not routed (11 KB) · `BRIEFING-STEP.md` the block to paste into a lane brief.
+**Files:** `INDEX.md` entry (1 KB) · `ROUTER.md` this file · `catalog/part-1..7.md` the rows (22-27 KB each) · `ROUTING.md` long-form route detail (23 KB, needs curl) · `PARKED.md` why a row is not routed (11 KB) · `BRIEFING-STEP.md` the block to paste into a lane brief.
