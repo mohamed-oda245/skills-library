@@ -122,16 +122,16 @@ Start with: 322 prompt-master - the profile for that tool and its negative promp
 Not routed yet: 323 and 324, Obsidian's set and its defuddle skill. Nothing here runs an Obsidian vault, so they sit in the catalogue until one exists; 324 is the one to reach for the day we need a page turned into clean Markdown and the page check in 121 is not the tool.
 
 ### The web and site lane, and every build we ship (added 26 Dec 2026)
-Rows: 121, 329, 330 · part 1, 8
-Start with: 329 ECC - the loop it packages is the one the 9.5 rule asks for: a plan before the first line, tests before "done", and a review from a fresh context. Then 121 for the page gate, then 330 for one scan of the agent config before the repo goes public.
+Rows: 121, 332, 333 · part 1, 8
+Start with: 332 ECC - the loop it packages is the one the 9.5 rule asks for: a plan before the first line, tests before "done", and a review from a fresh context. Then 121 for the page gate, then 333 for one scan of the agent config before the repo goes public.
 
 ### Any lane short of a skill it needs (added 26 Dec 2026)
-Rows: 329 · part 8
-Start with: 329 ECC - 329 skills across TDD, research, security, docs, frontend, data, ML and operations. Read and adapt them; do not install the harness, because it is built for Claude Code and our lanes do not run there.
+Rows: 332 · part 8
+Start with: 332 ECC - 329 skills across TDD, research, security, docs, frontend, data, ML and operations. Read and adapt them; do not install the harness, because it is built for Claude Code and our lanes do not run there.
 
 ### Before a repo of ours or a client's goes public (added 26 Dec 2026)
-Rows: 330 · part 8
-Start with: 330 AgentShield - secrets and over-broad permissions in an agent setup are the failure nobody notices until it is public. Note it has not been pushed since 18 Oct 2026.
+Rows: 333 · part 8
+Start with: 333 AgentShield - secrets and over-broad permissions in an agent setup are the failure nobody notices until it is public. Note it has not been pushed since 18 Oct 2026.
 
 **Nothing above fits?** Search the parts in order; parked rows are the second pass, not the bin. If still nothing, write `routed: nothing` in one line and carry on.
 
