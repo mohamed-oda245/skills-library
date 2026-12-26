@@ -15,8 +15,8 @@ cp -r skills-library/skills/* ~/.claude/skills/
 
 ## What is inside
 
-- `skills/` - 52 skill folders, each with its own SKILL.md and licence.
-- `mcp/` - 14 MCP server setup notes: what it connects to, licence, and the install line from its README.
+- `skills/` - 53 skill folders (as of 26 Dec 2026), each with its own SKILL.md and licence.
+- `mcp/` - 19 MCP server setup notes (as of 26 Dec 2026): what it connects to, licence, and the install line from its README.
 - `INDEX.md` - one row per item: what it does, source URL, installable or prompt-only, licence, verified status.
 
 ## What is deliberately not here
