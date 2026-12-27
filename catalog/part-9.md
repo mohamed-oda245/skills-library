@@ -32,4 +32,6 @@ Every number on the slides - 500,000 agent payments a day, $1 trillion in ad spe
 
 Neither protocol is a business. Each needs a payment rail (a wallet, or a Stripe account) and a paying customer before it earns a pound, and the slides' ten ways are mostly other companies' markets described from the outside. What is usable here is narrower and real: if we ever sell an API call or a data lookup, 340 and 341 are how an agent pays for it without an account.
 
-**End of part 9. Last row in this file: 341.**
+| 342 | jsonschema | https://github.com/python-jsonschema/jsonschema. Python implementation of the JSON Schema specification: check a file against a written schema and get back the field and the rule it broke, which is what the clinic onboarding form's output needs before the engine reads it. | MIT. 5,022 stars, pushed 26 Dec 2026, read from the GitHub API. `pip install jsonschema`; CPU, no key, no account. | 27 Dec. Repository metadata and README read. Not installed and not run. **USE**, clinics lane: write the schema for `the5vs.clinic.v1` and validate every submitted file, so a missing price is a validation error rather than a null that reaches a patient-facing answer. |
+
+**End of part 9. Last row in this file: 342.**
