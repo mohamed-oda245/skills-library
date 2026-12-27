@@ -31,8 +31,8 @@ Rows: 34, 39, 111, 116, 206, 207, 208 · part 1, 2, 3
 Start with: 116 Outbound Kit (hiring-radar) - read the posting for the signal they hire on.
 
 ### A LinkedIn post or a profile change
-Rows: 10, 11, 121 · part 1, 2
-Start with: 10 Copywriting - one idea, one proof, one ask.
+Rows: 10, 11, 121, 344 · part 1, 2, 9
+Start with: 10 Copywriting - one idea, one proof, one ask. 344 human-structure runs before the words: does the piece state its point once, tie off every thread, and raise the stakes at each beat.
 
 ### A competition submission (AlphaNova, Devpost)
 Rows: 54, 127, 130, 133, 136, 204, 205, 329, 330, 331 · part 1, 2, 3, 7
@@ -43,7 +43,7 @@ Rows: 26, 32, 80, 85, 86, 104, 105, 106, 107 · part 1, 2
 Start with: 26 Deep Research - question, sources, what would change the answer.
 
 ### A page build or a page fix
-Rows: 1, 2, 4, 6, 18, 19, 20, 49, 50, 56, 57, 78, 79, 110, 121, 122, 123, 124, 125, 138, 140, 174, 175, 201, 202, 235 · part 1, 2, 3, 4
+Rows: 1, 2, 4, 6, 18, 19, 20, 49, 50, 56, 57, 78, 79, 110, 121, 122, 123, 124, 125, 138, 140, 174, 175, 201, 202, 235, 344 · part 1, 2, 3, 4, 9
 Start with: 121 Impeccable - npx -y impeccable detect <live url> before calling any page done.
 
 ### A video or an edit
@@ -55,8 +55,8 @@ Rows: 51, 53, 109, 111, 113, 114, 121, 133, 161, 179, 187, 189, 190, 191, 203, 2
 Start with: 203 mcp-server-chart (AntV) - only when the chart has to be produced inside an analysis loop, self-hosted.
 
 ### A cold email or a first touch
-Rows: 10, 11, 23, 24, 116, 117, 119, 120, 178, 188, 199, 200 · part 1, 2, 3
-Start with: 116 Outbound Kit (lead-hunter, icp-radar) - pick the business before writing a word.
+Rows: 10, 11, 23, 24, 116, 117, 119, 120, 178, 188, 199, 200, 344 · part 1, 2, 3, 9
+Start with: 116 Outbound Kit (lead-hunter, icp-radar) - pick the business before writing a word. 344 before the send, on the shape of the message rather than its wording.
 
 ### A demo or a prototype build
 Rows: 1, 2, 4, 6, 45, 121, 148, 153, 165, 166, 181, 182, 183, 186, 193, 194, 196, 197, 198 · part 1, 2, 3
@@ -132,6 +132,10 @@ Start with: 332 ECC - 329 skills across TDD, research, security, docs, frontend,
 ### Before a repo of ours or a client's goes public (added 26 Dec 2026)
 Rows: 333 · part 8
 Start with: 333 AgentShield - secrets and over-broad permissions in an agent setup are the failure nobody notices until it is public. Note it has not been pushed since 18 Oct 2026.
+
+### An offer where the AI runs in the client's own office (added 27 Dec 2026)
+Rows: 343, 119, 24 · part 9, 2, 1
+Start with: 343 Basalt - a local engine on one Blackwell card, which is what makes "the AI runs in your own office" a sentence we can say out loud. Then 119 for scope and 24 for the offer frame. Read the row's limit before using it: the binary does not start on our boxes and the card is the client's to own, so this is the evidence behind the claim, not a build we can ship.
 
 ### Selling an API call or a data lookup to an agent (added 26 Dec 2026)
 Rows: 340, 341 · part 9

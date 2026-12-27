@@ -2,9 +2,9 @@
 
 Companion to ROUTING.md. A row is either wired to a task type there, or parked here with one line saying why it is not routed today. **Nothing is deleted and nothing is removed.** A parked row stays in the library and comes back the moment a task needs it: search the whole library before concluding that nothing applies, and if a parked row is the right tool, route it and say so.
 
-Totals: **342 numbered rows**, five of which (77-81) are used twice in the index, so 337 distinct items. **218 routed, 124 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
+Totals: **344 numbered rows**, five of which (77-81) are used twice in the index, so 339 distinct items. **220 routed, 124 parked.** Parked means not routed today, with the reason on the record. The row stays in the library.
 
-How these are counted, since the old line did not say and drifted: on 27 Dec 2026 a script took every `| N |` row across `catalog/part-1..9.md`, dropped the ten rows in part 9 that number the carousel's own slides rather than library rows, and found 342 rows, highest 342, 337 distinct because 77-81 appear twice. It then read every number in every `Rows:` line of `ROUTER.md`: 218 of them land on a real row, and every one of the 218 lands somewhere. The difference, 124, is parked. The previous line read 331 rows, 212 routed, 119 parked and was correct for rows 1-331; this recount is needed because parts 6, 8 and 9 and five rows at the end of part 1 were added or renumbered since.
+How these are counted, since the old line did not say and drifted: on 27 Dec 2026 a script took every `| N |` row across `catalog/part-1..9.md`, dropped the ten rows in part 9 that number the carousel's own slides rather than library rows, and found 342 rows, highest 342, 337 distinct because 77-81 appear twice. It then read every number in every `Rows:` line of `ROUTER.md`: 218 of them land on a real row, and every one of the 218 lands somewhere. The difference, 124, is parked. The previous line read 331 rows, 212 routed, 119 parked and was correct for rows 1-331; this recount is needed because parts 6, 8 and 9 and five rows at the end of part 1 were added or renumbered since. Recounted again on 27 Dec 2026 after rows 343-344 went in: 344 rows, 339 distinct, 220 routed by the same script and the same `Rows:` parse, 124 parked. 342 is the one row added since the last count that is not routed, which is why the parked number did not move.
 
 ## Block by block
 
@@ -87,6 +87,8 @@ Parked here: 319 and 320. Reason: 319 is the alternative to 318 and keeping both
 
 Parked here: 302, 303, 304, 305, 306, 307, 311, 312, 313. Reason: 302 is the third splat viewer when two are already wired; 303 needs a host we do not have; 304 and 305 are 0-1 star and unproven; 306 and 307 are blocked on locating their pretrained weights; 311 needs a GPL Blender toolchain plus a GPU for anything photographic; 312 is CC BY-NC, so nothing trained on it goes near a client deliverable; 313 is a second crawler while our fetch path is settled.
 
+**Rows 343-344, the 27 Dec import pair.** What it contains: Basalt, a local inference engine for Blackwell cards (343), and human-structure, our own pre-send shape check written from the StoryScope paper (344). Both wired: 343 into the new on-premise-AI offer route, 344 into cold email, page copy and LinkedIn routes. Nothing parked in this pair, and neither is a build we can run today: 343 needs a Blackwell card, and 344's evidence is a one-off pass over 18 messages that cannot be repeated.
+
 ## What this means
 
-The library stops being a count and becomes a set of decisions: 198 rows reachable from a task today, 115 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
+The library stops being a count and becomes a set of decisions: 220 rows reachable from a task today, 124 parked with a reason on the record and ready when a task needs them. The duplicate numbering at 77-81 is a defect in the index itself, to fix on the next pass rather than paper over.
