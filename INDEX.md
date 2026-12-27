@@ -16,7 +16,7 @@ Then open the catalogue part it names:
 
 Every row was checked by opening its real public source. Row numbers run **1-342** across the nine parts and never change. The parts are not in number order: 334 sits in part 6 and 335-339 in part 1, both written there later. The part a row lives in is where it was added, not its number.
 
-**Conventions for every row:** `CONVENTIONS.md` - every count carries its source URL and the date it was read, and a count with no URL is not a row yet.
+**Conventions for every row:** `CONVENTIONS.md` - every count carries its source URL and the date it was read, and a count with no URL is not a row yet. A row that vendors a third-party folder carries the AgentShield count for it, so no code sits here without the row saying so.
 
 **One owner, one writer:** rows reach this repo through the library owner only. Rows arrive from main, one batch per message, already carrying the source, the date read and what it was run on. No other lane commits here. Numbering, `INDEX.md` and `PARKED.md` are updated in the same commit that changes a part, because a stale INDEX is how a lane re-adds something that is already here. A row that duplicates one already in the tree is dropped with a note rather than renumbered to fit.
 
