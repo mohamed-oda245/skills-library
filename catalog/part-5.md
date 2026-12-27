@@ -123,6 +123,14 @@ Correction to an assumption worth keeping: Vercel and Atlassian are NOT covered 
 - No licence file at all: excalidraw-diagram, remotion-skills, advertising-skills, twitter-algorithm-optimizer, content-research-writer, competitive-ads-extractor, tailored-resume-generator, vercel-agent-skills, grill-me, free-for-dev, autogpt, dify, plus mastra, n8n, vercel-ai, filesystem-mcp. No licence means no permission granted; ask before shipping inside paid work.
 - Anthropic's skills each carry their own Apache-2.0 LICENSE.txt inside the folder.
 
+## Scan
+
+Vendored folders are scanned with AgentShield (row 333) when they land, and the count goes on the folder line below. Baseline, run 27 Dec 2026 from the repo root: 31 files read, grade B (79/100), 63 findings - 10 critical, 15 high, 31 medium, 7 low. Every one of the 63 sits in three folders, and none is a secret: they are prompts that never state a boundary against instruction override, data leakage or abuse. The other 50 folders come back clean. Rule: CONVENTIONS.md.
+
+- `claude-ads/` - 39 findings (6 critical, 9 high, 19 medium, 5 low)
+- `color-expert/` - 12 findings (2 critical, 3 high, 6 medium, 1 low)
+- `wondelai-skills/` - 12 findings (2 critical, 3 high, 6 medium, 1 low)
+
 ## Folder contents
 
 - `frontend-design/` - 4 files - prompt-only
@@ -130,7 +138,7 @@ Correction to an assumption worth keeping: Vercel and Atlassian are NOT covered 
 - `algorithmic-art/` - 5 files - skill folder
 - `theme-factory/` - 14 files - skill folder
 - `nothing-design/` - 5 files - skill folder
-- `color-expert/` - 204 files - skill folder
+- `color-expert/` - 204 files - skill folder - AgentShield 27 Dec 2026: 12 findings, 2 critical
 - `excalidraw-diagram/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `remotion-skills/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
 - `humanizer/` - 9 files - skill folder
@@ -146,7 +154,7 @@ Correction to an assumption worth keeping: Vercel and Atlassian are NOT covered 
 - `page-cro/` - 7 files - skill folder
 - `claude-seo/` - 175 files - collection
 - `competitive-ads-extractor/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
-- `wondelai-skills/` - 501 files - collection
+- `wondelai-skills/` - 501 files - collection - AgentShield 27 Dec 2026: 12 findings, 2 critical
 - `storybrand-messaging/` - 8 files - skill folder
 - `hundred-million-offers/` - 12 files - skill folder
 - `last30days/` - 192 files - tool + skill
@@ -201,7 +209,7 @@ Correction to an assumption worth keeping: Vercel and Atlassian are NOT covered 
 - `dify/` - not in this repo; it exists as a catalogue row only
 - `metagpt/` - not in this repo; it exists as a catalogue row only
 - `autogen/` - not in this repo; it exists as a catalogue row only
-- `claude-ads/` - 413 files - collection
+- `claude-ads/` - 413 files - collection - AgentShield 27 Dec 2026: 39 findings, 6 critical
 - `skills-janitor/` - 7 files - collection
 - `squeez/` - not in this repo; it exists as a catalogue row only
 - `figma-generate-design/` - not copied into this repo: the folder ships no licence file, so it stays a link (see README)
