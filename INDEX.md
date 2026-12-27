@@ -18,7 +18,9 @@ Every row was checked by opening its real public source. Row numbers run **1-342
 
 **Conventions for every row:** `CONVENTIONS.md` - every count carries its source URL and the date it was read, and a count with no URL is not a row yet.
 
-**One owner, one writer:** rows reach this repo through the library owner only. A lane with a row to add puts it in the queue with its source, the date read and what it was run on, and does not commit. Numbering, `INDEX.md` and `PARKED.md` are updated in the same commit that changes a part, because a stale INDEX is how a lane re-adds something that is already here.
+**One owner, one writer:** rows reach this repo through the library owner only. Rows arrive from main, one batch per message, already carrying the source, the date read and what it was run on. No other lane commits here. Numbering, `INDEX.md` and `PARKED.md` are updated in the same commit that changes a part, because a stale INDEX is how a lane re-adds something that is already here. A row that duplicates one already in the tree is dropped with a note rather than renumbered to fit.
+
+**A row that says a tool was run is not evidence that it was.** The evidence is the artefact the run left: a path, a commit, a render, a log. A row without one says UNTESTED and what would make it used.
 
 **Other files:** `PARKED.md` (why a row is not routed), `ROUTING.md` (long-form route detail, 23 KB, needs curl rather than a page fetcher), `BRIEFING-STEP.md` (the block to paste into a lane brief).
 
