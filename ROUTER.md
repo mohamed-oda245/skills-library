@@ -82,8 +82,8 @@ Rows: 121, 193, 194, 195, 196, 197, 198, 209, 210, 220, 221, 222, 223, 224, 225,
 Start with: 308 HorizonNet if the input is a 360 photo (MIT, weights on Hugging Face, CPU inference) - it turns one panorama into walls and corners, which is the half of this route that has published weights. Start with 209 or 211 if the input is a plan, and treat the weights for 306/307 as unlocated until someone finds them.
 
 ### A clinic's own appointment data (added 25 Dec 2026)
-Rows: 49, 121, 113, 314, 315, 316, 317 · part 1, 2, 5
-Start with: 315 on the export before anything else, because it says what the file cannot support. Then 317 to take public holidays and the Friday-Saturday weekend out of the baseline, then 314 to forecast the rate rather than describe the history, and 316 when the names or the messages are Arabic.
+Rows: 49, 121, 113, 314, 315, 316, 317, 345 · part 1, 2, 5, 9
+Start with: 315 on the export before anything else, because it says what the file cannot support. Then 317 to take public holidays and the Friday-Saturday weekend out of the baseline, then 314 to forecast the rate rather than describe the history, and 316 when the names or the messages are Arabic. 345 SimPy when the question is what happens to waits if a room moves or booked patients get priority, because a queue is a simulation and not a spreadsheet.
 
 ### A venue, hall, seat map or stage (from 23 Dec 2026)
 Rows: 121, 193, 195, 223, 231 · part 2, 3, 4
