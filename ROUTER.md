@@ -18,6 +18,10 @@ Start with: 117 Lead Generation Skills (reply-handling) - the reply categories -
 Rows: 10, 24, 115 · part 1, 2
 Start with: 24 $100M Offers - the offer frame - value before number, one price, never a range.
 
+### A billing document or an invoice run (added 29 Dec 2026)
+Rows: 346, 133, 121 · part 9, 1
+Start with: 346 Babel for the money itself, because an Arabic invoice needs the currency symbol and the direction marks, not a hand-written format string; then 133 for writing each number's definition beside it, and 121 as the page gate.
+
 ### A proposal or a scoped offer
 Rows: 16, 40, 51, 53, 118, 119, 121 · part 1, 2
 Start with: 119 GTM Skills (offer, icp) - scope, number, deadline, in that order.
